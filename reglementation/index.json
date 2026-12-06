@@ -1955,11 +1955,11 @@
   "theme": "prudentiel",
   "fichier": "uemoa-bceao/prudentiel.md",
   "regle": "Fonds propres réglementaires (dénominateur des ratios III, IV, VIII, IX et X) : + L10, L20, L27, L30, L35, L41, L45, L50, L55, L59, L60, L65, L70 et L80 positifs, L75 ; − L62, E05, incorporels nets D24+D31+D41+D46, L70 et L80 négatifs, provisions exigées non constituées, participations FP dans SFD/E",
-  "source": "Instr. BCEAO n°010-08-2010, annexes III, IV, VIII, IX (scan p.7-8, 9-10, 15-17) ; Instr. n°016-12-2010, annexe (p.4-5)",
+  "source": "Instr. BCEAO n°010-08-2010, annexes III, IV, VIII, IX (scan p.7-8, 9-10, 15-17 = Recueil p.100-103, 109-112) ; Instr. n°016-12-2010, annexe (p.4-5 = Recueil p.121-122)",
   "url": "https://cb-umoa.org/sites/default/files/2022-01/RECUEIL%20DES%20TEXTES%20L%C3%89GAUX%20ET%20R%C3%89GLEMENTAIRES%20R%C3%89GISSANT%20LES%20SFD%20DE%20L%27UMOA.pdf",
   "confiance": "HAUTE",
-  "statut": "?",
-  "note_verif": "",
+  "statut": "✔",
+  "note_verif": "Vérifié le 2026-12-06 (EDIP-383) : liste identique dans Instr. 010-08-2010 annexes III, IV, VIII, IX [REC p.100-103, 109-112] et Instr. 016-12-2010 annexe [REC p.121-122].",
   "corrige_apres_verif": false
  },
  {
@@ -1971,8 +1971,8 @@
   "source": "Instr. BCEAO n°016-12-2010 du 29/12/2010, art. 3-5 et annexe (scan p.1-2, 4-5)",
   "url": "https://cb-umoa.org/sites/default/files/2022-01/RECUEIL%20DES%20TEXTES%20L%C3%89GAUX%20ET%20R%C3%89GLEMENTAIRES%20R%C3%89GISSANT%20LES%20SFD%20DE%20L%27UMOA.pdf",
   "confiance": "HAUTE",
-  "statut": "?",
-  "note_verif": "",
+  "statut": "✔",
+  "note_verif": "Vérifié le 2026-12-06 (EDIP-383) : Instr. 016-12-2010 art. 3-5 [REC p.116-118] et annexe [REC p.121-122].",
   "corrige_apres_verif": false
  },
  {

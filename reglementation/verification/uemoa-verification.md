@@ -171,6 +171,8 @@ Aucune règle infirmée. Toutes les URL citées répondent ; tous les numéros d
 | UEMOA-PRU-013 | ✔ | Instr. 007-06-2010 art. 2 (≥ 2 Md FCFA, deux exercices consécutifs ; autres contrôlables après avis du Ministre) [REC p.88-89] + Loi art. 44. Vigueur 01/07/2010. |
 | UEMOA-PRU-014 | ✔ | Loi art. 71 (liste, retrait d'agrément proposé), art. 80 (≤ 1 %/jour), art. 81 (200 % / 500 % / 1 mois). Complément : Instr. 007-05-2018 (sanctions pécuniaires). |
 | UEMOA-PRU-015 | ◐ | Loi art. 69. |
+| UEMOA-PRU-016 | ✔ | Vérifié le 2026-12-06 (EDIP-383) sur la couche texte du Recueil : liste des fonds propres (L10, L20, L27, L30, L35, L41, L45, L50, L55, L59, L60, L65, L70+, L75*, L80+ ; à déduire L62, E05*, D24+D31+D41+D46, L70−, L80−, provisions exigées non constituées, participations FP dans SFD/EC ; * = états infra-annuels) identique mot pour mot dans 5 passages distincts : Instr. 010-08-2010 annexes III [REC p.100-101], IV [REC p.102-103], VIII [REC p.109-110], IX [REC p.111-112] et Instr. 016-12-2010 annexe [REC p.121-122]. « Ratio X » = ratio de financement des immobilisations (016-12-2010). |
+| UEMOA-PRU-017 | ✔ | Vérifié le 2026-12-06 (EDIP-383) : Instr. 016-12-2010 du 29/12/2010, art. 3-5 (financement par fonds propres ; ≤ 100 % hors frais et valeurs immobilisés et participations SFD/EC ; trimestriel transmis ≤ 1 mois ; annuel ≤ 6 mois ; vigueur 01/01/2011) [REC p.116-118] et annexe (D24, D25, D31, D36, D41, D45, D46/D47 hors biens acquis par réalisation de garantie depuis moins de 2 ans, D1E hors SFD/EC ; dénominateur = fonds propres de PRU-016) [REC p.121-122]. Recoupé par la règle 2 passages (art. 4 et annexe). |
 
 ### lbc-ft.md
 
