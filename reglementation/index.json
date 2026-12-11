@@ -16174,6 +16174,78 @@
   "type": "lacune"
  },
  {
+  "id": "DEC-UEMOA-RPT-001",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/reporting.md",
+  "ligne": 1086,
+  "date": "",
+  "type": "decision",
+  "theme": "reporting",
+  "texte": "DIMF-2011 « groupements bénéficiaires » : nombre de clients titulaires d'un crédit de groupe (produit solidaire ou réparti par membre, EDIP-594) ayant un dossier décaissé non clos au cours de l'exercice, comptés par le module Crédit. Le texte (RCSFD développé p. 303 et 431) ne définit pas « groupement bénéficiaire » : choix EDIP.",
+  "regles": [],
+  "ticket": "EDIP-749",
+  "date_decision": "2026-12-11",
+  "statut_decision": "en vigueur",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-749",
+    "code": "sfd-credit-service AnnexesDimfIntegrationService#annexes (GET /reporting/annexes-dimf), AnnexesDimfIntegrationServiceTest ; sfd-reporting-service ModulesProvider (clés DIMF-2011.I11_*_CALC), DIMF-2011.yml, ModulesProviderCollecteTest#I11_annexesDimf2011_groupementsEtRecouvrements_luDuCreditSurLaPeriode",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "DEC-UEMOA-RPT-002",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/reporting.md",
+  "ligne": 1087,
+  "date": "",
+  "type": "decision",
+  "theme": "reporting",
+  "texte": "DIMF-2011 « recouvrements réalisés / attendus » : périmètre = dossiers en souffrance selon le Crédit (grille paramétrée) à la veille de l'ouverture ou à la clôture de l'exercice ; réalisés = capital remboursé (paiements validés datés dans l'exercice) ; attendus = capital des échéances non annulées échues dans l'exercice. Le texte (RCSFD développé p. 303, allégé p. 126) ne donne pas de formule : choix EDIP, saisie de repli si le Crédit ne répond pas.",
+  "regles": [],
+  "ticket": "EDIP-749",
+  "date_decision": "2026-12-11",
+  "statut_decision": "en vigueur",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-749",
+    "code": "sfd-credit-service AnnexesDimfIntegrationService#annexes (GET /reporting/annexes-dimf), AnnexesDimfIntegrationServiceTest ; sfd-reporting-service ModulesProvider (clés DIMF-2011.I11_*_CALC), DIMF-2011.yml, ModulesProviderCollecteTest#I11_annexesDimf2011_groupementsEtRecouvrements_luDuCreditSurLaPeriode",
+    "date": "2026-12-11"
+   }
+  ]
+ },
+ {
+  "id": "Q-UEMOA-RPT-001",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/reporting.md",
+  "ligne": 1093,
+  "date": "",
+  "type": "question",
+  "theme": "reporting",
+  "texte": "DIMF-2011 « engagements par signature » (I11_ENG_CT / I11_ENG_MLT, comptes 901, 903, 911, 913) : le texte ne définit pas l'engagement de financement « accordé non décaissé » ; retenir crédits accordés moins décaissés ventilés par durée initiale (≤ 12 mois / > 12 mois), avec ou sans lignes non utilisées ? Les garanties données restent en saisie.",
+  "regles": [],
+  "qui_tranche": "utilisateur",
+  "statut_question": "ouverte",
+  "date_question": "2026-12-11"
+ },
+ {
+  "id": "IMP-UEMOA-1014",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "reporting",
+  "fichier": "uemoa-bceao/reporting.md",
+  "ligne": 1099,
+  "regles": [
+   "DEC-UEMOA-RPT-001",
+   "DEC-UEMOA-RPT-002"
+  ],
+  "ticket": "EDIP-749",
+  "code": "sfd-credit-service AnnexesDimfIntegrationService#annexes (GET /reporting/annexes-dimf), AnnexesDimfIntegrationServiceTest ; sfd-reporting-service ModulesProvider (clés DIMF-2011.I11_*_CALC), DIMF-2011.yml, ModulesProviderCollecteTest#I11_annexesDimf2011_groupementsEtRecouvrements_luDuCreditSurLaPeriode",
+  "date": "2026-12-11",
+  "note": "lignes I11_GRP_BENEF, I11_RECOUV_REALISES, I11_RECOUV_ATTENDUS = REPLI(calcul Crédit, saisie)"
+ },
+ {
   "id": "UEMOA-USU-001",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/taux-usure.md",
