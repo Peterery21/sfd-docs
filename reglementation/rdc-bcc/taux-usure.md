@@ -20,6 +20,13 @@ Résultat principal : **aucun plafond de taux d'usure** n'a été trouvé pour l
 - Taux nominal, taux de pénalité de retard, taux des produits d'épargne : libres (sous réserve de transparence et du plafond de 50 % sur le remboursement anticipé).
 - Devise des taux (CDF / USD) et barème par devise : choix de produit, avec reporting mensuel obligatoire.
 
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| RDC-TAU-001 (voir note) | EDIP-593 | sfd-credit-service : ControleUsureServiceImpl, SeuilUsureServiceImpl ; tests ControleUsureServiceImplTest et SeuilUsureServiceImplTest (« aucun seuil applicable → aucun blocage ») | 2026-12-11 | RDC : aucun plafond légal trouvé, donc aucun seuil pré-rempli ni blocage ; TEG seulement restitué |
+| RDC-TAU-004 (voir note) | EDIP-593 | sfd-credit-service : SimulationServiceImpl ; test SimulationServiceImplTest « pénalités de retard hors TEG » | 2026-12-11 | Pénalités de retard exclues du TEG |
+
 ## Lacunes / à confirmer
 
 - NON TROUVÉ : texte fixant un taux d'usure ou un plafond de taux débiteur pour COOPEC/IMF. Un mémoire cité par une recherche web (secondaire, ~2004, BASSE) dit que l'Instruction n° 1 aux IMF n'impose pas de limite au taux débiteur ; l'Instruction n° 1 n'a pas été lue ici.

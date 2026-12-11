@@ -28,6 +28,15 @@ Bilan confiance : HAUTE=6, MOYENNE=2, BASSE=1.
 - Contrôle bloquant ou simple alerte sur dépassement du plafond dans le logiciel : choix produit ; le texte interdit seulement l'usure (sanctions).
 - Taux d'intérêt de retard / pénalités : non plafonnés séparément par les textes lus (à intégrer au TEG selon la loi usure, non lue).
 
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| UEMOA-USU-001, UEMOA-USU-009 | EDIP-593 | sfd-credit-service : ControleUsureServiceImpl (TEG actuariel via TaegActuariel, frais et assurance inclus, jamais le nominal) ; test ControleUsureServiceImplTest ; DossierCreditServiceImplTest (approbation refusée à 24,5 %, acceptée à 23,9 %) ; SimulationServiceImplTest (alerteUsure) | 2026-12-11 | Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation |
+| UEMOA-USU-002, UEMOA-USU-004 | EDIP-593 | sfd-credit-service : SeuilUsureServiceImpl#seuilApplicable + seed config/seuils-usure.yml ; test SeuilUsureServiceImplTest (dossier du 31/05/2026 contre l'ancien seuil, du 01/06/2026 contre le nouveau) | 2026-12-11 | Référentiel daté : seuil en vigueur à la date de demande du dossier |
+| UEMOA-USU-008 (voir note) | EDIP-593 | sfd-credit-service : TaegActuariel (calcul unique du TEG, partagé simulation, dossier, produit) ; test SimulationServiceImplTest | 2026-12-11 | Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer |
+| UEMOA-USU-001 (voir note) | EDIP-593 | sfd-angular : features/credit/view/parametrage/seuil-usure-liste (Paramétrage › Taux d'usure), alerte-usure.component ; docs/guide-utilisateur/07-credit.md § 7.3.4 bis | 2026-12-11 | Écran de saisie des seuils et bandeau d'alerte (simulateur, demande, produit, restructuration, consolidation) |
+
 ## Lacunes / à confirmer
 
 - Loi uniforme portant définition et répression de l'usure : numéro, date, définition du TEG et assiette (frais, assurance, commissions) NON TROUVÉS dans les sources primaires lues.

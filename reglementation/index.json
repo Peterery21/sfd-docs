@@ -4424,7 +4424,14 @@
   "note_verif": "Art. 6 : exact.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-593",
+    "code": "sfd-credit-service : SimulationServiceImpl (pénalités de retard hors TEG) ; test SimulationServiceImplTest « pénalités de retard hors TEG »",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "CEMAC-TUS-005",
@@ -4532,7 +4539,14 @@
   "note_verif": "Art. 17-18 : exact.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-593",
+    "code": "sfd-credit-service : SeuilUsureServiceImpl#seuilApplicable (pays avant zone, puis catégorie de crédit) ; test SeuilUsureServiceImplTest « seuil arrêté pour le pays prime »",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "CEMAC-TUS-011",
@@ -4637,10 +4651,40 @@
   "type": "choix"
  },
  {
+  "id": "IMP-CEMAC-287",
+  "type": "implementation",
   "zone": "CEMAC-BEAC",
   "theme": "taux-usure",
   "fichier": "cemac-beac/taux-usure.md",
-  "ligne": 32,
+  "ligne": 34,
+  "regles": [
+   "CEMAC-TUS-004"
+  ],
+  "ticket": "EDIP-593",
+  "code": "sfd-credit-service : SimulationServiceImpl (pénalités de retard hors TEG) ; test SimulationServiceImplTest « pénalités de retard hors TEG »",
+  "date": "2026-12-11",
+  "note": "Assiette du TEG : frais et assurance inclus, pénalités exclues"
+ },
+ {
+  "id": "IMP-CEMAC-288",
+  "type": "implementation",
+  "zone": "CEMAC-BEAC",
+  "theme": "taux-usure",
+  "fichier": "cemac-beac/taux-usure.md",
+  "ligne": 35,
+  "regles": [
+   "CEMAC-TUS-010"
+  ],
+  "ticket": "EDIP-593",
+  "code": "sfd-credit-service : SeuilUsureServiceImpl#seuilApplicable (pays avant zone, puis catégorie de crédit) ; test SeuilUsureServiceImplTest « seuil arrêté pour le pays prime »",
+  "date": "2026-12-11",
+  "note": "Aucun seuil CEMAC pré-rempli : saisi par l'institution, par État et par trimestre"
+ },
+ {
+  "zone": "CEMAC-BEAC",
+  "theme": "taux-usure",
+  "fichier": "cemac-beac/taux-usure.md",
+  "ligne": 39,
   "date": "",
   "texte": "Instruction(s) BEAC sur le calcul, la déclaration des TEG et les astreintes : NON TROUVÉES.",
   "id": "LAC-CEMAC-TUS-01",
@@ -4650,7 +4694,7 @@
   "zone": "CEMAC-BEAC",
   "theme": "taux-usure",
   "fichier": "cemac-beac/taux-usure.md",
-  "ligne": 33,
+  "ligne": 40,
   "date": "",
   "texte": "Décisions trimestrielles du CPM fixant les taux d'usure par État pour les EMF : NON TROUVÉES (valeurs chiffrées).",
   "id": "LAC-CEMAC-TUS-02",
@@ -4660,7 +4704,7 @@
   "zone": "CEMAC-BEAC",
   "theme": "taux-usure",
   "fichier": "cemac-beac/taux-usure.md",
-  "ligne": 34,
+  "ligne": 41,
   "date": "",
   "texte": "Pour la 1re catégorie (prêts aux membres), application identique du règlement : cela découle de la définition d'« établissement assujetti » (EMF) ; non contesté dans le texte lu.",
   "id": "LAC-CEMAC-TUS-03",
@@ -8504,7 +8548,14 @@
   "note_verif": "Loi 11/020 art. 54 (régime fiscal de droit commun, intérêts et commissions exonérés d'impôt sur le chiffre d'affaires) et art. 60 (informations sur le coût) retrouvés sur leganet ; l'absence de plafond de taux est une inférence (silence du texte). https://www.leganet.be/Legislation/Droit%20economiqu",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-593",
+    "code": "sfd-credit-service : ControleUsureServiceImpl, SeuilUsureServiceImpl ; tests ControleUsureServiceImplTest et SeuilUsureServiceImplTest (« aucun seuil applicable → aucun blocage »)",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "RDC-TAU-002",
@@ -8558,7 +8609,14 @@
   "note_verif": "Instr. 38 art. 10 (pénalités de retard exclues du TEG) et art. 14 (50 % des intérêts restant dus) confirmés. https://legalrdc.com/wp-content/uploads/2020/06/Recueil_des_textes_reglementaires_Microfinance_19_08_2019_12H.pdf",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-593",
+    "code": "sfd-credit-service : SimulationServiceImpl ; test SimulationServiceImplTest « pénalités de retard hors TEG »",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "RDC-TAU-005",
@@ -8653,10 +8711,40 @@
   "type": "choix"
  },
  {
+  "id": "IMP-RDC-541",
+  "type": "implementation",
   "zone": "RDC-BCC",
   "theme": "taux-usure",
   "fichier": "rdc-bcc/taux-usure.md",
-  "ligne": 25,
+  "ligne": 27,
+  "regles": [
+   "RDC-TAU-001"
+  ],
+  "ticket": "EDIP-593",
+  "code": "sfd-credit-service : ControleUsureServiceImpl, SeuilUsureServiceImpl ; tests ControleUsureServiceImplTest et SeuilUsureServiceImplTest (« aucun seuil applicable → aucun blocage »)",
+  "date": "2026-12-11",
+  "note": "RDC : aucun plafond légal trouvé, donc aucun seuil pré-rempli ni blocage ; TEG seulement restitué"
+ },
+ {
+  "id": "IMP-RDC-542",
+  "type": "implementation",
+  "zone": "RDC-BCC",
+  "theme": "taux-usure",
+  "fichier": "rdc-bcc/taux-usure.md",
+  "ligne": 28,
+  "regles": [
+   "RDC-TAU-004"
+  ],
+  "ticket": "EDIP-593",
+  "code": "sfd-credit-service : SimulationServiceImpl ; test SimulationServiceImplTest « pénalités de retard hors TEG »",
+  "date": "2026-12-11",
+  "note": "Pénalités de retard exclues du TEG"
+ },
+ {
+  "zone": "RDC-BCC",
+  "theme": "taux-usure",
+  "fichier": "rdc-bcc/taux-usure.md",
+  "ligne": 32,
   "date": "",
   "texte": "NON TROUVÉ : texte fixant un taux d'usure ou un plafond de taux débiteur pour COOPEC/IMF. Un mémoire cité par une recherche web (secondaire, ~2004, BASSE) dit que l'Instruction n° 1 aux IMF n'impose pas de limite au taux débiteur ; l'Instruction n° 1 n'a pas été lue ici.",
   "id": "LAC-RDC-TAU-01",
@@ -8666,7 +8754,7 @@
   "zone": "RDC-BCC",
   "theme": "taux-usure",
   "fichier": "rdc-bcc/taux-usure.md",
-  "ligne": 26,
+  "ligne": 33,
   "date": "",
   "texte": "NON TROUVÉ : régime du taux d'usure du droit commun congolais (Code civil / pénal), non recherché au-delà du périmètre BCC.",
   "id": "LAC-RDC-TAU-02",
@@ -8676,7 +8764,7 @@
   "zone": "RDC-BCC",
   "theme": "taux-usure",
   "fichier": "rdc-bcc/taux-usure.md",
-  "ligne": 27,
+  "ligne": 34,
   "date": "",
   "texte": "À vérifier : modifications des Instructions 37, 38, 40 depuis le recueil d'août 2019.",
   "id": "LAC-RDC-TAU-03",
@@ -14432,7 +14520,7 @@
   "date_question": "2026-12-11"
  },
  {
-  "id": "IMP-UEMOA-891",
+  "id": "IMP-UEMOA-895",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14450,7 +14538,7 @@
   "note": "Une garantie du dossier par membre (type de la ligne « caution solidaire », catégorie personnelle, du produit), valeur = montant du crédit moins la quote-part, au premier décaissement d'un dossier réparti ; levée avec les autres garanties quand le crédit est soldé."
  },
  {
-  "id": "IMP-UEMOA-892",
+  "id": "IMP-UEMOA-896",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14466,7 +14554,7 @@
   "note": "Compte de la garantie = compte comptable du type de garantie, contrepartie = « compte de contrepartie hors bilan » du type ; écriture seulement si les deux comptes existent dans le plan de l'institution ; journal du type d'opération GARANTIE_HORS_BILAN (défaut OD). Aucun compte en dur."
  },
  {
-  "id": "IMP-UEMOA-893",
+  "id": "IMP-UEMOA-897",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14483,7 +14571,7 @@
   "note": "Épargne obligatoire = taux de la ligne de caution en épargne × quote-part, virée du DAV du membre vers son compte du produit d'épargne caution (bloqué) ; garantie financière du dossier sans décote, seule déduite de la base de provision selon la catégorie réglementaire de la ligne."
  },
  {
-  "id": "IMP-UEMOA-894",
+  "id": "IMP-UEMOA-898",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14499,7 +14587,7 @@
   "note": "Ligne obligatoire satisfaite par les garanties des membres pour un dossier réparti ; garde son sens habituel sinon."
  },
  {
-  "id": "IMP-UEMOA-895",
+  "id": "IMP-UEMOA-899",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -16432,7 +16520,7 @@
   ]
  },
  {
-  "id": "IMP-UEMOA-1022",
+  "id": "IMP-UEMOA-1026",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -16448,7 +16536,7 @@
   "note": "lignes I11_GRP_BENEF, I11_RECOUV_REALISES, I11_RECOUV_ATTENDUS = REPLI(calcul Crédit, saisie)"
  },
  {
-  "id": "IMP-UEMOA-1023",
+  "id": "IMP-UEMOA-1027",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -16479,7 +16567,19 @@
   "note_verif": "Décision n°19 du 29/12/2025 art. 2 : 14 % banques ; 24 % EFC, IMF, autres agents ; communiqué aux Ministres, publié au JO ou journal d'annonces légales [USU]. Confirmé par Avis 007-12-2025 et presse.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-593",
+    "code": "sfd-credit-service : ControleUsureServiceImpl (TEG actuariel via TaegActuariel, frais et assurance inclus, jamais le nominal) ; test ControleUsureServiceImplTest ; DossierCreditServiceImplTest (approbation refusée à 24,5 %, acceptée à 23,9 %) ; SimulationServiceImplTest (alerteUsure)",
+    "date": "2026-12-11"
+   },
+   {
+    "ticket": "EDIP-593",
+    "code": "sfd-angular : features/credit/view/parametrage/seuil-usure-liste (Paramétrage › Taux d'usure), alerte-usure.component ; docs/guide-utilisateur/07-credit.md § 7.3.4 bis",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "UEMOA-USU-002",
@@ -16497,7 +16597,14 @@
   "note_verif": "Art. 3 (suivi) et art. 4 (abroge, vigueur 01/06/2026), fait à Cotonou [USU] + Avis.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-593",
+    "code": "sfd-credit-service : SeuilUsureServiceImpl#seuilApplicable + seed config/seuils-usure.yml ; test SeuilUsureServiceImplTest (dossier du 31/05/2026 contre l'ancien seuil, du 01/06/2026 contre le nouveau)",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "UEMOA-USU-003",
@@ -16533,7 +16640,14 @@
   "note_verif": "Page BCEAO : Décision CM/UMOA/011/06/2013 (session 28/06/2013), 24,0 %, vigueur 01/01/2014, Avis 003-08-2013 ; recoupé par financialafrik (janv. 2014).",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-593",
+    "code": "sfd-credit-service : SeuilUsureServiceImpl#seuilApplicable + seed config/seuils-usure.yml ; test SeuilUsureServiceImplTest (dossier du 31/05/2026 contre l'ancien seuil, du 01/06/2026 contre le nouveau)",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "UEMOA-USU-005",
@@ -16605,7 +16719,14 @@
   "note_verif": "Instr. 005-06-2010 annexe point 13.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-593",
+    "code": "sfd-credit-service : TaegActuariel (calcul unique du TEG, partagé simulation, dossier, produit) ; test SimulationServiceImplTest",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "UEMOA-USU-009",
@@ -16623,7 +16744,14 @@
   "note_verif": "Loi sénégalaise n°2021-19 du 21/01/2021 (vie-publique.sn) : TEG inclut frais, rémunérations, charges de garantie, honoraires d'officiers ministériels ; impôts et taxes exclus. À confirmer sur le texte uniforme (réserve du rédacteur légitime).",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-593",
+    "code": "sfd-credit-service : ControleUsureServiceImpl (TEG actuariel via TaegActuariel, frais et assurance inclus, jamais le nominal) ; test ControleUsureServiceImplTest ; DossierCreditServiceImplTest (approbation refusée à 24,5 %, acceptée à 23,9 %) ; SimulationServiceImplTest (alerteUsure)",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "zone": "UEMOA-BCEAO",
@@ -16656,10 +16784,72 @@
   "type": "choix"
  },
  {
+  "id": "IMP-UEMOA-1040",
+  "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 33,
+  "ligne": 35,
+  "regles": [
+   "UEMOA-USU-001",
+   "UEMOA-USU-009"
+  ],
+  "ticket": "EDIP-593",
+  "code": "sfd-credit-service : ControleUsureServiceImpl (TEG actuariel via TaegActuariel, frais et assurance inclus, jamais le nominal) ; test ControleUsureServiceImplTest ; DossierCreditServiceImplTest (approbation refusée à 24,5 %, acceptée à 23,9 %) ; SimulationServiceImplTest (alerteUsure)",
+  "date": "2026-12-11",
+  "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
+ },
+ {
+  "id": "IMP-UEMOA-1041",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "taux-usure",
+  "fichier": "uemoa-bceao/taux-usure.md",
+  "ligne": 36,
+  "regles": [
+   "UEMOA-USU-002",
+   "UEMOA-USU-004"
+  ],
+  "ticket": "EDIP-593",
+  "code": "sfd-credit-service : SeuilUsureServiceImpl#seuilApplicable + seed config/seuils-usure.yml ; test SeuilUsureServiceImplTest (dossier du 31/05/2026 contre l'ancien seuil, du 01/06/2026 contre le nouveau)",
+  "date": "2026-12-11",
+  "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
+ },
+ {
+  "id": "IMP-UEMOA-1042",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "taux-usure",
+  "fichier": "uemoa-bceao/taux-usure.md",
+  "ligne": 37,
+  "regles": [
+   "UEMOA-USU-008"
+  ],
+  "ticket": "EDIP-593",
+  "code": "sfd-credit-service : TaegActuariel (calcul unique du TEG, partagé simulation, dossier, produit) ; test SimulationServiceImplTest",
+  "date": "2026-12-11",
+  "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
+ },
+ {
+  "id": "IMP-UEMOA-1043",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "taux-usure",
+  "fichier": "uemoa-bceao/taux-usure.md",
+  "ligne": 38,
+  "regles": [
+   "UEMOA-USU-001"
+  ],
+  "ticket": "EDIP-593",
+  "code": "sfd-angular : features/credit/view/parametrage/seuil-usure-liste (Paramétrage › Taux d'usure), alerte-usure.component ; docs/guide-utilisateur/07-credit.md § 7.3.4 bis",
+  "date": "2026-12-11",
+  "note": "Écran de saisie des seuils et bandeau d'alerte (simulateur, demande, produit, restructuration, consolidation)"
+ },
+ {
+  "zone": "UEMOA-BCEAO",
+  "theme": "taux-usure",
+  "fichier": "uemoa-bceao/taux-usure.md",
+  "ligne": 42,
   "date": "",
   "texte": "Loi uniforme portant définition et répression de l'usure : numéro, date, définition du TEG et assiette (frais, assurance, commissions) NON TROUVÉS dans les sources primaires lues.",
   "id": "LAC-UEMOA-USU-01",
@@ -16669,7 +16859,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 34,
+  "ligne": 43,
   "date": "",
   "texte": "Équivalence « SFD » (2013) et « institutions de microfinance » (2025) : la décision 2025 emploie « institutions de microfinance » ; équivalence présumée mais non écrite.",
   "id": "LAC-UEMOA-USU-02",
@@ -16679,7 +16869,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 35,
+  "ligne": 44,
   "date": "",
   "texte": "Taux créditeur minimum de rémunération de l'épargne SFD : NON TROUVÉ (Instr. n°003-03-2011 conditions de banque, source secondaire, hors épargne réglementée).",
   "id": "LAC-UEMOA-USU-03",
@@ -16689,7 +16879,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 36,
+  "ligne": 45,
   "date": "",
   "texte": "Mode de publication au Journal officiel par État (dates nationales) : non vérifié.",
   "id": "LAC-UEMOA-USU-04",
