@@ -20,6 +20,7 @@ Zone : RDC (BCC) · Thème : LBC/FT applicable aux COOPEC et IMF · Rédigé le 
 | RDC-LBC-012 | Dons reçus par une faîtière en dehors des apports des membres : vérification de l'origine conformément à la réglementation LBC/FT et information de la BCC. | Instruction BCC n° 0011, 18/01/2013, art. 30 | https://resources.bcc.cd/publications/documents-surveillance-if/instruction-n.-0011.pdf | HAUTE | ✔ |
 | RDC-LBC-013 | La loi n° 22/068 du 27 décembre 2022 remplace la loi 04/016 : 10 titres (6 auparavant), sanctions financières ciblées, secret professionnel, statistiques, prolifération des ADM. | Tribune financialafrik.com, 04/10/2023 (secondaire) | https://www.financialafrik.com/2023/10/04/tribune-la-nouvelle-dynamique-de-lutte-contre-la-criminalite-financiere-en-rdc/ | BASSE | ✔ |
 | RDC-LBC-014 | Le secret professionnel d'un établissement de crédit n'est opposable ni à la BCC ni à l'autorité judiciaire dans une procédure pénale. | Loi n° 003/2002, 02/02/2002, art. 73 (OCR défectueux) | https://resources.bcc.cd/publications/documents-surveillance-if/loi_ndeg003_du_02.02.2002.pdf | BASSE | ◐ |
+| RDC-LBC-015 | À compter du 09/04/2027, les paiements de biens et de services en espèces en devises étrangères sont interdits et l'importation de billets en devises par les banques est réservée à la BCC ; les dépôts et retraits en espèces aux guichets restent autorisés dans les limites de la réglementation. Communiqué : aucun texte d'application ni sanction publiés au 11/12/2026. | BCC, « Réforme du 9 avril 2027 : la BCC précise les modalités aux banques », 10/11/2026 ; annonce du Comité de politique monétaire du 09/04/2026 | https://www.bcc.cd/articles/monnaie-et-paiements/reforme-9-avril-2027-bcc-precise-modalites-banques | MOYENNE | ? |
 
 ## Choix de produit (hors réglementation)
 
@@ -32,3 +33,4 @@ Zone : RDC (BCC) · Thème : LBC/FT applicable aux COOPEC et IMF · Rédigé le 
 - NON TROUVÉ : instructions BCC LBC/FT postérieures à 2006 applicables aux IMF/COOPEC (modifications 3 et 4 des Instructions 15 et 15 bis à lire sur bcc.cd).
 - À vérifier : loi n° 25/048 du 1er juillet 2025 modifiant la loi 22/068 (mention BASSE, non lue).
 - À vérifier : durée de conservation fixée par la loi 22/068 (peut différer des 10 ans de l'Instruction 15).
+- Mesure du 09/04/2027 (RDC-LBC-015) : texte d'application, seuils éventuels et sanctions non publiés ; statut des remboursements de crédit et des frais payés en USD espèces au guichet d'une IMF NON TROUVÉ (dépôt/retrait autorisés, paiement de biens et services interdits).

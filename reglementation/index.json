@@ -7169,10 +7169,28 @@
   "abrogee_par": ""
  },
  {
+  "id": "RDC-LBC-015",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/lbc-ft.md",
+  "ligne": 23,
+  "date": "",
+  "type": "regle",
+  "theme": "lbc-ft",
+  "regle": "À compter du 09/04/2027, les paiements de biens et de services en espèces en devises étrangères sont interdits et l'importation de billets en devises par les banques est réservée à la BCC ; les dépôts et retraits en espèces aux guichets restent autorisés dans les limites de la réglementation. Communiqué : aucun texte d'application ni sanction publiés au 11/12/2026.",
+  "source": "BCC, « Réforme du 9 avril 2027 : la BCC précise les modalités aux banques », 10/11/2026 ; annonce du Comité de politique monétaire du 09/04/2026",
+  "url": "https://www.bcc.cd/articles/monnaie-et-paiements/reforme-9-avril-2027-bcc-precise-modalites-banques",
+  "confiance": "MOYENNE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [],
+  "abrogee_par": ""
+ },
+ {
   "zone": "RDC-BCC",
   "theme": "lbc-ft",
   "fichier": "rdc-bcc/lbc-ft.md",
-  "ligne": 26,
+  "ligne": 27,
   "date": "",
   "texte": "Seuils internes d'alerte (montants, fréquence), scoring de risque client, KYC simplifié par produit : à définir ; les seuils légaux de déclaration de la loi 22/068 ne sont pas connus ici.",
   "id": "CHX-RDC-LBC-01",
@@ -7182,7 +7200,7 @@
   "zone": "RDC-BCC",
   "theme": "lbc-ft",
   "fichier": "rdc-bcc/lbc-ft.md",
-  "ligne": 27,
+  "ligne": 28,
   "date": "",
   "texte": "Modalités techniques d'archivage (10 ans) et de transmission des déclarations de soupçon (format CENAREF) : conception ERP.",
   "id": "CHX-RDC-LBC-02",
@@ -7192,7 +7210,7 @@
   "zone": "RDC-BCC",
   "theme": "lbc-ft",
   "fichier": "rdc-bcc/lbc-ft.md",
-  "ligne": 31,
+  "ligne": 32,
   "date": "",
   "texte": "NON TROUVÉ : texte officiel de la loi 22/068 et seuils (montants d'identification des clients occasionnels, déclaration d'opérations en espèces).",
   "id": "LAC-RDC-LBC-01",
@@ -7202,7 +7220,7 @@
   "zone": "RDC-BCC",
   "theme": "lbc-ft",
   "fichier": "rdc-bcc/lbc-ft.md",
-  "ligne": 32,
+  "ligne": 33,
   "date": "",
   "texte": "NON TROUVÉ : instructions BCC LBC/FT postérieures à 2006 applicables aux IMF/COOPEC (modifications 3 et 4 des Instructions 15 et 15 bis à lire sur bcc.cd).",
   "id": "LAC-RDC-LBC-02",
@@ -7212,7 +7230,7 @@
   "zone": "RDC-BCC",
   "theme": "lbc-ft",
   "fichier": "rdc-bcc/lbc-ft.md",
-  "ligne": 33,
+  "ligne": 34,
   "date": "",
   "texte": "À vérifier : loi n° 25/048 du 1er juillet 2025 modifiant la loi 22/068 (mention BASSE, non lue).",
   "id": "LAC-RDC-LBC-03",
@@ -7222,10 +7240,20 @@
   "zone": "RDC-BCC",
   "theme": "lbc-ft",
   "fichier": "rdc-bcc/lbc-ft.md",
-  "ligne": 34,
+  "ligne": 35,
   "date": "",
   "texte": "À vérifier : durée de conservation fixée par la loi 22/068 (peut différer des 10 ans de l'Instruction 15).",
   "id": "LAC-RDC-LBC-04",
+  "type": "lacune"
+ },
+ {
+  "zone": "RDC-BCC",
+  "theme": "lbc-ft",
+  "fichier": "rdc-bcc/lbc-ft.md",
+  "ligne": 36,
+  "date": "",
+  "texte": "Mesure du 09/04/2027 (RDC-LBC-015) : texte d'application, seuils éventuels et sanctions non publiés ; statut des remboursements de crédit et des frais payés en USD espèces au guichet d'une IMF NON TROUVÉ (dépôt/retrait autorisés, paiement de biens et services interdits).",
+  "id": "LAC-RDC-LBC-05",
   "type": "lacune"
  },
  {
@@ -8771,7 +8799,7 @@
   "type": "choix"
  },
  {
-  "id": "IMP-RDC-543",
+  "id": "IMP-RDC-545",
   "type": "implementation",
   "zone": "RDC-BCC",
   "theme": "taux-usure",
@@ -8786,7 +8814,7 @@
   "note": "RDC : aucun plafond légal trouvé, donc aucun seuil pré-rempli ni blocage ; TEG seulement restitué"
  },
  {
-  "id": "IMP-RDC-544",
+  "id": "IMP-RDC-546",
   "type": "implementation",
   "zone": "RDC-BCC",
   "theme": "taux-usure",
@@ -8829,6 +8857,22 @@
   "texte": "À vérifier : modifications des Instructions 37, 38, 40 depuis le recueil d'août 2019.",
   "id": "LAC-RDC-TAU-03",
   "type": "lacune"
+ },
+ {
+  "id": "TXT-RDC-001",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/textes.md",
+  "ligne": 9,
+  "date": "",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Réforme du 9 avril 2027 : interdiction des paiements de biens et services en espèces en devises étrangères (communiqué aux banques)",
+  "numero": "sans numéro (communiqué)",
+  "date_texte": "2026-11-10",
+  "autorite": "Banque centrale du Congo",
+  "statut_texte": "projet",
+  "url": "https://www.bcc.cd/articles/monnaie-et-paiements/reforme-9-avril-2027-bcc-precise-modalites-banques",
+  "lecture": "lu"
  },
  {
   "id": "OHADA-GEN-001",
@@ -14580,7 +14624,7 @@
   "date_question": "2026-12-11"
  },
  {
-  "id": "IMP-UEMOA-897",
+  "id": "IMP-UEMOA-900",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14598,7 +14642,7 @@
   "note": "Une garantie du dossier par membre (type de la ligne « caution solidaire », catégorie personnelle, du produit), valeur = montant du crédit moins la quote-part, au premier décaissement d'un dossier réparti ; levée avec les autres garanties quand le crédit est soldé."
  },
  {
-  "id": "IMP-UEMOA-898",
+  "id": "IMP-UEMOA-901",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14614,7 +14658,7 @@
   "note": "Compte de la garantie = compte comptable du type de garantie, contrepartie = « compte de contrepartie hors bilan » du type ; écriture seulement si les deux comptes existent dans le plan de l'institution ; journal du type d'opération GARANTIE_HORS_BILAN (défaut OD). Aucun compte en dur."
  },
  {
-  "id": "IMP-UEMOA-899",
+  "id": "IMP-UEMOA-902",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14631,7 +14675,7 @@
   "note": "Épargne obligatoire = taux de la ligne de caution en épargne × quote-part, virée du DAV du membre vers son compte du produit d'épargne caution (bloqué) ; garantie financière du dossier sans décote, seule déduite de la base de provision selon la catégorie réglementaire de la ligne."
  },
  {
-  "id": "IMP-UEMOA-900",
+  "id": "IMP-UEMOA-903",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14647,7 +14691,7 @@
   "note": "Ligne obligatoire satisfaite par les garanties des membres pour un dossier réparti ; garde son sens habituel sinon."
  },
  {
-  "id": "IMP-UEMOA-901",
+  "id": "IMP-UEMOA-904",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -15583,7 +15627,7 @@
   "date": "",
   "type": "regle",
   "theme": "lbc-ft",
-  "regle": "Déclaration à la CENTIF des transactions en espèces d'un montant égal ou supérieur à un seuil fixé par une instruction de la BCEAO (opération unique ou opérations liées), avec vigilance renforcée sur les dépôts d'espèces inhabituels. Le texte de loi ne chiffre pas le seuil.",
+  "regle": "Déclaration à la CENTIF des transactions en espèces d'un montant égal ou supérieur à un seuil fixé par une instruction de la BCEAO (opération unique ou opérations liées), avec vigilance renforcée sur les dépôts d'espèces inhabituels. Le texte de loi ne chiffre pas le seuil. [abrogée par UEMOA-LBC-012]",
   "source": "Projet de loi uniforme relative à la LBC/FT dans les États membres de l'UMOA, annexe à la Décision n°26 du 02/07/2015/CM/UMOA, art. 15",
   "url": "https://www.bceao.int/sites/default/files/2017-11/annexe_a_la_decision_no_26_portant_adoption_du_projet_de_loi_uniforme_lbc_ft.pdf",
   "confiance": "HAUTE",
@@ -15591,7 +15635,7 @@
   "note_verif": "Art. 15 : seuil fixé par instruction BCEAO, non chiffré dans la loi [LBC].",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "UEMOA-LBC-012"
  },
  {
   "id": "UEMOA-LBC-008",
@@ -15601,7 +15645,7 @@
   "date": "",
   "type": "regle",
   "theme": "lbc-ft",
-  "regle": "Interdiction du paiement en espèces ou par instrument au porteur d'une dette d'un montant égal ou supérieur à un seuil fixé par instruction de la BCEAO.",
+  "regle": "Interdiction du paiement en espèces ou par instrument au porteur d'une dette d'un montant égal ou supérieur à un seuil fixé par instruction de la BCEAO. [abrogée par UEMOA-LBC-015]",
   "source": "Projet de loi uniforme relative à la LBC/FT dans les États membres de l'UMOA, annexe à la Décision n°26 du 02/07/2015/CM/UMOA, art. 13",
   "url": "https://www.bceao.int/sites/default/files/2017-11/annexe_a_la_decision_no_26_portant_adoption_du_projet_de_loi_uniforme_lbc_ft.pdf",
   "confiance": "HAUTE",
@@ -15609,7 +15653,7 @@
   "note_verif": "Art. 13 [LBC] (seuil par instruction).",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "UEMOA-LBC-015"
  },
  {
   "id": "UEMOA-LBC-009",
@@ -15666,10 +15710,86 @@
   "abrogee_par": ""
  },
  {
+  "id": "UEMOA-LBC-012",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/lbc-ft.md",
+  "ligne": 24,
+  "date": "",
+  "type": "regle",
+  "theme": "lbc-ft",
+  "regle": "Les institutions financières (dont les SFD) déclarent à la CENTIF les transactions en espèces d'un montant égal ou supérieur à 15 000 000 FCFA, opération unique ou opérations qui apparaissent liées. [remplace UEMOA-LBC-007]",
+  "source": "Décision n°021 du 21/12/2023/CM/UMOA fixant les montants des seuils de la loi uniforme LBC/FT/FP, art. 8 (application de l'art. 72 de la loi)",
+  "url": "https://decfinex.tresor.gouv.ci/decfinex/wp-content/uploads/2024/02/DECISION21-12-2023.PDF",
+  "confiance": "HAUTE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [
+   "UEMOA-LBC-007"
+  ],
+  "abrogee_par": ""
+ },
+ {
+  "id": "UEMOA-LBC-013",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/lbc-ft.md",
+  "ligne": 25,
+  "date": "",
+  "type": "regle",
+  "theme": "lbc-ft",
+  "regle": "Identification et vérification d'identité du client (permanent ou occasionnel) et du bénéficiaire effectif lors de transactions multiples en espèces, en monnaie nationale ou en devise, qui dépassent au total 9 000 000 FCFA pour une même personne en une journée ou selon une fréquence inhabituelle ; un État peut fixer plus strict.",
+  "source": "Décision n°021 du 21/12/2023/CM/UMOA, art. 3 (application de l'art. 17 de la loi uniforme)",
+  "url": "https://decfinex.tresor.gouv.ci/decfinex/wp-content/uploads/2024/02/DECISION21-12-2023.PDF",
+  "confiance": "HAUTE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [],
+  "abrogee_par": ""
+ },
+ {
+  "id": "UEMOA-LBC-014",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/lbc-ft.md",
+  "ligne": 26,
+  "date": "",
+  "type": "regle",
+  "theme": "lbc-ft",
+  "regle": "Examen particulier obligatoire : tout paiement en espèces ou au porteur, unitaire ou total, égal ou supérieur à 50 000 000 FCFA ; toute opération égale ou supérieure à 10 000 000 FCFA réalisée dans des conditions inhabituelles de complexité ou sans justification économique apparente.",
+  "source": "Décision n°021 du 21/12/2023/CM/UMOA, art. 4 (application des art. 21 et 48 de la loi uniforme)",
+  "url": "https://decfinex.tresor.gouv.ci/decfinex/wp-content/uploads/2024/02/DECISION21-12-2023.PDF",
+  "confiance": "HAUTE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [],
+  "abrogee_par": ""
+ },
+ {
+  "id": "UEMOA-LBC-015",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/lbc-ft.md",
+  "ligne": 27,
+  "date": "",
+  "type": "regle",
+  "theme": "lbc-ft",
+  "regle": "Le paiement d'une dette en espèces ou par instrument négociable au porteur est interdit à partir de 5 000 000 FCFA (opération unique ou liées), sauf paiements entre personnes physiques n'agissant pas pour des besoins professionnels ; en vigueur le 16/07/2024. [remplace UEMOA-LBC-008]",
+  "source": "Instruction BCEAO n°233/07/2024 fixant le seuil pour le paiement d'une dette en espèces, art. 1 et 2 (abroge l'Instr. n°009-09-2017)",
+  "url": "https://www.droitmediasfinance.com/index.php/actualites/droit-bancaire/817-bceao-lcb-ft-deux-instructions-fixent-a-fcfa-5-millions-le-seuil-des-declarations-despeces-et-de-paiement-des-dettes-en-especes",
+  "confiance": "MOYENNE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [
+   "UEMOA-LBC-008"
+  ],
+  "abrogee_par": ""
+ },
+ {
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 29,
+  "ligne": 33,
   "date": "",
   "texte": "Niveaux de KYC graduels (comptes simplifiés, seuils d'ouverture), scoring de risque client, paramétrage des alertes de transactions : choix du SFD dans le cadre des articles 18-20 et 51-54 (vigilance) et de son programme interne.",
   "id": "CHX-UEMOA-LBC-01",
@@ -15679,7 +15799,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 30,
+  "ligne": 34,
   "date": "",
   "texte": "Périodicité de mise à jour des fiches clients, formats d'archivage numérique : définis par les procédures internes (Instr. 007-09-2017, art. 5).",
   "id": "CHX-UEMOA-LBC-02",
@@ -15689,9 +15809,9 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 34,
+  "ligne": 38,
   "date": "",
-  "texte": "Seuils en FCFA (déclaration des transactions en espèces, interdiction de paiement en espèces) : renvoyés à une instruction BCEAO non retrouvée — NON TROUVÉ.",
+  "texte": "Seuils en FCFA (déclaration des transactions en espèces, interdiction de paiement en espèces) : trouvés le 2026-12-11 (veille Caisse) → UEMOA-LBC-012 à 015. Texte de la loi uniforme LBC/FT/FP de 2023 (art. 72) non relu.",
   "id": "LAC-UEMOA-LBC-01",
   "type": "lacune"
  },
@@ -15699,7 +15819,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 35,
+  "ligne": 39,
   "date": "",
   "texte": "Directive n°02/2015/CM/UEMOA et loi uniforme définitive (dates de signature des lois nationales) non lues ; le texte lu est le PROJET annexé à la Décision n°26.",
   "id": "LAC-UEMOA-LBC-02",
@@ -15709,7 +15829,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 36,
+  "ligne": 40,
   "date": "",
   "texte": "Articles 19-25, 28-34, 40-58 (vigilance renforcée, PPE, tiers) non résumés ici ; peuvent imposer des contraintes de produit (comptes anonymes, virements) à extraire dans un second passage.",
   "id": "LAC-UEMOA-LBC-03",
@@ -15719,7 +15839,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 37,
+  "ligne": 41,
   "date": "",
   "texte": "Évolution récente (nouvelle loi LBC/FT, listes de pays) NON VÉRIFIÉE.",
   "id": "LAC-UEMOA-LBC-04",
@@ -16580,7 +16700,7 @@
   ]
  },
  {
-  "id": "IMP-UEMOA-1028",
+  "id": "IMP-UEMOA-1035",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -16596,7 +16716,7 @@
   "note": "lignes I11_GRP_BENEF, I11_RECOUV_REALISES, I11_RECOUV_ATTENDUS = REPLI(calcul Crédit, saisie)"
  },
  {
-  "id": "IMP-UEMOA-1029",
+  "id": "IMP-UEMOA-1036",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -16844,7 +16964,7 @@
   "type": "choix"
  },
  {
-  "id": "IMP-UEMOA-1042",
+  "id": "IMP-UEMOA-1049",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16860,7 +16980,7 @@
   "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
  },
  {
-  "id": "IMP-UEMOA-1043",
+  "id": "IMP-UEMOA-1050",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16876,7 +16996,7 @@
   "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
  },
  {
-  "id": "IMP-UEMOA-1044",
+  "id": "IMP-UEMOA-1051",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16891,7 +17011,7 @@
   "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
  },
  {
-  "id": "IMP-UEMOA-1045",
+  "id": "IMP-UEMOA-1052",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16944,5 +17064,53 @@
   "texte": "Mode de publication au Journal officiel par État (dates nationales) : non vérifié.",
   "id": "LAC-UEMOA-USU-04",
   "type": "lacune"
+ },
+ {
+  "id": "TXT-UEMOA-001",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/textes.md",
+  "ligne": 9,
+  "date": "",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Décision fixant les montants des seuils pour la mise en œuvre de la loi uniforme LBC/FT/FP",
+  "numero": "n°021/CM/UMOA",
+  "date_texte": "2023-12-21",
+  "autorite": "Conseil des ministres de l'UMOA",
+  "statut_texte": "en vigueur",
+  "url": "https://decfinex.tresor.gouv.ci/decfinex/wp-content/uploads/2024/02/DECISION21-12-2023.PDF",
+  "lecture": "lu en partie (art. 1 à 9)"
+ },
+ {
+  "id": "TXT-UEMOA-002",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/textes.md",
+  "ligne": 10,
+  "date": "",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Instruction fixant le seuil pour le paiement d'une dette en espèces ou par instruments négociables au porteur",
+  "numero": "n°233/07/2024",
+  "date_texte": "2024-07-16",
+  "autorite": "BCEAO",
+  "statut_texte": "en vigueur",
+  "url": "https://www.droitmediasfinance.com/index.php/actualites/droit-bancaire/817-bceao-lcb-ft-deux-instructions-fixent-a-fcfa-5-millions-le-seuil-des-declarations-despeces-et-de-paiement-des-dettes-en-especes",
+  "lecture": "lu en partie (reproduction des art. 1 et 2)"
+ },
+ {
+  "id": "TXT-UEMOA-003",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/textes.md",
+  "ligne": 11,
+  "date": "",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Instruction fixant le seuil pour la déclaration des transports physiques internationaux d'espèces et instruments négociables au porteur",
+  "numero": "n°231/07/2024",
+  "date_texte": "2024-07-16",
+  "autorite": "BCEAO",
+  "statut_texte": "en vigueur",
+  "url": "https://www.droitmediasfinance.com/index.php/actualites/droit-bancaire/817-bceao-lcb-ft-deux-instructions-fixent-a-fcfa-5-millions-le-seuil-des-declarations-despeces-et-de-paiement-des-dettes-en-especes",
+  "lecture": "lu en partie (art. 1)"
  }
 ]
