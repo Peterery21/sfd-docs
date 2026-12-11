@@ -594,9 +594,14 @@ Classes : 1 ressources durables (10 dotation, 11 réserves, 12 report à nouveau
 | OHADA-ART-001 | Les établissements de microfinance et établissements de crédit ne sont pas assujettis au SYSCOHADA : un SFD ne produit pas le jeu d'états SYSCOHADA comme états réglementaires. Il relève de son référentiel sectoriel (UEMOA : RCSFD, instruction BCEAO n°025-02-2009 ; CEMAC : PCEMF ; RDC : PCCI, instr. 006). | AUDCIF art. 5 al. 3 ; dossiers `uemoa-bceao`, `cemac-beac`, `rdc-bcc` du dépôt | S2 | HAUTE (exclusion) / MOYENNE (renvois sectoriels, non relus ici) | ? |
 | OHADA-ART-002 | Une association ou entité à but non lucratif soumise à un système de comptabilité à régime particulier est hors SYCEBNL : un SFD associatif (IMF constituée en association) tenu par le RCSFD/PCEMF/PCCI n'applique donc pas le SYCEBNL. | SYCEBNL art. 2 al. 3 | S1 | HAUTE (texte) ; application aux SFD = lecture du rédacteur (BASSE) | ? |
 | OHADA-ART-003 | Une entité commerciale ou une entité non financière cliente d'EDIP (société, GIE, coopérative non financière, association, projet de développement) relève du SYSCOHADA (système normal ou SMT) ou du SYCEBNL selon sa nature et ses ressources. Les sociétés coopératives sont dans le champ de comptabilité financière (AUDCIF art. 2). | AUDCIF art. 2, 5 ; SYCEBNL art. 1-2 | S1, S2 | HAUTE | ? |
-| OHADA-ART-004 | Un SFD qui exerce aussi une activité non financière hors agrément (rare) ou dont un texte national l'imposerait pourrait devoir produire des états OHADA complémentaires, ainsi que la DSF fiscale : NON TROUVÉ (aucun texte lu). | — | — | BASSE | ? |
 
 Conséquence produit : SFD → paquets UEMOA/CEMAC/RDC existants ; entreprises → `SYSN-*` ; associations/ONG/projets → `EBNL-*` selon l'option système normal / SMT. L'existant `uemoa-bceao-sycebnl.yml` applique le SYCEBNL à des « IMF à but non lucratif » : voir d).
+
+## Questions ouvertes (suivi)
+
+| id | question | règles liées | qui tranche | statut | date |
+|----|----|----|----|----|----|
+| Q-OHADA-EFI-001 | Un SFD qui exerce aussi une activité non financière hors agrément, ou qu'un texte national y oblige, doit-il produire des états OHADA complémentaires et la DSF fiscale ? Aucun texte lu (ex-OHADA-ART-004, BASSE). | OHADA-ART-001, OHADA-ART-002 | conformité / expert-comptable du pays | ouverte | 2026-12-11 |
 
 ## d) Écart vs l'existant
 
@@ -637,7 +642,7 @@ Conséquence produit : SFD → paquets UEMOA/CEMAC/RDC existants ; entreprises �
 - Footnote (1) du TFT SYSCOHADA (FB, FE) et formules officielles de FF-FQ (acquisitions brutes issues de la note 3A) : non lues.
 - Délai de dépôt fiscal (DSF) par pays et variantes (CI, Togo, Cameroun, RDC, autres) : NON TROUVÉ ; Togo OTR et Cameroun DGI seulement signalés.
 - Date de première application du SYCEBNL aux comptes : 01/01/2024 (art. 28) ; modalités de transition (bilan d'ouverture) : non lues.
-- Obligations d'un SFD associatif au titre du SYCEBNL ou de la DSF : NON TROUVÉ (OHADA-ART-004).
+- Obligations d'un SFD associatif au titre du SYCEBNL ou de la DSF : NON TROUVÉ (Q-OHADA-EFI-001).
 - Audit : pas de seuil SMT SYCEBNL pour l'auditeur (art. 19 s'applique aux EBNL en général, trois critères alternatifs).
 - Conservation 10 ans (AUDCIF art. 24, rendu applicable par SYCEBNL art. 3) : voir `conservation.md` ; confiance revue à la hausse (texte lu).
 

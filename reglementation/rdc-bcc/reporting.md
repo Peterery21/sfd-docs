@@ -13,34 +13,34 @@
 
 Destinataire : DSIF-BCC, par e-mail microfinance@bcc.cd ou Entités Provinciales (009 art. 2). Assujettis : COOPEC et IMF. Format : électronique « FinA ». Aucun code officiel → codes `RDC-REP-NNN`. Délai mensuel : 15e jour calendaire du mois suivant. Vérification : `?`.
 
-| code | intitulé | source | périodicité | délai | confiance | vérif |
-|---|---|---|---|---|---|---|
-| RDC-REP-001 | Bilan actif/passif | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-002 | Tableau de formation de résultat | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-003 | Tableau de flux de trésorerie | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-004 | Engagements normaux | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-005 | Engagements litigieux | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-006 | Ventilation des crédits | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-007 | Ventilation des dépôts | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-008 | Avoirs auprès faîtière / IF | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-009 | Engagements reçus faîtière / IF | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-010 | Avoirs et engagements par monnaies | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-011 | Créances en retard et provisions | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-012 | Hors bilan litigieux | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-013 | Encours crédits AGR | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-014 | Balance âgée par bénéficiaire | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-015 | Balance âgée par nature | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-016 | Emprunts et dettes M/LT | 009 art. 1A | mensuelle | J+15 | HAUTE | ? |
-| RDC-REP-017 | Bilan certifié | 009 art. 1B | annuelle | 6 mois COOPEC / 4 mois IMF | HAUTE | ? |
-| RDC-REP-018 | Compte d'exploitation certifié | 009 art. 1B | annuelle | idem | HAUTE | ? |
-| RDC-REP-019..022 | Annexes annuelles : ventilation crédits, ventilation dépôts, créances en retard et provisions, balance âgée par nature | 009 art. 1B | annuelle | idem | HAUTE | ? |
-| RDC-REP-023..027 | Rapport de contrôle interne global ; mémorandum de gouvernance ; plan d'affaires triennal ; plan de continuité ; PV d'AG | 009 art. 1B | annuelle | idem | HAUTE | ? |
-| RDC-REP-028 | Rapport d'activités annuel (modèle en annexe) | 009 art. 3 | annuelle | NON TROUVÉ | HAUTE | ? |
-| RDC-REP-029 | Ratios prudentiels | 009 annexe rubr. 6 ; Instr. 002 art. 6-43 | annuelle (rapport) ; respect permanent (002 art. 2) | NON TROUVÉ | HAUTE | ? |
-| RDC-REP-030 | Indicateurs de performance | Instr. 004 art. 3-8 + annexe | annuelle (rapport) | NON TROUVÉ | HAUTE | ? |
-| RDC-REP-031 | Conditions de banque | Instr. 40 du 03/01/2019, art. 2, 3, 12 (recueil BCC 2019, legalrdc.com) | trimestrielle | NON TROUVÉ | MOYENNE | ? |
-| RDC-REP-032 | Déclaration de soupçon (CENAREF) | Instr. 15 modif. 2 du 15/12/2006, art. 12-16 (loi 22/068 non lue) | événementielle | NON TROUVÉ | MOYENNE | ? |
-| RDC-REP-033 | Centrale des risques | NON TROUVÉ | NON TROUVÉ | NON TROUVÉ | BASSE | ? |
+| code | intitulé | source | URL | périodicité | délai | confiance | vérif |
+|---|---|---|---|---|---|---|---|
+| RDC-REP-001 | Bilan actif/passif | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-002 | Tableau de formation de résultat | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-003 | Tableau de flux de trésorerie | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-004 | Engagements normaux | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-005 | Engagements litigieux | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-006 | Ventilation des crédits | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-007 | Ventilation des dépôts | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-008 | Avoirs auprès faîtière / IF | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-009 | Engagements reçus faîtière / IF | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-010 | Avoirs et engagements par monnaies | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-011 | Créances en retard et provisions | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-012 | Hors bilan litigieux | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-013 | Encours crédits AGR | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-014 | Balance âgée par bénéficiaire | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-015 | Balance âgée par nature | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-016 | Emprunts et dettes M/LT | 009 art. 1A | idem RDC-RPT-101 | mensuelle | J+15 | HAUTE | ? |
+| RDC-REP-017 | Bilan certifié | 009 art. 1B | idem RDC-RPT-101 | annuelle | 6 mois COOPEC / 4 mois IMF | HAUTE | ? |
+| RDC-REP-018 | Compte d'exploitation certifié | 009 art. 1B | idem RDC-RPT-101 | annuelle | idem | HAUTE | ? |
+| RDC-REP-019..022 | Annexes annuelles : ventilation crédits, ventilation dépôts, créances en retard et provisions, balance âgée par nature | 009 art. 1B | idem RDC-RPT-101 | annuelle | idem | HAUTE | ? |
+| RDC-REP-023..027 | Rapport de contrôle interne global ; mémorandum de gouvernance ; plan d'affaires triennal ; plan de continuité ; PV d'AG | 009 art. 1B | idem RDC-RPT-101 | annuelle | idem | HAUTE | ? |
+| RDC-REP-028 | Rapport d'activités annuel (modèle en annexe) | 009 art. 3 | idem RDC-RPT-101 | annuelle | NON TROUVÉ | HAUTE | ? |
+| RDC-REP-029 | Ratios prudentiels | 009 annexe rubr. 6 ; Instr. 002 art. 6-43 | idem RDC-RPT-105 | annuelle (rapport) ; respect permanent (002 art. 2) | NON TROUVÉ | HAUTE | ? |
+| RDC-REP-030 | Indicateurs de performance | Instr. 004 art. 3-8 + annexe | https://resources.bcc.cd/publications/documents-surveillance-if/instruction-n.-004_aux_institutions_de_microfinance_relative_aux_indicateurs_de_performance.pdf | annuelle (rapport) | NON TROUVÉ | HAUTE | ? |
+| RDC-REP-031 | Conditions de banque | Instr. 40 du 03/01/2019, art. 2, 3, 12 (recueil BCC 2019, legalrdc.com) | idem RDC-RPT-104 | trimestrielle | NON TROUVÉ | MOYENNE | ? |
+| RDC-REP-032 | Déclaration de soupçon (CENAREF) | Instr. 15 modif. 2 du 15/12/2006, art. 12-16 (loi 22/068 non lue) | idem RDC-LBC-001 | événementielle | NON TROUVÉ | MOYENNE | ? |
+| RDC-REP-033 | Centrale des risques | NON TROUVÉ | idem RDC-RPT-109 | NON TROUVÉ | NON TROUVÉ | BASSE | ? |
 
 Astreinte de retard : 009 art. 4, « selon les tarifs de la BCC » — montant NON TROUVÉ.
 

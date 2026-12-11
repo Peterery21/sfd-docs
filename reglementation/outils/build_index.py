@@ -92,11 +92,17 @@ for d in sorted(p.name for p in root.iterdir() if p.is_dir() and not p.name.star
         dl = dates_lignes(f)
         changed, section, entete, n_txt, code_theme = False, '', None, 0, None
         n_chx = n_lac = 0
+        # Clés de source locales (S1, S2…) : tableau de sources du fichier, 1re cellule = clé, URL http dans la ligne
+        sources_loc = {}
+        for l in lines:
+            mk = re.match(r'^\|\s*([A-Z]\d{1,2})\s*\|.*?(https?://[^\s)>\]|]+)', l)
+            if mk: sources_loc.setdefault(mk.group(1), mk.group(2))
+        url_prec = ''
         for i, line in enumerate(lines):
             if line.startswith('## '):
-                section, entete = line[3:].strip().lower(), None; continue
+                section, entete, url_prec = line[3:].strip().lower(), None, ''; continue
             if not line.startswith('|'):
-                entete = None
+                entete, url_prec = None, ''
                 if line.lstrip().startswith(('- ', '* ')) and section.startswith(('choix de produit', 'lacunes')):
                     txt = line.lstrip()[2:].strip()
                     code_theme = code_theme or THEMES.get(f.stem, {}).get('code', 'GEN')
@@ -163,15 +169,37 @@ for d in sorted(p.name for p in root.iterdir() if p.is_dir() and not p.name.star
             if apply and c[-1] != v:
                 c[-1] = v; lines[i] = '| ' + ' | '.join(c) + ' |'; changed = True
             url = next((h for x in c[2:] for h in re.findall(r'https?://[^\s)>\]]+', x)), c[3])
+            # Renvois : « idem » = URL de la règle précédente du tableau ; « idem <id> » = URL de cette règle ; S1, S2… = tableau de sources du fichier
+            url_ref = ''
+            if not url.startswith('http'):
+                mi = re.match(r'^idem\b\s*((?:DEC-|Q-)?[A-Z]+-[A-Z0-9]+-\d+)?', url, re.I)
+                cles = re.findall(r'\b([A-Z]\d{1,2})\b', url)
+                if mi and mi.group(1):
+                    url = next((r['url'] for r in rows if r['id'] == mi.group(1) and r.get('url', '').startswith('http')), url)
+                    url_ref = '' if url.startswith('http') else mi.group(1)
+                elif mi and url_prec: url = url_prec
+                elif cles and all(k in sources_loc for k in cles): url = sources_loc[cles[0]]
             conf = re.search(r'HAUTE|MOYENNE|BASSE', ' '.join(c[3:]))
             if not c[2] or c[2] in ('—', '-', '?'): erreurs.append(f'{rel}:{i+1} : règle {rid} sans source')
-            if not (url.startswith('http') or re.match(r'^\[[^\]]+\]', url)): erreurs.append(f'{rel}:{i+1} : règle {rid} sans URL (http ou [CLE] du README)')
+            if not url_ref and not (url.startswith('http') or re.match(r'^\[[^\]]+\]', url)): erreurs.append(f'{rel}:{i+1} : règle {rid} sans URL (http ou [CLE] du README)')
             if not conf: erreurs.append(f'{rel}:{i+1} : règle {rid} : confiance HAUTE/MOYENNE/BASSE absente')
+            url_prec = url if url.startswith('http') else url_prec
             if any(n > 15 for n in mots_citations(c[1])): alertes.append(f'{rel}:{i+1} : règle {rid} : citation de plus de 15 mots')
             rows.append(dict(base, type='regle', theme=theme_f, regle=c[1], source=c[2], url=url,
-                             confiance=conf[0] if conf else '', statut=v, note_verif=verd.get(rid, ('', ''))[1][:300], corrige_apres_verif=rid in CORRIGES,
+                             url_ref=url_ref, confiance=conf[0] if conf else '', statut=v, note_verif=verd.get(rid, ('', ''))[1][:300], corrige_apres_verif=rid in CORRIGES,
                              remplace=re.findall(r'\[remplace ([A-Z]+-[A-Z0-9]+-\d+)\]', c[1]), abrogee_par=(re.findall(r'\[abrogée par ([A-Z]+-[A-Z0-9]+-\d+)\]', c[1]) or [''])[0]))
         if changed and not check_only: f.write_text('\n'.join(lines) + '\n', encoding='utf-8')
+
+# Renvois « idem <id> » : URL de la règle visée (renvoi en chaîne admis)
+_urls = {r['id']: r for r in rows if r['type'] == 'regle'}
+for _ in range(3):
+    for r in rows:
+        if r.get('url_ref') and r['url_ref'] in _urls and _urls[r['url_ref']]['url'].startswith('http') and not _urls[r['url_ref']].get('url_ref'):
+            r['url'] = _urls[r['url_ref']]['url']; r['url_ref'] = ''
+for r in rows:
+    if r.get('url_ref'):
+        erreurs.append(f"{r['fichier']}:{r['ligne']} : règle {r['id']} sans URL (renvoi idem {r['url_ref']} non résolu)")
+    r.pop('url_ref', None)
 
 # Liens : références vers des ids connus, implémentations rattachées, abrogations réciproques
 def _id_err(e):

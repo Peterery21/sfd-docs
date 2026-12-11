@@ -22,7 +22,7 @@ Aucun compte déduit par analogie : si un compte est cité, il vient d'un plan c
 
 Tout agent peut ajouter du contenu, jamais en supprimer. `index.json`, la table de chiffres d'`INDEX.md` et `site/index.html` sont **générés** (`python3 outils/build_index.py`) : ne jamais les modifier à la main ; en cas de conflit git, les régénérer.
 
-5. **Règles** : ligne ajoutée **en fin** de la table « Règles » du fichier thème, au format ci-dessus. Prochain id : `python3 ../../scripts/claude/regles.py --prochain <zone>/<thème>.md`. `URL` = lien `http(s)` vers le texte (ou référence `[CLE]` déjà définie dans le README de la zone). Nouvelle règle : `vérification` = `?`.
+5. **Règles** : ligne ajoutée **en fin** de la table « Règles » du fichier thème, au format ci-dessus. Prochain id : `python3 ../../scripts/claude/regles.py --prochain <zone>/<thème>.md`. `URL` = lien `http(s)` vers le texte (ou référence `[CLE]` déjà définie dans le README de la zone). Renvois admis, résolus par `build_index.py` : `idem` = URL de la règle précédente du même tableau ; `idem <id>` = URL de cette règle ; `S1`, `S2`… = clé du tableau de sources du fichier. Nouvelle règle : `vérification` = `?`.
    - Règle modifiée par un texte plus récent : ne pas réécrire l'ancienne. Ajouter la nouvelle avec `[remplace <id>]` à la fin du résumé, et ajouter `[abrogée par <id>]` à la fin du résumé de l'ancienne.
    - Correction d'une erreur (mauvais article, mauvaise date) : corriger dans la ligne, remettre `vérification` à `?`, ajouter l'id à `corriges_apres_verif` de `_config.yml` si c'était un ✘.
 6. **Décisions produit / instructions EDIP** (choix ou interprétation retenus là où le texte laisse le choix ou se tait), table « Décisions produit (instructions EDIP) » du fichier thème :
