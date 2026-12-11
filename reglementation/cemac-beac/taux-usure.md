@@ -27,6 +27,13 @@
 - Méthode de calcul du TEG (formule actuarielle) : instruction BEAC non lue ; ne pas coder de formule sans cette instruction.
 - Les intérêts de retard et pénalités sont hors TEG (TUS-004) mais restent soumis aux conditions de banque publiées.
 
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| CEMAC-TUS-004 (voir note) | EDIP-593 | sfd-credit-service : SimulationServiceImpl (pénalités de retard hors TEG) ; test SimulationServiceImplTest « pénalités de retard hors TEG » | 2026-12-11 | Assiette du TEG : frais et assurance inclus, pénalités exclues |
+| CEMAC-TUS-010 (voir note) | EDIP-593 | sfd-credit-service : SeuilUsureServiceImpl#seuilApplicable (pays avant zone, puis catégorie de crédit) ; test SeuilUsureServiceImplTest « seuil arrêté pour le pays prime » | 2026-12-11 | Aucun seuil CEMAC pré-rempli : saisi par l'institution, par État et par trimestre |
+
 ## Lacunes / à confirmer
 
 - Instruction(s) BEAC sur le calcul, la déclaration des TEG et les astreintes : NON TROUVÉES.
