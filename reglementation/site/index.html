@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Réglementation EDIP</title>
+<meta name="claude:search" content="Consultation du corpus réglementaire de la microfinance et de la comptabilité (UEMOA, CEMAC, RDC, OHADA) utilisé pour EDIP. On y cherche une règle sourcée, une décision produit, une question ouverte ou un texte, avec filtres par zone, thème, confiance et vérification. Liste de fiches avec source, lien vers le texte officiel et liens entre règles, plus un tableau de chiffres.">
 <style>
 :root{--p:#475569;--pd:#334155;--mut:#64748b;--bg:#f3f6f9;--card:#fff;--bd:#e9ebec;--txt:#212529;
 --ok:#047857;--okb:#d1fae5;--inf:#0369a1;--infb:#e0f2fe;--wa:#b45309;--wab:#fef3c7;--da:#b91c1c;--dab:#fee2e2}
@@ -159,6 +160,7 @@ document.querySelectorAll('nav button').forEach(b => b.onclick = () => { vue = b
 $('#types').addEventListener('change', e => { e.target.checked ? typesActifs.add(e.target.value) : typesActifs.delete(e.target.value); rendre(); });
 $('#main').addEventListener('click', e => { const a = e.target.closest('a[data-id]'); if (a) { e.preventDefault(); ouvrir(a.dataset.id); } });
 if (location.hash.length > 1) ouvrir(decodeURIComponent(location.hash.slice(1))); else rendre();
+window.addEventListener('hashchange', () => { const h = decodeURIComponent(location.hash.slice(1)); if (h && parId[h] && $('#q').value !== h) ouvrir(h); });
 </script>
 </body>
 </html>
