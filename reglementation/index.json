@@ -13631,7 +13631,15 @@
   "note_verif": "p.64 (une échéance au moins impayée ; totalité de l'encours ; facultatif 0-3 mois) + plan 291-294.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "decisions": [
+   "DEC-UEMOA-CRE-004",
+   "DEC-UEMOA-CRE-006"
+  ],
+  "questions": [
+   "Q-UEMOA-CRE-003",
+   "Q-UEMOA-CRE-005"
+  ]
  },
  {
   "id": "UEMOA-CRE-009",
@@ -13721,7 +13729,15 @@
   "note_verif": "p.65 : solde restant dû = encours − dépôts en garantie ; 0-3 mois facultatif ; 2991 40 %, 2992 80 %, 2993 100 % ; plan 299.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "decisions": [
+   "DEC-UEMOA-CRE-003",
+   "DEC-UEMOA-CRE-004"
+  ],
+  "questions": [
+   "Q-UEMOA-CRE-001",
+   "Q-UEMOA-CRE-002"
+  ]
  },
  {
   "id": "UEMOA-CRE-014",
@@ -13922,10 +13938,59 @@
   "abrogee_par": ""
  },
  {
+  "id": "UEMOA-CRE-025",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 37,
+  "date": "2026-12-11",
+  "type": "regle",
+  "theme": "credit",
+  "regle": "Cautions solidaires reçues des membres : hors bilan, compte 9149 « Cautions et avals divers » (le commentaire cite « les cautions solidaires ») du poste 914 Garanties reçues des membres, bénéficiaires ou clients. 914 est crédité du montant de l'engagement par le débit de 981, puis débité à la tombée de l'engagement par le crédit de 981. Classe 9 tenue en version développée.",
+  "source": "RCSFD UMOA version développée, 1re éd. (ISBN 978-2-916140-08-7), classe 9, contenu et fonctionnement des comptes 913-914",
+  "url": "https://microfinance.tresor.gouv.ci/micro/wp-content/uploads/2019/11/RCSSFD.pdf",
+  "confiance": "MOYENNE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [],
+  "abrogee_par": "",
+  "decisions": [
+   "DEC-UEMOA-CRE-002",
+   "DEC-UEMOA-CRE-005"
+  ],
+  "questions": [
+   "Q-UEMOA-CRE-001"
+  ]
+ },
+ {
+  "id": "UEMOA-CRE-026",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 38,
+  "date": "2026-12-11",
+  "type": "regle",
+  "theme": "credit",
+  "regle": "Caution solidaire : quand plusieurs personnes sont cautions solidaires, elles garantissent ensemble le créancier et « chacun est engagé pour le tout ». Sauf convention expresse, la caution solidaire ne garantit que le capital. (Texte écrit pour le SFD caution d'un membre, définition générale.)",
+  "source": "RCSFD UMOA version développée, 1re éd. (ISBN 978-2-916140-08-7), engagements hors bilan, § 2 « Caution solidaire »",
+  "url": "https://microfinance.tresor.gouv.ci/micro/wp-content/uploads/2019/11/RCSSFD.pdf",
+  "confiance": "MOYENNE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [],
+  "abrogee_par": "",
+  "decisions": [
+   "DEC-UEMOA-CRE-002"
+  ],
+  "questions": [
+   "Q-UEMOA-CRE-001"
+  ]
+ },
+ {
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
   "fichier": "uemoa-bceao/credit.md",
-  "ligne": 42,
+  "ligne": 44,
   "date": "2026-10-13",
   "texte": "Fréquence de remboursement, méthode de calcul (dégressif, linéaire), délais de grâce, politique de pénalités forfaitaires ou proportionnelles : choix du SFD (dans la limite du taux d'usure).",
   "id": "CHX-UEMOA-CRE-01",
@@ -13935,7 +14000,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
   "fichier": "uemoa-bceao/credit.md",
-  "ligne": 43,
+  "ligne": 45,
   "date": "2026-10-13",
   "texte": "Compte de rattachement des pénalités forfaitaires (non prorata temporis), de l'assurance emprunteur, du fonds de garantie prélevé sur le décaissement : silence du RCSFD allégé.",
   "id": "CHX-UEMOA-CRE-02",
@@ -13945,7 +14010,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
   "fichier": "uemoa-bceao/credit.md",
-  "ligne": 44,
+  "ligne": 46,
   "date": "2026-10-13",
   "texte": "Mode de décaissement (virement sur compte épargne, espèces) : le RCSFD parle de « compte de trésorerie concerné » ; les manches dual-line du produit sont une architecture interne.",
   "id": "CHX-UEMOA-CRE-03",
@@ -13955,7 +14020,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
   "fichier": "uemoa-bceao/credit.md",
-  "ligne": 45,
+  "ligne": 47,
   "date": "2026-10-13",
   "texte": "Seuils de déclassement facultatif 0-3 mois : le SFD peut déclasser ou non (provisionnement facultatif sur cette tranche).",
   "id": "CHX-UEMOA-CRE-04",
@@ -13965,17 +14030,195 @@
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
   "fichier": "uemoa-bceao/credit.md",
-  "ligne": 46,
+  "ligne": 48,
   "date": "2026-10-13",
   "texte": "Politique de rééchelonnement : le RCSFD n'impose que le compte 291.",
   "id": "CHX-UEMOA-CRE-05",
   "type": "choix"
  },
  {
+  "id": "DEC-UEMOA-CRE-001",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 54,
+  "date": "2026-12-11",
+  "type": "decision",
+  "theme": "credit",
+  "texte": "Principe : EDIP s'aligne sur la réglementation ; un choix produit n'intervient que là où le texte se tait, et ne contredit jamais une règle sourcée.",
+  "regles": [],
+  "ticket": "EDIP-594",
+  "date_decision": "2026-12-11",
+  "statut_decision": "en vigueur"
+ },
+ {
+  "id": "DEC-UEMOA-CRE-002",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 55,
+  "date": "2026-12-11",
+  "type": "decision",
+  "theme": "credit",
+  "texte": "Crédit de groupe solidaire : la caution solidaire des membres est une garantie reçue des membres, enregistrée dans le module Garanties (une garantie par membre garant) et comptabilisée en hors bilan 9149 (914 au crédit, 981 au débit à l'engagement ; inverse à la tombée) quand le plan comptable de l'institution contient la classe 9.",
+  "regles": [
+   "UEMOA-CRE-025",
+   "UEMOA-CRE-026"
+  ],
+  "ticket": "EDIP-594",
+  "date_decision": "2026-12-11",
+  "statut_decision": "en vigueur"
+ },
+ {
+  "id": "DEC-UEMOA-CRE-003",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 56,
+  "date": "2026-12-11",
+  "type": "decision",
+  "theme": "credit",
+  "texte": "Épargne obligatoire des membres d'un groupe : constituée en dépôt de garantie bloqué (2545) au profit du crédit, sur le compte de chaque membre ; seule cette épargne bloquée est déduite de la base de provision. Une épargne simplement disponible n'est pas déduite.",
+  "regles": [
+   "UEMOA-CRE-013",
+   "UEMOA-EPA-009"
+  ],
+  "ticket": "EDIP-594",
+  "date_decision": "2026-12-11",
+  "statut_decision": "en vigueur"
+ },
+ {
+  "id": "DEC-UEMOA-CRE-004",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 57,
+  "date": "2026-12-11",
+  "type": "decision",
+  "theme": "credit",
+  "texte": "Classement d'un crédit de groupe : le crédit du groupe est un seul crédit ; une échéance impayée déclasse la totalité de son encours, quelle que soit la répartition entre membres. Le retard et le PAR par membre sont un suivi de gestion, sans effet sur le classement, les provisions ni les écritures.",
+  "regles": [
+   "UEMOA-CRE-008",
+   "UEMOA-CRE-013"
+  ],
+  "ticket": "EDIP-594",
+  "date_decision": "2026-12-11",
+  "statut_decision": "en vigueur"
+ },
+ {
+  "id": "DEC-UEMOA-CRE-005",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 58,
+  "date": "2026-12-11",
+  "type": "decision",
+  "theme": "credit",
+  "texte": "Caution solidaire des membres : option du produit de crédit de groupe (aucun texte ne l'impose), portée comme toute garantie par une ligne de garantie du produit (type « Caution solidaire », obligatoire ou facultative, active ou non). Ligne présente et active : une garantie par membre au premier décaissement (DEC-UEMOA-CRE-002) ; pas de ligne : aucune caution créée. Même mécanisme pour l'épargne obligatoire (ligne avec produit d'épargne caution, DEC-UEMOA-CRE-003).",
+  "regles": [
+   "UEMOA-CRE-025"
+  ],
+  "ticket": "EDIP-594",
+  "date_decision": "2026-12-11",
+  "statut_decision": "en vigueur"
+ },
+ {
+  "id": "DEC-UEMOA-CRE-006",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 59,
+  "date": "2026-12-11",
+  "type": "decision",
+  "theme": "credit",
+  "texte": "Crédit de groupe : un paiement du groupe non affecté à un membre est réparti au prorata de ce que chaque membre doit encore sur l'échéance ; l'affectation explicite (« Payé par le membre ») reste possible. Suivi de gestion sans écriture : le classement et les provisions restent au niveau du crédit (aucun texte lu ne traite l'imputation entre co-emprunteurs).",
+  "regles": [
+   "UEMOA-CRE-008"
+  ],
+  "ticket": "EDIP-594",
+  "date_decision": "2026-12-11",
+  "statut_decision": "en vigueur"
+ },
+ {
+  "id": "Q-UEMOA-CRE-001",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 65,
+  "date": "2026-12-11",
+  "type": "question",
+  "theme": "credit",
+  "texte": "Crédit de groupe solidaire : le RCSFD développé classe les cautions solidaires reçues des membres en hors bilan 9149 (UEMOA-CRE-025), mais aucun texte lu ne traite la caution croisée entre membres d'un même groupe. EDIP-594 la suit sans écriture. EDIP doit-il passer 914/981 (version développée) et pour quel montant (part des autres membres, capital seul selon UEMOA-CRE-026) ?",
+  "regles": [
+   "UEMOA-CRE-013",
+   "UEMOA-CRE-025",
+   "UEMOA-CRE-026"
+  ],
+  "qui_tranche": "utilisateur",
+  "statut_question": "tranchée → DEC-UEMOA-CRE-002",
+  "date_question": "2026-12-11"
+ },
+ {
+  "id": "Q-UEMOA-CRE-002",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 66,
+  "date": "2026-12-11",
+  "type": "question",
+  "theme": "credit",
+  "texte": "Épargne obligatoire d'un membre de groupe : doit-elle être bloquée au profit du crédit à l'octroi, comme sur le crédit individuel, pour être déduite de la base de provision ? Aujourd'hui elle est affichée (Couverte / Insuffisante) sans blocage, donc hors base de provision. Seuls les dépôts constitués en garantie auprès du SFD (2545) se déduisent.",
+  "regles": [
+   "UEMOA-CRE-013",
+   "UEMOA-EPA-009"
+  ],
+  "qui_tranche": "utilisateur",
+  "statut_question": "tranchée → DEC-UEMOA-CRE-003",
+  "date_question": "2026-12-11"
+ },
+ {
+  "id": "Q-UEMOA-CRE-003",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 67,
+  "date": "2026-12-11",
+  "type": "question",
+  "theme": "credit",
+  "texte": "Impayé d'un membre : le déclassement de tout l'encours du groupe (UEMOA-CRE-008) s'applique-t-il tel quel à un crédit réparti, ou chaque part doit-elle être classée selon le retard de son membre ? EDIP-594 retient le déclassement du dossier entier, avec PAR 30/90 par membre à titre de suivi.",
+  "regles": [
+   "UEMOA-CRE-008"
+  ],
+  "qui_tranche": "utilisateur",
+  "statut_question": "tranchée → DEC-UEMOA-CRE-004",
+  "date_question": "2026-12-11"
+ },
+ {
+  "id": "Q-UEMOA-CRE-004",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 68,
+  "date": "2026-12-11",
+  "type": "question",
+  "theme": "credit",
+  "texte": "La caution solidaire doit-elle être activable par produit (option), ou systématique pour tout produit de groupe réparti ?",
+  "regles": [],
+  "qui_tranche": "utilisateur",
+  "statut_question": "tranchée → DEC-UEMOA-CRE-005",
+  "date_question": "2026-12-11"
+ },
+ {
+  "id": "Q-UEMOA-CRE-005",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/credit.md",
+  "ligne": 69,
+  "date": "2026-12-11",
+  "type": "question",
+  "theme": "credit",
+  "texte": "Crédit de groupe : un paiement du groupe non affecté est réparti entre les membres au prorata de ce que chacun doit encore. Aucun texte lu ne traite l'imputation entre co-emprunteurs (le classement reste au niveau du crédit, DEC-UEMOA-CRE-004). Garder le prorata comme règle par défaut ?",
+  "regles": [
+   "UEMOA-CRE-008"
+  ],
+  "qui_tranche": "utilisateur",
+  "statut_question": "tranchée → DEC-UEMOA-CRE-006",
+  "date_question": "2026-12-11"
+ },
+ {
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
   "fichier": "uemoa-bceao/credit.md",
-  "ligne": 50,
+  "ligne": 73,
   "date": "2026-10-25",
   "texte": "RCSFD version développée : lue par extraction de texte (UEMOA-CRE-022) ; le compte 204 / poste B40 y existe. Contrôle à l'image à faire (UR20).",
   "id": "LAC-UEMOA-CRE-01",
@@ -13985,7 +14228,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
   "fichier": "uemoa-bceao/credit.md",
-  "ligne": 51,
+  "ligne": 74,
   "date": "2026-10-25",
   "texte": "Définition du crédit en souffrance pour les indicateurs (nombre de crédits, tableau 6) : l'Instr. 020 n'en donne pas ; règle du RCSFD (au moins une échéance impayée, 0-3 mois facultatif). Option de déclassement du SFD à paramétrer (UR14).",
   "id": "LAC-UEMOA-CRE-02",
@@ -13995,7 +14238,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
   "fichier": "uemoa-bceao/credit.md",
-  "ligne": 52,
+  "ligne": 75,
   "date": "2026-10-13",
   "texte": "Instruction BCEAO sur la classification des créances / provisionnement autre que le RCSFD : NON TROUVÉ (les seuils 40/80/100 % viennent du RCSFD p.65). Instr. n°001-02-2018 non lue.",
   "id": "LAC-UEMOA-CRE-03",
@@ -14005,7 +14248,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
   "fichier": "uemoa-bceao/credit.md",
-  "ligne": 53,
+  "ligne": 76,
   "date": "2026-10-13",
   "texte": "Taux d'intérêt débiteur : seul le plafond d'usure est trouvé ; règles de calcul du TEG (loi uniforme usure) NON LUES.",
   "id": "LAC-UEMOA-CRE-04",
@@ -14015,9 +14258,9 @@
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
   "fichier": "uemoa-bceao/credit.md",
-  "ligne": 54,
-  "date": "2026-10-13",
-  "texte": "Règles sur le crédit solidaire / groupe, la caution, les garanties : NON TROUVÉ dans les sources lues.",
+  "ligne": 77,
+  "date": "2026-12-11",
+  "texte": "Règles sur le crédit solidaire / groupe, la caution, les garanties : NON TROUVÉ dans les sources lues. Complété le 2026-12-11 : traitement hors bilan des cautions solidaires reçues (UEMOA-CRE-025) et définition (UEMOA-CRE-026) trouvés dans le RCSFD développé ; recherche web du 2026-12-11 (loi SFD, recueil BCEAO 2010, Instr. 010-08-2010, RCSFD développé, recueil BCC RDC) : aucune règle propre au crédit de groupe (répartition, PAR par membre, contagion entre membres).",
   "id": "LAC-UEMOA-CRE-05",
   "type": "lacune"
  },
@@ -14025,7 +14268,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
   "fichier": "uemoa-bceao/credit.md",
-  "ligne": 55,
+  "ligne": 78,
   "date": "2026-10-25",
   "texte": "Écart interne du document allégé : écritures citent 6691/6692 alors que le plan p.38 ne comporte que 669 ; résolu par la version développée (UEMOA-CRE-024).",
   "id": "LAC-UEMOA-CRE-06",
@@ -14505,7 +14748,13 @@
   "note_verif": "2545 p.61 exact ; exclusion de 2521 vers 254 « Dépôts de garantie reçus » p.60 ; « DAT affecté en garantie » = interprétation cohérente avec le texte.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "decisions": [
+   "DEC-UEMOA-CRE-003"
+  ],
+  "questions": [
+   "Q-UEMOA-CRE-002"
+  ]
  },
  {
   "id": "UEMOA-EPA-010",
