@@ -3,12 +3,15 @@
 fusionne verification/*-verification.md, contrôle le format (FORMAT.md) et génère index.json, la table de chiffres
 d'INDEX.md et site/index.html.
 
-Usage: python3 outils/build_index.py [--apply] [--check] [--figer-dette]
+Usage: python3 outils/build_index.py [--apply] [--check] [--figer-dette] [--artifact-publie]
   --apply  réécrit la colonne vérification des règles d'après verification/*.md
   --check  contrôle seulement (n'écrit rien) ; code retour 1 s'il y a des erreurs
   --figer-dette  (une fois, mainteneur) écrit outils/dette-format.txt avec les ids en erreur actuels
+  --artifact-publie  note que site/index.html actuel est celui publié sur l'artifact (_config.yml › artifact)
+Si site/index.html diffère de la dernière version publiée, la sortie porte « ARTIFACT À REPUBLIER … » :
+l'agent republie (skill reglementation §2.7 ; un hook PostToolUse le lui rappelle), puis lance --artifact-publie.
 Sans --check : contrôle, puis écrit les fichiers générés (code retour 1 s'il y a des erreurs, fichiers écrits quand même)."""
-import re, json, sys, pathlib, collections, subprocess, datetime
+import re, json, sys, pathlib, collections, subprocess, datetime, hashlib
 import yaml
 
 root = pathlib.Path(__file__).resolve().parent.parent
@@ -21,6 +24,15 @@ DETTE_F = root / 'outils' / 'dette-format.txt'  # défauts de format antérieurs
 DETTE = {l.split()[0] for l in DETTE_F.read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#')} if DETTE_F.exists() else set()
 figer = '--figer-dette' in sys.argv
 PREFIXES = {z['prefixe']: d for d, z in ZONES.items()}
+ARTIFACT = cfg.get('artifact') or {}
+ETAT_ART = pathlib.Path.home() / '.cache' / 'edip' / f"reglementation-artifact-{ARTIFACT.get('slug', 'aucun')}.sha256"
+SITE = root / 'site' / 'index.html'
+empreinte = lambda: hashlib.sha256(SITE.read_bytes()).hexdigest() if SITE.exists() else ''
+if '--artifact-publie' in sys.argv:
+    ETAT_ART.parent.mkdir(parents=True, exist_ok=True)
+    ETAT_ART.write_text(empreinte(), encoding='utf-8')
+    print(f"artifact {ARTIFACT.get('slug')} : version publiée notée ({empreinte()[:12]})")
+    sys.exit(0)
 erreurs, alertes = [], []
 
 verd = {}
@@ -222,6 +234,10 @@ if not check_only:
 cpt = collections.Counter(r['type'] for r in rows)
 print(f"{cpt['regle']} règles, {cpt['decision']} décisions, {cpt['question']} questions, {cpt['texte']} textes, "
       f"{cpt['implementation']} implémentations, {cpt['choix']} choix, {cpt['lacune']} lacunes ; verdicts reçus : {len(verd)}")
+if not check_only and ARTIFACT.get('slug'):
+    publie = ETAT_ART.read_text(encoding='utf-8').strip() if ETAT_ART.exists() else ''
+    if publie != empreinte():
+        print(f"ARTIFACT À REPUBLIER slug={ARTIFACT['slug']} fichier={SITE} — publish_files (as index.html) puis build_index.py --artifact-publie")
 if dette: print(f'DETTE {len(dette)} défaut(s) de format antérieurs (outils/dette-format.txt)')
 for a in alertes: print('ALERTE', a)
 for e in erreurs: print('ERREUR', e)

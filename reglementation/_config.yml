@@ -52,3 +52,9 @@ themes:
 # ✘ corrigés dans le texte après vérification, pas encore re-vérifiés (champ corrige_apres_verif de index.json).
 # Retirer un id d'ici quand une nouvelle vérification l'a passé à ✔ ou ◐.
 corriges_apres_verif: [RDC-CLO-009, RDC-CPT-010, RDC-EPA-004, RDC-EPA-016, RDC-PSO-003, RDC-PSO-006, RDC-PSO-007, CEMAC-TUS-014, OHADA-CLO-009]
+
+# Artifact claude.ai de la page de consultation (site/index.html), republié après chaque build qui la change.
+artifact:
+  slug: a1cdfb73-8bd2-4c7b-b751-3d5fd550c0a2
+  titre: Réglementation EDIP
+  url: https://claude.ai/artifact/LyrozDXq8Wb8ErXaKEtpk1
