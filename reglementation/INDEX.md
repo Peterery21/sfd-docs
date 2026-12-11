@@ -1,17 +1,20 @@
 # Réglementation et référentiel fonctionnel — EDIP (microfinance / SFD)
 
-Constitué le 2026-10-13 (branche `docs/reglementation`). Index machine : [index.json](index.json) (id, zone, thème, source, URL, confiance, statut de vérification, fichier). Régénération : `python3 outils/build_index.py [--apply]`. Format des fichiers : [FORMAT.md](FORMAT.md). Glossaire : [GLOSSAIRE.md](GLOSSAIRE.md). **Réponses aux 6 questions du référentiel interne : [REPONSES-6-QUESTIONS.md](REPONSES-6-QUESTIONS.md).** Rôle → compte par norme : [regles-vers-produit/](regles-vers-produit/README.md). **UEMOA (2026-10-25) : extrait consolidé du référentiel SFD [UEMOA-SFD-REFERENTIEL-EXTRAIT.md](UEMOA-SFD-REFERENTIEL-EXTRAIT.md) et conformité du reporting EDIP [UEMOA-CONFORMITE.md](UEMOA-CONFORMITE.md) ; points à valider : [REPORTING_POINTS_A_VALIDER.md](REPORTING_POINTS_A_VALIDER.md) (lot R).**
+**Consulter : [site/index.html](site/index.html)** (recherche, filtres, nouveautés, à vérifier). **Enrichir : skill `reglementation`** (règles, décisions produit `DEC-`, questions `Q-`, textes `TXT-`, traçabilité règle → code ; [FORMAT.md](FORMAT.md) §5-11 ; zones et thèmes : [_config.yml](_config.yml)). Constitué le 2026-10-13 (branche `docs/reglementation`). Index machine : [index.json](index.json) (id, zone, thème, source, URL, confiance, statut de vérification, fichier). Régénération : `python3 outils/build_index.py [--apply]`. Format des fichiers : [FORMAT.md](FORMAT.md). Glossaire : [GLOSSAIRE.md](GLOSSAIRE.md). **Réponses aux 6 questions du référentiel interne : [REPONSES-6-QUESTIONS.md](REPONSES-6-QUESTIONS.md).** Rôle → compte par norme : [regles-vers-produit/](regles-vers-produit/README.md). **UEMOA (2026-10-25) : extrait consolidé du référentiel SFD [UEMOA-SFD-REFERENTIEL-EXTRAIT.md](UEMOA-SFD-REFERENTIEL-EXTRAIT.md) et conformité du reporting EDIP [UEMOA-CONFORMITE.md](UEMOA-CONFORMITE.md) ; points à valider : [REPORTING_POINTS_A_VALIDER.md](REPORTING_POINTS_A_VALIDER.md) (lot R).**
 
 ## 1. Zones supportées par le produit (traitées)
 
-| Zone / norme produit | Dossier | Règles sourcées | HAUTE / MOY. / BASSE | Vérification ✔ / ◐ / ✘ / ? | Statut |
-|---|---|---|---|---|---|
-| UEMOA-BCEAO — `RCS_SFD` | [uemoa-bceao/](uemoa-bceao/README.md) | 154 | 130 / 21 / 3 | 92 / 52 / 0 / 10 | traité, vérifié (10 règles du 2026-10-25 non vérifiées) |
-| CEMAC-BEAC — `COBAC` (PCEMF) | [cemac-beac/](cemac-beac/README.md) | 144 | 135 / 7 / 2 | 25 / 117 / 1 / 1 | traité, vérifié |
-| RDC-BCC — `PCCI` (GCEC non utilisé SFD) | [rdc-bcc/](rdc-bcc/README.md) | 128 | 49 / 74 / 5 | 70 / 51 / 7 / 0 | traité, vérifié |
-| OHADA — `SYSCOHADA` / `SYCEBNL` (entités non SFD) | [syscohada-sycebnl/](syscohada-sycebnl/README.md) | 109 | 63 / 41 / 5 | 45 / 63 / 1 / 0 | traité, vérifié (SYCEBNL : plan complet non lu) |
-| CUSTOM (wizard) | — | — | — | — | sans réglementation propre : voir lacunes |
-| **Total** | | **535** | | **232 / 283 / 9 / 11** | |
+<!-- stats:debut — généré par outils/build_index.py, ne pas modifier à la main -->
+| Zone / norme produit | Dossier | Règles sourcées | HAUTE / MOY. / BASSE | Vérification ✔ / ◐ / ✘ / ? | Décisions produit | Questions ouvertes | Implémentations tracées | Statut |
+|---|---|---|---|---|---|---|---|---|
+| UEMOA-BCEAO — `RCS_SFD` | [uemoa-bceao/](uemoa-bceao/README.md) | 154 | 130 / 21 / 3 | 94 / 52 / 0 / 8 | 0 | 0 | 0 | traité, vérifié |
+| CEMAC-BEAC — `COBAC (PCEMF)` | [cemac-beac/](cemac-beac/README.md) | 199 | 171 / 23 / 5 | 25 / 117 / 1 / 56 | 0 | 0 | 0 | traité, vérifié |
+| RDC-BCC — `PCCI (GCEC non utilisé SFD)` | [rdc-bcc/](rdc-bcc/README.md) | 166 | 79 / 81 / 6 | 70 / 51 / 7 / 38 | 0 | 0 | 0 | traité, vérifié |
+| OHADA — `SYSCOHADA / SYCEBNL (entités non SFD)` | [syscohada-sycebnl/](syscohada-sycebnl/README.md) | 147 | 88 / 53 / 6 | 45 / 63 / 1 / 38 | 0 | 0 | 0 | traité, vérifié (SYCEBNL : plan complet non lu) |
+| **Total** | | **666** | 468 / 178 / 20 | **234 / 283 / 9 / 140** | 0 | 0 | 0 | |
+<!-- stats:fin -->
+
+CUSTOM (wizard) : sans réglementation propre, voir lacunes. Chiffres de vérification : `?` = pas encore passé par une vérification indépendante (dont les règles de reporting et d'états financiers indexées le 2026-12-10, absentes de l'index jusque-là).
 
 Les 9 ✘ ont été corrigés dans les fichiers après vérification (références d'articles de la loi RDC 002/2002 ; libellé du compte 373 PCCI ; date du Règl. CEMAC 04/19 ; art. AUDCIF 72). Ils restent marqués ✘ (champ `corrige_apres_verif` dans `index.json`) tant qu'ils n'ont pas été re-vérifiés. Les listes d'écarts restantes sont dans [verification/](verification/).
 

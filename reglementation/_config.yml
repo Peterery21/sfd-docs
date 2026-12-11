@@ -1,0 +1,54 @@
+# Configuration du corpus réglementaire (lue par outils/build_index.py, outils/build_site.py, scripts/claude/regles.py).
+# Nouvelle zone ou nouveau pays : ajouter une entrée ici AVANT de créer le dossier (sinon build_index.py --check échoue).
+# prefixe = début de chaque id de la zone (UEMOA-CRE-001, CI-PAI-001…). Pays : code ISO 3166 alpha-2 (CI, SN, CM, CD…).
+
+zones:
+  uemoa-bceao:
+    zone: UEMOA-BCEAO
+    prefixe: UEMOA
+    norme: "RCS_SFD"
+    statut: "traité, vérifié"
+  cemac-beac:
+    zone: CEMAC-BEAC
+    prefixe: CEMAC
+    norme: "COBAC (PCEMF)"
+    statut: "traité, vérifié"
+  rdc-bcc:
+    zone: RDC-BCC
+    prefixe: RDC
+    norme: "PCCI (GCEC non utilisé SFD)"
+    statut: "traité, vérifié"
+  syscohada-sycebnl:
+    zone: OHADA
+    prefixe: OHADA
+    norme: "SYSCOHADA / SYCEBNL (entités non SFD)"
+    statut: "traité, vérifié (SYCEBNL : plan complet non lu)"
+
+# Thèmes connus : fichier <thème>.md d'une zone. Le code est la 2e partie de l'id ; les zones historiques gardent
+# leurs codes (CEMAC-CRD, RDC-PSO, UEMOA-USU…) : pour un nouveau fichier, prendre le code ci-dessous.
+themes:
+  comptabilite: {code: CPT, libelle: "Comptabilité / plan et enregistrement"}
+  epargne: {code: EPA, libelle: "Épargne / dépôts des membres"}
+  credit: {code: CRE, libelle: "Crédit (classification, provisions, intérêts)"}
+  parts-sociales: {code: PAR, libelle: "Parts sociales, dividendes, ristournes"}
+  clotures: {code: CLO, libelle: "Clôtures"}
+  prudentiel: {code: PRU, libelle: "Prudentiel / reporting"}
+  lbc-ft: {code: LBC, libelle: "LBC/FT, KYC"}
+  taux-usure: {code: USU, libelle: "Taux d'intérêt / usure"}
+  dormants-conservation: {code: DOR, libelle: "Comptes dormants, conservation"}
+  conservation: {code: CON, libelle: "Conservation des documents"}
+  sycebnl: {code: EBN, libelle: "SYCEBNL (entités à but non lucratif)"}
+  paie: {code: PAI, libelle: "Paie (cotisations sociales, impôt sur salaire, barèmes)"}
+  rh: {code: RHU, libelle: "RH / droit du travail (congés, contrats, durée du travail)"}
+  fiscalite: {code: FIS, libelle: "Fiscalité (TVA, retenues, facture normalisée)"}
+  paiement: {code: PAY, libelle: "Paiements, monnaie électronique, transferts"}
+  reporting: {code: RPT, libelle: "Reporting réglementaire (états, périodicité)"}
+  etats-financiers: {code: EFI, libelle: "États financiers"}
+  regles-vers-produit: {code: RVP, libelle: "Rôle comptable → compte (copie de zone)"}
+  questions-ouvertes: {code: QO, libelle: "Questions ouvertes (zone)"}
+  README: {code: GEN, libelle: "Textes fondateurs et règles générales"}
+  textes: {code: TXT, libelle: "Catalogue des textes (nouveau format)"}
+
+# ✘ corrigés dans le texte après vérification, pas encore re-vérifiés (champ corrige_apres_verif de index.json).
+# Retirer un id d'ici quand une nouvelle vérification l'a passé à ✔ ou ◐.
+corriges_apres_verif: [RDC-CLO-009, RDC-CPT-010, RDC-EPA-004, RDC-EPA-016, RDC-PSO-003, RDC-PSO-006, RDC-PSO-007, CEMAC-TUS-014, OHADA-CLO-009]
