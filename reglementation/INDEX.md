@@ -8,10 +8,10 @@
 | Zone / norme produit | Dossier | Règles sourcées | HAUTE / MOY. / BASSE | Vérification ✔ / ◐ / ✘ / ? | Décisions produit | Questions ouvertes | Implémentations tracées | Statut |
 |---|---|---|---|---|---|---|---|---|
 | UEMOA-BCEAO — `RCS_SFD` | [uemoa-bceao/](uemoa-bceao/README.md) | 160 | 133 / 24 / 3 | 94 / 52 / 0 / 14 | 6 | 0 | 4 | traité, vérifié |
-| CEMAC-BEAC — `COBAC (PCEMF)` | [cemac-beac/](cemac-beac/README.md) | 199 | 171 / 23 / 5 | 25 / 117 / 1 / 56 | 0 | 0 | 2 | traité, vérifié |
+| CEMAC-BEAC — `COBAC (PCEMF)` | [cemac-beac/](cemac-beac/README.md) | 199 | 171 / 23 / 5 | 25 / 117 / 1 / 56 | 0 | 0 | 4 | traité, vérifié |
 | RDC-BCC — `PCCI (GCEC non utilisé SFD)` | [rdc-bcc/](rdc-bcc/README.md) | 167 | 79 / 82 / 6 | 70 / 51 / 7 / 39 | 0 | 0 | 2 | traité, vérifié |
 | OHADA — `SYSCOHADA / SYCEBNL (entités non SFD)` | [syscohada-sycebnl/](syscohada-sycebnl/README.md) | 146 | 88 / 53 / 5 | 45 / 63 / 1 / 37 | 0 | 1 | 0 | traité, vérifié (SYCEBNL : plan complet non lu) |
-| **Total** | | **672** | 471 / 182 / 19 | **234 / 283 / 9 / 146** | 6 | 1 | 8 | |
+| **Total** | | **672** | 471 / 182 / 19 | **234 / 283 / 9 / 146** | 6 | 1 | 10 | |
 <!-- stats:fin -->
 
 CUSTOM (wizard) : sans réglementation propre, voir lacunes. Chiffres de vérification : `?` = pas encore passé par une vérification indépendante (dont les règles de reporting et d'états financiers indexées le 2026-12-10, absentes de l'index jusque-là).
