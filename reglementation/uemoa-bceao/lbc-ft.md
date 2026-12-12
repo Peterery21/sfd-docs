@@ -25,6 +25,7 @@
 | UEMOA-LBC-013 | Identification et vérification d'identité du client (permanent ou occasionnel) et du bénéficiaire effectif lors de transactions multiples en espèces, en monnaie nationale ou en devise, qui dépassent au total 9 000 000 FCFA pour une même personne en une journée ou selon une fréquence inhabituelle ; un État peut fixer plus strict. | Décision n°021 du 21/12/2023/CM/UMOA, art. 3 (application de l'art. 17 de la loi uniforme) | idem | HAUTE | ? |
 | UEMOA-LBC-014 | Examen particulier obligatoire : tout paiement en espèces ou au porteur, unitaire ou total, égal ou supérieur à 50 000 000 FCFA ; toute opération égale ou supérieure à 10 000 000 FCFA réalisée dans des conditions inhabituelles de complexité ou sans justification économique apparente. | Décision n°021 du 21/12/2023/CM/UMOA, art. 4 (application des art. 21 et 48 de la loi uniforme) | idem | HAUTE | ? |
 | UEMOA-LBC-015 | Le paiement d'une dette en espèces ou par instrument négociable au porteur est interdit à partir de 5 000 000 FCFA (opération unique ou liées), sauf paiements entre personnes physiques n'agissant pas pour des besoins professionnels ; en vigueur le 16/07/2024. [remplace UEMOA-LBC-008] | Instruction BCEAO n°233/07/2024 fixant le seuil pour le paiement d'une dette en espèces, art. 1 et 2 (abroge l'Instr. n°009-09-2017) | https://www.droitmediasfinance.com/index.php/actualites/droit-bancaire/817-bceao-lcb-ft-deux-instructions-fixent-a-fcfa-5-millions-le-seuil-des-declarations-despeces-et-de-paiement-des-dettes-en-especes | MOYENNE | ? |
+| UEMOA-LBC-016 | Les institutions financières, dont les SFD, adressent à la BCEAO et à leur autorité de contrôle, dans les deux mois qui suivent la fin de l'exercice, un rapport annuel sur la mise en œuvre de leur dispositif LBC/FT/FP. Il comporte huit rubriques : organisation du dispositif, formation du personnel, contrôles effectués, investigations et statistiques des déclarations de soupçon, informations transmises à des tiers, cartographie des risques, résultats de l'audit interne, perspectives. Aucun canevas officiel n'a été trouvé. | Instruction BCEAO n°001-03-2025 du 18/03/2025 portant modalités de mise en œuvre par les institutions financières de leurs obligations LBC/FT/FP, art. 12 (relue sur le PDF officiel de la Commission Bancaire de l'UMOA) | https://www.cb-umoa.org/sites/default/files/2025-08/Instruction%20n%C2%B0001-03-2025%20du%2018%20mars%2025%20portant%20modalit%C3%A9s%20de%20mise%20en%20oeuvre%20par%20les%20IF%20de%20leurs%20obligations%20en%20mati%C3%A8re%20de%20lutte%20contre%20le%20blanchiment%20de%20capitaux.pdf | HAUTE | ? |
 
 Bilan confiance : HAUTE=9, MOYENNE=1, BASSE=1.
 
@@ -32,6 +33,38 @@ Bilan confiance : HAUTE=9, MOYENNE=1, BASSE=1.
 
 - Niveaux de KYC graduels (comptes simplifiés, seuils d'ouverture), scoring de risque client, paramétrage des alertes de transactions : choix du SFD dans le cadre des articles 18-20 et 51-54 (vigilance) et de son programme interne.
 - Périodicité de mise à jour des fiches clients, formats d'archivage numérique : définis par les procédures internes (Instr. 007-09-2017, art. 5).
+
+## Décisions produit (instructions EDIP)
+
+| id | décision | règles liées | ticket | date | statut |
+|----|----|----|----|----|----|
+| DEC-UEMOA-LBC-001 | Rapport annuel : l'exercice est l'année civile ; l'échéance de transmission est le dernier jour du deuxième mois qui suit le 31 décembre (28 ou 29 février). Le texte ne date pas la clôture de l'exercice. | UEMOA-LBC-016 | EDIP-507 | 2026-12-12 | en vigueur |
+| DEC-UEMOA-LBC-002 | Le module Conformité n'écrit dans le rapport annuel que ce que ses données prouvent : rubriques investigations (partielle), informations transmises (partielle) et cartographie (générée) ; organisation, formation, contrôles, audit interne et perspectives sont marquées « à compléter hors EDIP ». Aucun contenu inventé. | UEMOA-LBC-016 | EDIP-507 | 2026-12-12 | en vigueur |
+| DEC-UEMOA-LBC-003 | Cartographie du rapport : alertes de l'exercice par scénario de détection et par niveau, comparées à l'exercice précédent. Lecture complémentaire, qui ne remplace pas la cartographie des risques de l'institution. | UEMOA-LBC-009, UEMOA-LBC-016 | EDIP-507 | 2026-12-12 | en vigueur |
+| DEC-UEMOA-LBC-004 | Statistiques de DOS du rapport : rédigées, transmises, accusées de réception, oppositions, délais moyens, par agence. Les DTE, correspondances de listes et gels y figurent à titre d'information : l'article 12 ne les cite pas. Tant que les listes de sanctions ne sont pas reliées, leurs chiffres sont absents (« non branché »), jamais zéro. | UEMOA-LBC-016 | EDIP-507 | 2026-12-12 | en vigueur |
+| DEC-UEMOA-LBC-005 | Le reporting réglementaire lit les chiffres LBC/FT (lignes CI-C01 à CI-C06 du rapport UEMOA-REP-LBC-004) dans l'API d'intégration du module Conformité, qui garde ses données. Module Conformité absent ou en échec : ligne « non renseignée » avec son motif, jamais zéro. | UEMOA-LBC-016 | EDIP-507 | 2026-12-12 | en vigueur |
+| DEC-UEMOA-LBC-006 | Le rapport REP-CLI-022 du module Client, qui fabriquait des numéros « DOS-… » pour les clients à risque, est supprimé. Les déclarations de soupçon réelles se consultent uniquement dans le registre du module Conformité, réservé à ses rôles. | UEMOA-LBC-006 | EDIP-507 | 2026-12-12 | en vigueur |
+
+## Questions ouvertes (suivi)
+
+| id | question | règles liées | qui tranche | statut | date |
+|----|----|----|----|----|----|
+| Q-UEMOA-LBC-001 | Existe-t-il un canevas officiel du rapport annuel de l'article 12 (modèle de la BCEAO ou de la Commission Bancaire) ? Aucun n'a été trouvé : la présentation d'EDIP est une proposition. | UEMOA-LBC-016 | autorité (BCEAO / Commission Bancaire) | ouverte | 2026-12-12 |
+| Q-UEMOA-LBC-002 | Quelle est l'autorité de contrôle destinataire du rapport, en plus de la BCEAO, pour un SFD (ministère des Finances, cellule de supervision nationale) ? Cela dépend du pays et de l'institution. | UEMOA-LBC-016 | autorité (BCEAO) | ouverte | 2026-12-12 |
+| Q-UEMOA-LBC-003 | L'exercice du rapport est-il toujours l'année civile pour un SFD, ou peut-il suivre un exercice comptable décalé ? EDIP retient l'année civile (DEC-UEMOA-LBC-001). | UEMOA-LBC-016 | texte à lire | ouverte | 2026-12-12 |
+| Q-UEMOA-LBC-004 | Que doit contenir précisément la rubrique « statistiques des déclarations de soupçon » et la forme attendue de la cartographie ? Le texte ne le détaille pas ; EDIP propose DEC-UEMOA-LBC-003 et DEC-UEMOA-LBC-004. | UEMOA-LBC-016 | autorité (BCEAO) | ouverte | 2026-12-12 |
+| Q-UEMOA-LBC-005 | Les déclarations de transactions en espèces, les correspondances de listes et les gels doivent-ils figurer dans le rapport annuel ? L'article 12 ne les cite pas ; ils sont affichés à titre d'information. | UEMOA-LBC-016 | utilisateur | ouverte | 2026-12-12 |
+
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| UEMOA-LBC-016, DEC-UEMOA-LBC-001, DEC-UEMOA-LBC-002, DEC-UEMOA-LBC-003 | EDIP-507 | sfd-conformite-service : ConformiteRapportAnnuelService#construire, ConformiteRapportAnnuelPdfGenerator, ConformiteRapportAnnuelCsv ; test ConformiteRapportAnnuelTest | 2026-12-12 | Rapport annuel (JSON, PDF, CSV) ; l'échéance et les rubriques « à compléter hors EDIP » sont testées |
+| UEMOA-LBC-016, DEC-UEMOA-LBC-004 | EDIP-507 | sfd-conformite-service : ConformiteStatistiquesService, ConformiteIndicateursListesPort (valeur par défaut « non branché » : ConformiteIndicateursListesParDefaut) ; tests ConformiteIndicateursListesPortTest, ConformiteRapportAnnuelTest | 2026-12-12 | Les listes du lot sanctions se brancheront sur le port |
+| DEC-UEMOA-LBC-005, UEMOA-LBC-016 | EDIP-507 | sfd-conformite-service : ConformiteReportingIntegrationController (clé interne) ; sfd-reporting-service : ModulesProvider#valeurConformite, rapport UEMOA-REP-LBC-004.yml, ConformiteReportingConnector ; tests ConformiteReportingIntegrationTest, ModulesProviderConformiteTest, ConformiteReportingConnectorTest | 2026-12-12 | Lignes CI-C01 à CI-C06 ; échec du module = ligne non renseignée |
+| DEC-UEMOA-LBC-006, UEMOA-LBC-006 | EDIP-507 | sfd-client-service : TypeRapportClientCategorieTest#declarationsDeSoupconAbsentesDuCatalogueClient ; sfd-angular : redirection client/rapports/reglementaire/declarations-soupcon vers /conformite/declarations | 2026-12-12 | Aucun écran ni champ de conformité dans le module Client |
+| UEMOA-LBC-016, Q-UEMOA-LBC-001 | EDIP-507 | sfd-angular : features/conformite/rapports (RapportAnnuelComponent, IndicateursComponent, ConformiteRapportService) | 2026-12-12 | Écrans /conformite/rapports et /conformite/indicateurs ; bloc « Points à confirmer » reprenant Q-UEMOA-LBC-001 à 005 |
+| UEMOA-LBC-016, DEC-UEMOA-LBC-002 | EDIP-507 | sfd-conformite-service : ConformiteAlertesSource (source de rapport personnalisé « alertes-conformite », EDIP-119) ; test ConformiteAlertesSourceTest | 2026-12-12 | Périmètre : agence de l'employé auteur ou assigné ; inerte tant que les habilitations de rapport du module ne sont pas créées |
 
 ## Lacunes / à confirmer
 
