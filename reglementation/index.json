@@ -15295,7 +15295,8 @@
   "remplace": [],
   "abrogee_par": "",
   "decisions": [
-   "DEC-UEMOA-LBC-006"
+   "DEC-UEMOA-LBC-006",
+   "DEC-UEMOA-LBC-007"
   ],
   "implemente_par": [
    {
@@ -15496,7 +15497,9 @@
    "DEC-UEMOA-LBC-002",
    "DEC-UEMOA-LBC-003",
    "DEC-UEMOA-LBC-004",
-   "DEC-UEMOA-LBC-005"
+   "DEC-UEMOA-LBC-005",
+   "DEC-UEMOA-LBC-007",
+   "DEC-UEMOA-LBC-008"
   ],
   "questions": [
    "Q-UEMOA-LBC-001",
@@ -15698,10 +15701,57 @@
   ]
  },
  {
+  "id": "DEC-UEMOA-LBC-007",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/lbc-ft.md",
+  "ligne": 47,
+  "date": "",
+  "type": "decision",
+  "theme": "lbc-ft",
+  "texte": "Chaque rubrique du rapport annuel porte un indicateur « sourcée », lu dans un miroir du corpus (ids de règles) et renvoyé par l'API : vrai seulement quand une règle du corpus fonde le contenu attendu (aujourd'hui les informations transmises à la CENTIF : UEMOA-LBC-006, UEMOA-LBC-016). Les autres rubriques portent le badge « À confirmer » à l'écran, dans le PDF et dans l'export. Le front ne décide rien.",
+  "regles": [
+   "UEMOA-LBC-006",
+   "UEMOA-LBC-016"
+  ],
+  "ticket": "EDIP-507",
+  "date_decision": "2026-12-12",
+  "statut_decision": "en vigueur",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-507",
+    "code": "sfd-conformite-service : ConformiteRapportSources + conformite-rapport-sources.properties, ConformiteRapportHistoriqueService, ConformiteRapportHistoriqueController ; tests ConformiteRapportAnnuelTest#agregatsInstitution, ConformiteRapportHistoriqueTest ; sfd-angular : RapportAnnuelComponent, HistoriqueRapportsComponent",
+    "date": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "DEC-UEMOA-LBC-008",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/lbc-ft.md",
+  "ligne": 48,
+  "date": "",
+  "type": "decision",
+  "theme": "lbc-ft",
+  "texte": "Chaque PDF ou export du rapport annuel est conservé dans l'historique du module (exercice, agence, auteur, date, nombre de rubriques à confirmer) et se télécharge à l'identique, borné à l'agence de l'appelant.",
+  "regles": [
+   "UEMOA-LBC-016"
+  ],
+  "ticket": "EDIP-507",
+  "date_decision": "2026-12-12",
+  "statut_decision": "en vigueur",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-507",
+    "code": "sfd-conformite-service : ConformiteRapportSources + conformite-rapport-sources.properties, ConformiteRapportHistoriqueService, ConformiteRapportHistoriqueController ; tests ConformiteRapportAnnuelTest#agregatsInstitution, ConformiteRapportHistoriqueTest ; sfd-angular : RapportAnnuelComponent, HistoriqueRapportsComponent",
+    "date": "2026-12-12"
+   }
+  ]
+ },
+ {
   "id": "Q-UEMOA-LBC-001",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 52,
+  "ligne": 54,
   "date": "",
   "type": "question",
   "theme": "lbc-ft",
@@ -15724,7 +15774,7 @@
   "id": "Q-UEMOA-LBC-002",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 53,
+  "ligne": 55,
   "date": "",
   "type": "question",
   "theme": "lbc-ft",
@@ -15740,7 +15790,7 @@
   "id": "Q-UEMOA-LBC-003",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 54,
+  "ligne": 56,
   "date": "",
   "type": "question",
   "theme": "lbc-ft",
@@ -15756,7 +15806,7 @@
   "id": "Q-UEMOA-LBC-004",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 55,
+  "ligne": 57,
   "date": "",
   "type": "question",
   "theme": "lbc-ft",
@@ -15772,7 +15822,7 @@
   "id": "Q-UEMOA-LBC-005",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 56,
+  "ligne": 58,
   "date": "",
   "type": "question",
   "theme": "lbc-ft",
@@ -15785,12 +15835,12 @@
   "date_question": "2026-12-12"
  },
  {
-  "id": "IMP-UEMOA-976",
+  "id": "IMP-UEMOA-978",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 62,
+  "ligne": 64,
   "regles": [
    "UEMOA-LBC-016",
    "DEC-UEMOA-LBC-001",
@@ -15803,12 +15853,12 @@
   "note": "Rapport annuel (JSON, PDF, CSV) ; l'échéance et les rubriques « à compléter hors EDIP » sont testées"
  },
  {
-  "id": "IMP-UEMOA-977",
+  "id": "IMP-UEMOA-979",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 63,
+  "ligne": 65,
   "regles": [
    "UEMOA-LBC-016",
    "DEC-UEMOA-LBC-004"
@@ -15819,12 +15869,12 @@
   "note": "Les listes du lot sanctions se brancheront sur le port"
  },
  {
-  "id": "IMP-UEMOA-978",
+  "id": "IMP-UEMOA-980",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 64,
+  "ligne": 66,
   "regles": [
    "DEC-UEMOA-LBC-005",
    "UEMOA-LBC-016"
@@ -15835,12 +15885,12 @@
   "note": "Lignes CI-C01 à CI-C06 ; échec du module = ligne non renseignée"
  },
  {
-  "id": "IMP-UEMOA-979",
+  "id": "IMP-UEMOA-981",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 65,
+  "ligne": 67,
   "regles": [
    "DEC-UEMOA-LBC-006",
    "UEMOA-LBC-006"
@@ -15851,12 +15901,12 @@
   "note": "Aucun écran ni champ de conformité dans le module Client"
  },
  {
-  "id": "IMP-UEMOA-980",
+  "id": "IMP-UEMOA-982",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 66,
+  "ligne": 68,
   "regles": [
    "UEMOA-LBC-016",
    "Q-UEMOA-LBC-001"
@@ -15867,12 +15917,12 @@
   "note": "Écrans /conformite/rapports et /conformite/indicateurs ; bloc « Points à confirmer » reprenant Q-UEMOA-LBC-001 à 005"
  },
  {
-  "id": "IMP-UEMOA-981",
+  "id": "IMP-UEMOA-983",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 67,
+  "ligne": 69,
   "regles": [
    "UEMOA-LBC-016",
    "DEC-UEMOA-LBC-002"
@@ -15883,10 +15933,26 @@
   "note": "Périmètre : agence de l'employé auteur ou assigné ; inerte tant que les habilitations de rapport du module ne sont pas créées"
  },
  {
+  "id": "IMP-UEMOA-984",
+  "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 71,
+  "ligne": 70,
+  "regles": [
+   "DEC-UEMOA-LBC-007",
+   "DEC-UEMOA-LBC-008"
+  ],
+  "ticket": "EDIP-507",
+  "code": "sfd-conformite-service : ConformiteRapportSources + conformite-rapport-sources.properties, ConformiteRapportHistoriqueService, ConformiteRapportHistoriqueController ; tests ConformiteRapportAnnuelTest#agregatsInstitution, ConformiteRapportHistoriqueTest ; sfd-angular : RapportAnnuelComponent, HistoriqueRapportsComponent",
+  "date": "2026-12-12",
+  "note": "Mettre à jour le fichier de sourçage avec le corpus (une rubrique devient « prête » quand une règle la fonde)"
+ },
+ {
+  "zone": "UEMOA-BCEAO",
+  "theme": "lbc-ft",
+  "fichier": "uemoa-bceao/lbc-ft.md",
+  "ligne": 74,
   "date": "",
   "texte": "Seuils en FCFA (déclaration des transactions en espèces, interdiction de paiement en espèces) : trouvés le 2026-12-11 (veille Caisse) → UEMOA-LBC-012 à 015. Texte de la loi uniforme LBC/FT/FP de 2023 (art. 72) non relu.",
   "id": "LAC-UEMOA-LBC-01",
@@ -15896,7 +15962,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 72,
+  "ligne": 75,
   "date": "",
   "texte": "Directive n°02/2015/CM/UEMOA et loi uniforme définitive (dates de signature des lois nationales) non lues ; le texte lu est le PROJET annexé à la Décision n°26.",
   "id": "LAC-UEMOA-LBC-02",
@@ -15906,7 +15972,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 73,
+  "ligne": 76,
   "date": "",
   "texte": "Articles 19-25, 28-34, 40-58 (vigilance renforcée, PPE, tiers) non résumés ici ; peuvent imposer des contraintes de produit (comptes anonymes, virements) à extraire dans un second passage.",
   "id": "LAC-UEMOA-LBC-03",
@@ -15916,7 +15982,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 74,
+  "ligne": 77,
   "date": "",
   "texte": "Évolution récente (nouvelle loi LBC/FT, listes de pays) NON VÉRIFIÉE.",
   "id": "LAC-UEMOA-LBC-04",
@@ -16919,7 +16985,7 @@
   "type": "choix"
  },
  {
-  "id": "IMP-UEMOA-1048",
+  "id": "IMP-UEMOA-1051",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16935,7 +17001,7 @@
   "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
  },
  {
-  "id": "IMP-UEMOA-1049",
+  "id": "IMP-UEMOA-1052",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16951,7 +17017,7 @@
   "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
  },
  {
-  "id": "IMP-UEMOA-1050",
+  "id": "IMP-UEMOA-1053",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16966,7 +17032,7 @@
   "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
  },
  {
-  "id": "IMP-UEMOA-1051",
+  "id": "IMP-UEMOA-1054",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
