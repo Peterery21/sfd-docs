@@ -3830,7 +3830,14 @@
   "note_verif": "",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-603",
+    "code": "sfd-credit-service : TegCreditService, rapport « TEG des crédits » (individuel et par produit, contrôle d'usure), GET /reporting/taux (nbAuDessusUsure) ; sfd-reporting-service : CEMAC-REP-026.yml (TEG01 à TEG06) via ModulesProvider ; tests TegCreditServiceTest, ModulesProviderCollecteTest",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "CEMAC-REP-027",
@@ -4388,7 +4395,14 @@
   "note_verif": "Art. 4 : exact.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-603",
+    "code": "sfd-credit-service : DossierCreditServiceImpl#enrichirTeg (détail du dossier) ; test DossierCreditServiceImplTest « TEG affiché sur le détail »",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "CEMAC-TUS-003",
@@ -4449,7 +4463,14 @@
   "note_verif": "Art. 7 : exact.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-603",
+    "code": "sfd-credit-service : DossierCreditServiceImpl#enrichirTeg (détail du dossier) ; test DossierCreditServiceImplTest « TEG affiché sur le détail »",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "CEMAC-TUS-006",
@@ -4503,7 +4524,14 @@
   "note_verif": "Art. 11-14 : exact.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-603",
+    "code": "sfd-credit-service : TegCreditService, rapport « TEG des crédits » (individuel et par produit, contrôle d'usure), GET /reporting/taux (nbAuDessusUsure) ; sfd-reporting-service : CEMAC-REP-026.yml (TEG01 à TEG06) via ModulesProvider ; tests TegCreditServiceTest, ModulesProviderCollecteTest",
+    "date": "2026-12-11"
+   }
+  ]
  },
  {
   "id": "CEMAC-TUS-009",
@@ -4681,10 +4709,42 @@
   "note": "Aucun seuil CEMAC pré-rempli : saisi par l'institution, par État et par trimestre"
  },
  {
+  "id": "IMP-CEMAC-289",
+  "type": "implementation",
   "zone": "CEMAC-BEAC",
   "theme": "taux-usure",
   "fichier": "cemac-beac/taux-usure.md",
-  "ligne": 39,
+  "ligne": 36,
+  "regles": [
+   "CEMAC-TUS-008",
+   "CEMAC-REP-026"
+  ],
+  "ticket": "EDIP-603",
+  "code": "sfd-credit-service : TegCreditService, rapport « TEG des crédits » (individuel et par produit, contrôle d'usure), GET /reporting/taux (nbAuDessusUsure) ; sfd-reporting-service : CEMAC-REP-026.yml (TEG01 à TEG06) via ModulesProvider ; tests TegCreditServiceTest, ModulesProviderCollecteTest",
+  "date": "2026-12-11",
+  "note": "Déclaration CEMAC-REP-026 alimentée en agrégats (nombre de crédits, TEG min / moyen pondéré / max, crédits au-dessus du seuil, dossiers sans TEG) ; le détail dossier par dossier (une ligne par crédit) est le rapport « TEG des crédits » exportable en Excel : le moteur du module Reporting ne produit que des lignes scalaires. Format officiel du questionnaire CNEF (annexe 1 de l'Instr. 004/2021) non lu : à confirmer"
+ },
+ {
+  "id": "IMP-CEMAC-290",
+  "type": "implementation",
+  "zone": "CEMAC-BEAC",
+  "theme": "taux-usure",
+  "fichier": "cemac-beac/taux-usure.md",
+  "ligne": 37,
+  "regles": [
+   "CEMAC-TUS-002",
+   "CEMAC-TUS-005"
+  ],
+  "ticket": "EDIP-603",
+  "code": "sfd-credit-service : DossierCreditServiceImpl#enrichirTeg (détail du dossier) ; test DossierCreditServiceImplTest « TEG affiché sur le détail »",
+  "date": "2026-12-11",
+  "note": "Le détail affiche le TEG enregistré au décaissement complet (deux décimales) avec sa date ; avant, TEG prévisionnel recalculé sur les conditions courantes, marqué « prévisionnel »"
+ },
+ {
+  "zone": "CEMAC-BEAC",
+  "theme": "taux-usure",
+  "fichier": "cemac-beac/taux-usure.md",
+  "ligne": 41,
   "date": "",
   "texte": "Instruction(s) BEAC sur le calcul, la déclaration des TEG et les astreintes : NON TROUVÉES.",
   "id": "LAC-CEMAC-TUS-01",
@@ -4694,7 +4754,7 @@
   "zone": "CEMAC-BEAC",
   "theme": "taux-usure",
   "fichier": "cemac-beac/taux-usure.md",
-  "ligne": 40,
+  "ligne": 42,
   "date": "",
   "texte": "Décisions trimestrielles du CPM fixant les taux d'usure par État pour les EMF : NON TROUVÉES (valeurs chiffrées).",
   "id": "LAC-CEMAC-TUS-02",
@@ -4704,7 +4764,7 @@
   "zone": "CEMAC-BEAC",
   "theme": "taux-usure",
   "fichier": "cemac-beac/taux-usure.md",
-  "ligne": 41,
+  "ligne": 43,
   "date": "",
   "texte": "Pour la 1re catégorie (prêts aux membres), application identique du règlement : cela découle de la définition d'« établissement assujetti » (EMF) ; non contesté dans le texte lu.",
   "id": "LAC-CEMAC-TUS-03",
@@ -8711,7 +8771,7 @@
   "type": "choix"
  },
  {
-  "id": "IMP-RDC-541",
+  "id": "IMP-RDC-543",
   "type": "implementation",
   "zone": "RDC-BCC",
   "theme": "taux-usure",
@@ -8726,7 +8786,7 @@
   "note": "RDC : aucun plafond légal trouvé, donc aucun seuil pré-rempli ni blocage ; TEG seulement restitué"
  },
  {
-  "id": "IMP-RDC-542",
+  "id": "IMP-RDC-544",
   "type": "implementation",
   "zone": "RDC-BCC",
   "theme": "taux-usure",
@@ -14520,7 +14580,7 @@
   "date_question": "2026-12-11"
  },
  {
-  "id": "IMP-UEMOA-895",
+  "id": "IMP-UEMOA-897",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14538,7 +14598,7 @@
   "note": "Une garantie du dossier par membre (type de la ligne « caution solidaire », catégorie personnelle, du produit), valeur = montant du crédit moins la quote-part, au premier décaissement d'un dossier réparti ; levée avec les autres garanties quand le crédit est soldé."
  },
  {
-  "id": "IMP-UEMOA-896",
+  "id": "IMP-UEMOA-898",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14554,7 +14614,7 @@
   "note": "Compte de la garantie = compte comptable du type de garantie, contrepartie = « compte de contrepartie hors bilan » du type ; écriture seulement si les deux comptes existent dans le plan de l'institution ; journal du type d'opération GARANTIE_HORS_BILAN (défaut OD). Aucun compte en dur."
  },
  {
-  "id": "IMP-UEMOA-897",
+  "id": "IMP-UEMOA-899",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14571,7 +14631,7 @@
   "note": "Épargne obligatoire = taux de la ligne de caution en épargne × quote-part, virée du DAV du membre vers son compte du produit d'épargne caution (bloqué) ; garantie financière du dossier sans décote, seule déduite de la base de provision selon la catégorie réglementaire de la ligne."
  },
  {
-  "id": "IMP-UEMOA-898",
+  "id": "IMP-UEMOA-900",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14587,7 +14647,7 @@
   "note": "Ligne obligatoire satisfaite par les garanties des membres pour un dossier réparti ; garde son sens habituel sinon."
  },
  {
-  "id": "IMP-UEMOA-899",
+  "id": "IMP-UEMOA-901",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -16520,7 +16580,7 @@
   ]
  },
  {
-  "id": "IMP-UEMOA-1026",
+  "id": "IMP-UEMOA-1028",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -16536,7 +16596,7 @@
   "note": "lignes I11_GRP_BENEF, I11_RECOUV_REALISES, I11_RECOUV_ATTENDUS = REPLI(calcul Crédit, saisie)"
  },
  {
-  "id": "IMP-UEMOA-1027",
+  "id": "IMP-UEMOA-1029",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -16784,7 +16844,7 @@
   "type": "choix"
  },
  {
-  "id": "IMP-UEMOA-1040",
+  "id": "IMP-UEMOA-1042",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16800,7 +16860,7 @@
   "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
  },
  {
-  "id": "IMP-UEMOA-1041",
+  "id": "IMP-UEMOA-1043",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16816,7 +16876,7 @@
   "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
  },
  {
-  "id": "IMP-UEMOA-1042",
+  "id": "IMP-UEMOA-1044",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16831,7 +16891,7 @@
   "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
  },
  {
-  "id": "IMP-UEMOA-1043",
+  "id": "IMP-UEMOA-1045",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
