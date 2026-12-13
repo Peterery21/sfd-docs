@@ -1078,3 +1078,24 @@ Patches appliqués à `paquet-draft.yml` : A70/B70 (notes), D70, L01 (+503), E90
 8. Édition de RCSSFD.pdf (Trésor CI) non datée vs édition 2009.
 9. États nationaux GW, NE.
 10. Seuil de supervision CB sous la loi 2023.
+
+## Décisions produit (instructions EDIP)
+
+| id | décision | règles liées | ticket | date | statut |
+|----|----|----|----|----|----|
+| DEC-UEMOA-RPT-001 | DIMF-2011 « groupements bénéficiaires » : nombre de clients titulaires d'un crédit de groupe (produit solidaire ou réparti par membre, EDIP-594) ayant un dossier décaissé non clos au cours de l'exercice, comptés par le module Crédit. Le texte (RCSFD développé p. 303 et 431) ne définit pas « groupement bénéficiaire » : choix EDIP. | | EDIP-749 | 2026-12-11 | en vigueur |
+| DEC-UEMOA-RPT-002 | DIMF-2011 « recouvrements réalisés / attendus » : périmètre = dossiers en souffrance selon le Crédit (grille paramétrée) à la veille de l'ouverture ou à la clôture de l'exercice ; réalisés = capital remboursé (paiements validés datés dans l'exercice) ; attendus = capital des échéances non annulées échues dans l'exercice. Le texte (RCSFD développé p. 303, allégé p. 126) ne donne pas de formule : choix EDIP, saisie de repli si le Crédit ne répond pas. | | EDIP-749 | 2026-12-11 | en vigueur |
+| DEC-UEMOA-RPT-003 | DIMF-2011 « engagements par signature » (I11_ENG_CT / I11_ENG_MLT, comptes 901, 903, 911, 913) : engagement de financement = somme, par crédit approuvé non annulé et non clos à la clôture, de (montant accordé − montant décaissé), jamais négative ; court terme si la durée initiale est ≤ 12 mois, moyen et long termes au-delà (coupure de UEMOA-CRE-002) ; lignes et découverts non utilisés non comptés ; garanties données (911, 913) en saisie complémentaire ; saisie de repli si le Crédit ne répond pas. Décision de l'utilisateur (option A) le 2026-12-12 ; le texte (RCSFD développé p. 304) ne définit pas l'engagement. | Q-UEMOA-RPT-001, UEMOA-CRE-002 | EDIP-750 | 2026-12-12 | en vigueur |
+
+## Questions ouvertes (suivi)
+
+| id | question | règles liées | qui tranche | statut | date |
+|----|----|----|----|----|----|
+| Q-UEMOA-RPT-001 | DIMF-2011 « engagements par signature » (I11_ENG_CT / I11_ENG_MLT, comptes 901, 903, 911, 913) : le texte ne définit pas l'engagement de financement « accordé non décaissé » ; retenir crédits accordés moins décaissés ventilés par durée initiale (≤ 12 mois / > 12 mois), avec ou sans lignes non utilisées ? Les garanties données restent en saisie. | | utilisateur | tranchée → DEC-UEMOA-RPT-003 | 2026-12-11 |
+
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| DEC-UEMOA-RPT-001, DEC-UEMOA-RPT-002 | EDIP-749 | sfd-credit-service AnnexesDimfIntegrationService#annexes (GET /reporting/annexes-dimf), AnnexesDimfIntegrationServiceTest ; sfd-reporting-service ModulesProvider (clés DIMF-2011.I11_*_CALC), DIMF-2011.yml, ModulesProviderCollecteTest#I11_annexesDimf2011_groupementsEtRecouvrements_luDuCreditSurLaPeriode | 2026-12-11 | lignes I11_GRP_BENEF, I11_RECOUV_REALISES, I11_RECOUV_ATTENDUS = REPLI(calcul Crédit, saisie) |
+| DEC-UEMOA-RPT-003, Q-UEMOA-RPT-001 | EDIP-750 | sfd-credit-service AnnexesDimfIntegrationService#engagementsFinancement (GET /reporting/annexes-dimf, DossierCreditRepository#creditsAccordesALaDate), AnnexesDimfIntegrationServiceTest#engagementsFinancement_coupureDouzeMois ; sfd-reporting-service ModulesProvider (clés DIMF-2011.I11_ENG_CT_CALC, I11_ENG_MLT_CALC), DIMF-2011.yml, ModulesProviderCollecteTest | 2026-12-12 | garanties données en saisie complémentaire |
