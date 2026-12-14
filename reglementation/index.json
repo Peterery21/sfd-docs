@@ -4803,6 +4803,54 @@
   "lecture": "non lu (2 sources secondaires concordantes : obs-cc.org, droitmediasfinance ; montant des amendes en désaccord)"
  },
  {
+  "id": "TXT-CEMAC-003",
+  "zone": "CEMAC-BEAC",
+  "fichier": "cemac-beac/textes.md",
+  "ligne": 11,
+  "date": "2026-12-14",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Gabon — Loi de finances 2026 : facture électronique normalisée obligatoire (art. P 832 ter du CGI, plateforme DGI DIGITAX / E-Fact)",
+  "numero": "Loi n°041/2025",
+  "date_texte": "2025-12-29",
+  "autorite": "République gabonaise (JO n°96-quater du 30/12/2025)",
+  "statut_texte": "en vigueur (base légale au 01/01/2026 ; seules les factures conformes ouvrent droit à déduction au 01/07/2026 selon lookuptax ; phase pilote sans pénalité automatique selon DDD Invoices : désaccord sur l'application)",
+  "url": "https://lookuptax.com/tax-changes/gabon/einvoicing-finance-law-2026",
+  "lecture": "non lu (2 sources secondaires concordantes sur la loi et l'obligation : lookuptax, qui cite le JO, et dddinvoices.com ; calendrier d'application en désaccord)"
+ },
+ {
+  "id": "TXT-CEMAC-004",
+  "zone": "CEMAC-BEAC",
+  "fichier": "cemac-beac/textes.md",
+  "ligne": 12,
+  "date": "2026-12-14",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Congo — Décret réglementant le Système de facturation électronique certifiée (SFEC)",
+  "numero": "Décret n°2026-101",
+  "date_texte": "2026-03-31",
+  "autorite": "République du Congo (DGID)",
+  "statut_texte": "en vigueur (UGE et UME au 01/08/2026 selon le portail SFEC, 01/07/2026 selon la page du ministère ; très petites entreprises au 01/12/2026)",
+  "url": "https://lookuptax.com/tax-changes/congo-brazzaville/sfec-august-commencement-2026",
+  "lecture": "non lu (2 sources secondaires concordantes : lookuptax, dddinvoices.com ; date de départ en désaccord entre les deux sources officielles)"
+ },
+ {
+  "id": "TXT-CEMAC-005",
+  "zone": "CEMAC-BEAC",
+  "fichier": "cemac-beac/textes.md",
+  "ligne": 13,
+  "date": "2026-12-14",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Cameroun — Loi de finances 2026 : taxation en temps réel par dispositifs ou logiciels agréés (LPF art. L 8 sexies) ; TVA déductible seulement sur facture délivrée par le système de suivi électronique (CGI art. 143)",
+  "numero": "Loi de finances pour l'exercice 2026 (circulaire n°008/MINFI/DGI/LRI/L du 02/03/2026)",
+  "date_texte": "2025-12-17",
+  "autorite": "République du Cameroun (MINFI, DGI)",
+  "statut_texte": "en vigueur, arrêté d'application et spécifications non publiés",
+  "url": "https://sangocompta.com/facturation-electronique/cameroun",
+  "lecture": "non lu (3 sources secondaires concordantes : sangocompta, qui cite le CGI 2026, omamori.cm, comallagency.com)"
+ },
+ {
   "id": "TXT-RDC-L01",
   "type": "texte",
   "zone": "RDC-BCC",
@@ -8831,7 +8879,7 @@
   "type": "choix"
  },
  {
-  "id": "IMP-RDC-547",
+  "id": "IMP-RDC-550",
   "type": "implementation",
   "zone": "RDC-BCC",
   "theme": "taux-usure",
@@ -8846,7 +8894,7 @@
   "note": "RDC : aucun plafond légal trouvé, donc aucun seuil pré-rempli ni blocage ; TEG seulement restitué"
  },
  {
-  "id": "IMP-RDC-548",
+  "id": "IMP-RDC-551",
   "type": "implementation",
   "zone": "RDC-BCC",
   "theme": "taux-usure",
@@ -8905,6 +8953,22 @@
   "statut_texte": "projet",
   "url": "https://www.bcc.cd/articles/monnaie-et-paiements/reforme-9-avril-2027-bcc-precise-modalites-banques",
   "lecture": "lu"
+ },
+ {
+  "id": "TXT-RDC-002",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/textes.md",
+  "ligne": 10,
+  "date": "2026-12-14",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Fin du moratoire sur la facture normalisée TVA : TVA non justifiée par facture normalisée rejetée sans régularisation à compter du 15/05/2026 ; groupes d'imposition des SFE mis à jour le 25/02/2026 (LF n°25/060 du 29/12/2025)",
+  "numero": "Communiqué du ministère des Finances (08/04/2026) ; LF n°25/060",
+  "date_texte": "2026-04-08",
+  "autorite": "Ministère des Finances, DGI",
+  "statut_texte": "en vigueur (sanctions effectives au 15/05/2026)",
+  "url": "https://edicomgroup.com/fr/blog/declaration-electronique-facture-normalisee-republique-democratique-congo",
+  "lecture": "non lu (2 sources secondaires concordantes sur la date du 15/05/2026 : edicomgroup, leganews.pro)"
  },
  {
   "id": "OHADA-GEN-001",
@@ -16622,7 +16686,7 @@
   "type": "choix"
  },
  {
-  "id": "IMP-UEMOA-1036",
+  "id": "IMP-UEMOA-1040",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16638,7 +16702,7 @@
   "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
  },
  {
-  "id": "IMP-UEMOA-1037",
+  "id": "IMP-UEMOA-1041",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16654,7 +16718,7 @@
   "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
  },
  {
-  "id": "IMP-UEMOA-1038",
+  "id": "IMP-UEMOA-1042",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16669,7 +16733,7 @@
   "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
  },
  {
-  "id": "IMP-UEMOA-1039",
+  "id": "IMP-UEMOA-1043",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16786,5 +16850,21 @@
   "statut_texte": "en vigueur",
   "url": "https://www.bceao.int/sites/default/files/2025-04/Instruction%20n%C2%B0003-03-2025%20du%2018%20mars%2025relative%20%C3%A0%20l%27identification-%20la%20v%C3%A9rification%20de%20l%27identit%C3%A9%20et%20la%20connaissance%20de%20la%20client%C3%A8le%20par%20les%20institutions%20financi%C3%A8re.pdf",
   "lecture": "lu (art. 1 à 31, annexes 1 et 2 ; date de signature manuscrite peu lisible, titre : 18 mars 2025)"
+ },
+ {
+  "id": "TXT-UEMOA-005",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/textes.md",
+  "ligne": 13,
+  "date": "2026-12-14",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Burkina Faso — Facture électronique certifiée (FEC) par système homologué (SECeF) pour les contribuables DGE et DME, remplaçant la facture normalisée papier de 2017",
+  "numero": "Loi de finances 2025 n°042-2024/ALT, art. 44 (art. 564 du CGI) — numéro relevé sur une seule source",
+  "date_texte": "2024-12",
+  "autorite": "Burkina Faso (DGI)",
+  "statut_texte": "en vigueur (lancement officiel le 06/01/2026 ; ventes de dispositifs : DGE au 07/09/2026, DME aux 02/11 et 01/12/2026 ; petites entreprises sans date officielle)",
+  "url": "https://lookuptax.com/tax-changes/burkina-faso/facture-electronique-certifiee-2026",
+  "lecture": "non lu (2 sources secondaires concordantes sur la FEC et son lancement : lookuptax, cfinance.news ; calendrier d'obligation en désaccord : 01/07/2026 vs vagues de dispositifs)"
  }
 ]
