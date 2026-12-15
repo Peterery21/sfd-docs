@@ -1,6 +1,6 @@
 # Plan de collecte des données réglementaires sans source (validé par l'utilisateur le 2026-10-23)
 
-**Décisions** : D1 oui (nouvelles saisies) ; D2 assurance et mobile money en saisie manuelle ; D3 TEG enregistré au décaissement.
+**Décisions** : D1 oui (nouvelles saisies) ; D2 assurance en saisie manuelle (mobile money calculé depuis Paiement externe depuis EDIP-751) ; D3 TEG enregistré au décaissement.
 
 Objectif : toutes les lignes CROSS_SERVICE des paquets doivent être alimentées par un module EDIP. Celles qui sont aujourd'hui sans source passent en saisie manuelle « à confirmer » en attendant.
 La base est l'analyse des modèles des services crédit, client, épargne, compta, RH, transfert et caisse (branche `develop`). Le règlement de provisionnement de la CEMAC est le COBAC EMF R-2017/07.
@@ -46,5 +46,5 @@ La base est l'analyse des modèles des services crédit, client, épargne, compt
   - les participations ;
   - la catégorie COBAC des garanties.
   Sans ces saisies, les lignes concernées sortent en ERREUR.
-- **D2** : assurance et mobile money restent en saisie manuelle dans l'édition (pas de nouveau module).
+- **D2** : assurance et mobile money restent en saisie manuelle dans l'édition (pas de nouveau module). **Révisée le 2026-12-15 (EDIP-751)** : le mobile money est calculé depuis le module Paiement externe (`DIMF-2011.I11_AUTRES_OPS_MM`, DEC-UEMOA-RPT-004) ; seule l'assurance reste en saisie.
 - **D3** : taux des crédits. Soit le taux nominal tout de suite, soit l'enregistrement du TEG au décaissement (nouvelle colonne, recommandé pour la CEMAC ST09).

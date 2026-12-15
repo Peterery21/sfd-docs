@@ -31,7 +31,9 @@ Runtime de bout en bout (monolithe reconstruit, navigateur) : NON fait, réserv�
 | CEMAC-REP-020.ST07A..D (ex ST07, ST07 = somme) | T1 `tresorerie/contreparties` | solde BANQUE / EMF / FAITIERE ; `caisses` | non (date d'arrêté) |
 | CEMAC-REP-018.PA02M + PA02 = PA02M/@FPN*100 | T1 `participations` | max `solde` des auxiliaires PARTICIPATION | non |
 | DIMF-2011.I11_AUTRES_OPS_CALC ; I11_AUTRES_OPS = CALC + SAISIE | A1 transfert `operations` + caisse `operations-change` | `totalEmis.montantEnvoi` + `totalPayes.montantEnvoi` + Σ `contreValeurLocale` | non (période) |
-| DIMF-2011.I11_AUTRES_OPS_SAISIE | SAISIE | assurance et mobile money (D2) | — |
+| DIMF-2011.I11_AUTRES_OPS_MM ; I11_AUTRES_OPS = CALC + REPLI(MM, MM_SAISIE) + REPLI(SAISIE, 0) (EDIP-751) | Paiement externe `GET /integration/paiement-externe/reporting/mobile-money` (clé interne) | Σ `montant` (hors frais) des lignes de la devise principale : transactions SUCCES, canal MOBILE_MONEY, ENVOI + ALIMENTATION, `creeLe` dans la période, agence optionnelle ; autre devise non nulle = indisponible ; PI-SPI exclu (DEC-UEMOA-RPT-004, Q-UEMOA-RPT-002) | non (période) |
+| DIMF-2011.I11_AUTRES_OPS_MM_SAISIE | SAISIE | mobile money, repli si le module Paiement externe ne répond pas (non licencié, en panne) | — |
+| DIMF-2011.I11_AUTRES_OPS_SAISIE | SAISIE | assurance seule (D2 révisée par EDIP-751) | — |
 Clés déjà branchées par S10 (CS01, ST02H/F, ST03-ST06B) : inchangées, CS01, ST02H/F, ST05, ST06A/B signalées instantanées.
 
 ## Erreurs : non renseignée ou indisponible
@@ -46,7 +48,7 @@ Clés déjà branchées par S10 (CS01, ST02H/F, ST03-ST06B) : inchangées, CS01,
 | RDC | 85/100 | 85/100 avec annexes ; 78/100 sans |
 | OHADA | 328/452 | 328/452 |
 Planchers de test relevés : UEMOA ≥ 499, CEMAC ≥ 462, RDC ≥ 85 (avec annexes).
-Lignes encore en SAISIE après R1 : seulement `DIMF-2011.I11_AUTRES_OPS_SAISIE` (D2). STANDALONE : le modèle Excel liste toutes les clés CROSS_SERVICE du paquet (`CrossServiceCles`), donc les nouvelles clés y sont ; `BranchementPaquetsTest` vérifie que chaque clé CROSS_SERVICE d'UEMOA, CEMAC, RDC est branchée.
+Lignes encore en SAISIE après R1 : seulement `DIMF-2011.I11_AUTRES_OPS_SAISIE` (D2 ; assurance seule depuis EDIP-751, le mobile money vient du module Paiement externe). STANDALONE : le modèle Excel liste toutes les clés CROSS_SERVICE du paquet (`CrossServiceCles`), donc les nouvelles clés y sont ; `BranchementPaquetsTest` vérifie que chaque clé CROSS_SERVICE d'UEMOA, CEMAC, RDC est branchée.
 
 ## Points à valider par un comptable / ambiguïtés
 | Question | Choix provisoire | Source |
@@ -62,7 +64,7 @@ Lignes encore en SAISIE après R1 : seulement `DIMF-2011.I11_AUTRES_OPS_SAISIE` 
 | ST08 : DAT dérogatoires | taux contractuel du DAT (`tauxAnnuel`) | handoff E1 |
 | ST07 : contrepartie AUTRE | exclue du total ST07 ; un type sans compte vaut 0 | libellé de la ligne |
 | EMPR_PAR_AGENT | emprunteurs des gestionnaires rattachés / nombre de gestionnaires rattachés ; non rattachés exclus ; un client suivi par deux gestionnaires compte deux fois | handoff C1 |
-| Autres opérations (I11) | montant d'envoi des transferts émis + entrants (TRF_IN) payés (sans frais ; payés des autres types exclus pour éviter le double compte : choix à valider) + contre-valeur locale du change ; assurance et mobile money saisis à part | brief, handoff A1 |
+| Autres opérations (I11) | montant d'envoi des transferts émis + entrants (TRF_IN) payés (sans frais ; payés des autres types exclus pour éviter le double compte : choix à valider) + contre-valeur locale du change + mobile money réussi du module Paiement externe (envois et alimentations, hors frais, EDIP-751) ; assurance saisie à part | brief, handoff A1, EDIP-751 |
 | Provisions : date de déclassement estimée (reprise) | `nbClientsDateEstimee` non remonté à l'écran | handoff C1 |
 | Provisions constituées (JT18…) | `provisionsConstituees` de C1 = provisions des dossiers retenus, pas le compte 39 du grand livre | handoff C1 |
 | PLAFOND_CLIENT (package CEMAC `normesComplementaires`) | non calculé : pas une ligne du moteur ; le seuil de 10 % FPN de DA04/DB04 est le même mécanisme | S10 |
