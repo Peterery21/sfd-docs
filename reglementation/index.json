@@ -4851,6 +4851,22 @@
   "lecture": "non lu (3 sources secondaires concordantes : sangocompta, qui cite le CGI 2026, omamori.cm, comallagency.com)"
  },
  {
+  "id": "TXT-CEMAC-006",
+  "zone": "CEMAC-BEAC",
+  "fichier": "cemac-beac/textes.md",
+  "ligne": 14,
+  "date": "2026-12-15",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Instruction relative au traitement et au suivi des préfinancements des opérations de remittance entrante (transferts reçus de l'étranger) : dossier par opération, préfinancement rejeté sans preuve du rapatriement des devises, justificatifs de paiement local sous 8 jours ouvrés, état mensuel à la BEAC, filtrage des donneurs d'ordre et bénéficiaires",
+  "numero": "numéro non trouvé",
+  "date_texte": "2026-05-05",
+  "autorite": "BEAC",
+  "statut_texte": "en vigueur (application directe aux EMF non vérifiée)",
+  "url": "https://droitmediasfinance.com/index.php/actualites/droit-tech-fintech/1262-cemac-transferts-de-fonds-via-les-fintechs-une-nouvelle-instruction-beac-precise-les-diligences-relatives-au-traitement-et-suivi-des-prefinancements-des-operations-de-remittance-entrante-executees-par-le-canal-des-etablissements-de-paiement",
+  "lecture": "non lu (2 sources secondaires concordantes sur le contenu : droitmediasfinance, ecomatin ; date de signature sur ecomatin seul)"
+ },
+ {
   "id": "TXT-RDC-L01",
   "type": "texte",
   "zone": "RDC-BCC",
@@ -8879,7 +8895,7 @@
   "type": "choix"
  },
  {
-  "id": "IMP-RDC-550",
+  "id": "IMP-RDC-551",
   "type": "implementation",
   "zone": "RDC-BCC",
   "theme": "taux-usure",
@@ -8894,7 +8910,7 @@
   "note": "RDC : aucun plafond légal trouvé, donc aucun seuil pré-rempli ni blocage ; TEG seulement restitué"
  },
  {
-  "id": "IMP-RDC-551",
+  "id": "IMP-RDC-552",
   "type": "implementation",
   "zone": "RDC-BCC",
   "theme": "taux-usure",
@@ -8969,6 +8985,22 @@
   "statut_texte": "en vigueur (sanctions effectives au 15/05/2026)",
   "url": "https://edicomgroup.com/fr/blog/declaration-electronique-facture-normalisee-republique-democratique-congo",
   "lecture": "non lu (2 sources secondaires concordantes sur la date du 15/05/2026 : edicomgroup, leganews.pro)"
+ },
+ {
+  "id": "TXT-RDC-003",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/textes.md",
+  "ligne": 11,
+  "date": "2026-12-15",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Rappel aux messageries financières : aucune disposition ne permet de refuser un transfert en francs congolais ; le client choisit la monnaie du transfert (CDF ou devise)",
+  "numero": "sans numéro (réunion du gouverneur avec les messageries financières)",
+  "date_texte": "2025-12-16",
+  "autorite": "Banque centrale du Congo",
+  "statut_texte": "en vigueur (rappel de la réglementation des changes)",
+  "url": "https://bankable.africa/en/climat-des-affaires/2212-2167-transfert-d-argent-la-bcc-pousse-pour-l-usage-du-franc-congolais",
+  "lecture": "non lu (2 sources secondaires concordantes : bankable.africa, politique.cd)"
  },
  {
   "id": "OHADA-GEN-001",
@@ -16767,7 +16799,7 @@
   "date_question": "2026-12-14"
  },
  {
-  "id": "IMP-UEMOA-1043",
+  "id": "IMP-UEMOA-1045",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16783,7 +16815,7 @@
   "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
  },
  {
-  "id": "IMP-UEMOA-1044",
+  "id": "IMP-UEMOA-1046",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16799,7 +16831,7 @@
   "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
  },
  {
-  "id": "IMP-UEMOA-1045",
+  "id": "IMP-UEMOA-1047",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16814,7 +16846,7 @@
   "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
  },
  {
-  "id": "IMP-UEMOA-1046",
+  "id": "IMP-UEMOA-1048",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16829,7 +16861,7 @@
   "note": "Écran de saisie des seuils et bandeau d'alerte (simulateur, demande, produit, restructuration, consolidation)"
  },
  {
-  "id": "IMP-UEMOA-1047",
+  "id": "IMP-UEMOA-1049",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -16963,5 +16995,21 @@
   "statut_texte": "en vigueur (lancement officiel le 06/01/2026 ; ventes de dispositifs : DGE au 07/09/2026, DME aux 02/11 et 01/12/2026 ; petites entreprises sans date officielle)",
   "url": "https://lookuptax.com/tax-changes/burkina-faso/facture-electronique-certifiee-2026",
   "lecture": "non lu (2 sources secondaires concordantes sur la FEC et son lancement : lookuptax, cfinance.news ; calendrier d'obligation en désaccord : 01/07/2026 vs vagues de dispositifs)"
+ },
+ {
+  "id": "TXT-UEMOA-006",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/textes.md",
+  "ligne": 14,
+  "date": "2026-12-15",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Règlement relatif aux relations financières extérieures des États membres de l'UEMOA (remplace le 09/2010 ; résidents CEMAC, Comores et France désormais non-résidents ; 15 instructions d'application de juillet 2025, dont 013-07-2025 sur les pièces requises pour les transferts)",
+  "numero": "n°06/2024/CM/UEMOA",
+  "date_texte": "2024-12-20",
+  "autorite": "Conseil des ministres de l'UEMOA, BCEAO",
+  "statut_texte": "en vigueur",
+  "url": "https://www.financialafrik.com/2026/03/24/reglement-06-2024-uemoa-ce-qui-change-vraiment-pour-les-banques-et-les-entreprises",
+  "lecture": "non lu (3 sources secondaires concordantes : financialafrik, lanation.bj, procédure du Trésor de Côte d'Ivoire citant le règlement du 20/12/2024)"
  }
 ]
