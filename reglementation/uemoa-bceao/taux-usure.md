@@ -28,6 +28,18 @@ Bilan confiance : HAUTE=6, MOYENNE=2, BASSE=1.
 - Contrôle bloquant ou simple alerte sur dépassement du plafond dans le logiciel : choix produit ; le texte interdit seulement l'usure (sanctions).
 - Taux d'intérêt de retard / pénalités : non plafonnés séparément par les textes lus (à intégrer au TEG selon la loi usure, non lue).
 
+## Décisions produit (instructions EDIP)
+
+| id | décision | règles liées | ticket | date | statut |
+|----|----|----|----|----|----|
+| DEC-UEMOA-USU-001 | Un TEG supérieur au taux d'usure en vigueur ne bloque pas par défaut l'approbation (ni la soumission) d'un dossier : l'institution choisit dans Paramétrage Crédit › Taux d'usure entre « avertir seulement » (défaut) et « bloquer ». En mode avertissement, le dossier avance, l'avertissement (TEG, taux d'usure, texte de référence) est affiché et tracé dans l'historique du dossier. La restructuration et la consolidation restent bloquées. Décision de Pierre (Synapses IT), 14/12/2026 : « ça peut etre en avertissement mais ne pas bloqué », « ou en option ». | UEMOA-USU-001, UEMOA-USU-007 | EDIP-831 | 2026-12-14 | en vigueur |
+
+## Questions ouvertes (suivi)
+
+| id | question | règles liées | qui tranche | statut | date |
+|----|----|----|----|----|----|
+| Q-UEMOA-USU-001 | Le taux d'usure est un plafond légal : le mode « avertir seulement » (défaut, DEC-UEMOA-USU-001) est-il compatible avec la loi uniforme sur l'usure et les sanctions de UEMOA-USU-007 pour une institution qui l'applique à un crédit réellement décaissé ? Loi uniforme non lue. | UEMOA-USU-001, UEMOA-USU-005, UEMOA-USU-007 | texte à lire | ouverte | 2026-12-14 |
+
 ## Implémentation dans EDIP
 
 | règles | ticket | code | date | note |
@@ -36,6 +48,7 @@ Bilan confiance : HAUTE=6, MOYENNE=2, BASSE=1.
 | UEMOA-USU-002, UEMOA-USU-004 | EDIP-593 | sfd-credit-service : SeuilUsureServiceImpl#seuilApplicable + seed config/seuils-usure.yml ; test SeuilUsureServiceImplTest (dossier du 31/05/2026 contre l'ancien seuil, du 01/06/2026 contre le nouveau) | 2026-12-11 | Référentiel daté : seuil en vigueur à la date de demande du dossier |
 | UEMOA-USU-008 (voir note) | EDIP-593 | sfd-credit-service : TaegActuariel (calcul unique du TEG, partagé simulation, dossier, produit) ; test SimulationServiceImplTest | 2026-12-11 | Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer |
 | UEMOA-USU-001 (voir note) | EDIP-593 | sfd-angular : features/credit/view/parametrage/seuil-usure-liste (Paramétrage › Taux d'usure), alerte-usure.component ; docs/guide-utilisateur/07-credit.md § 7.3.4 bis | 2026-12-11 | Écran de saisie des seuils et bandeau d'alerte (simulateur, demande, produit, restructuration, consolidation) |
+| UEMOA-USU-001 (voir DEC-UEMOA-USU-001) | EDIP-831 | sfd-credit-service : ParametreUsureServiceImpl (réglage institution, GET/PUT /parametrage/usure), DossierCreditServiceImpl#verifierUsureApprobation et #verifierUsureSoumission (blocage selon le réglage, sinon avertissement tracé USURE_AVERTISSEMENT) ; tests ParametreUsureServiceImplTest, DossierCreditServiceImplTest (approbation à 31 % acceptée en mode avertir, refusée en mode bloquer) ; e2e credit-usure-reglage.spec.ts ; sfd-angular : seuil-usure-liste (réglage) | 2026-12-14 | Défaut = avertir ; restructuration et consolidation inchangées (blocage) |
 
 ## Lacunes / à confirmer
 
