@@ -16471,7 +16471,8 @@
   "remplace": [],
   "abrogee_par": "",
   "decisions": [
-   "DEC-UEMOA-USU-001"
+   "DEC-UEMOA-USU-001",
+   "DEC-UEMOA-USU-002"
   ],
   "questions": [
    "Q-UEMOA-USU-001"
@@ -16489,7 +16490,7 @@
    },
    {
     "ticket": "EDIP-831",
-    "code": "sfd-credit-service : ParametreUsureServiceImpl (réglage institution, GET/PUT /parametrage/usure), DossierCreditServiceImpl#verifierUsureApprobation et #verifierUsureSoumission (blocage selon le réglage, sinon avertissement tracé USURE_AVERTISSEMENT) ; tests ParametreUsureServiceImplTest, DossierCreditServiceImplTest (approbation à 31 % acceptée en mode avertir, refusée en mode bloquer) ; e2e credit-usure-reglage.spec.ts ; sfd-angular : seuil-usure-liste (réglage)",
+    "code": "sfd-credit-service : SeuilUsure#bloquant, DossierCreditServiceImpl#verifierUsure (usure à la soumission et à l'approbation : refus si le seuil est bloquant, sinon avertissement tracé USURE_AVERTISSEMENT) ; tests DossierCreditServiceImplTest (approbation à 31 % acceptée avec seuil non bloquant, refusée avec seuil bloquant), SeuilUsureServiceImplTest, ControleUsureServiceImplTest ; e2e credit-usure-bloquant.spec.ts ; sfd-angular : seuil-usure-liste (interrupteur et colonne Bloquant)",
     "date": "2026-12-14"
    }
   ]
@@ -16619,7 +16620,8 @@
   "remplace": [],
   "abrogee_par": "",
   "decisions": [
-   "DEC-UEMOA-USU-001"
+   "DEC-UEMOA-USU-001",
+   "DEC-UEMOA-USU-002"
   ],
   "questions": [
    "Q-UEMOA-USU-001"
@@ -16720,11 +16722,28 @@
   ],
   "ticket": "EDIP-831",
   "date_decision": "2026-12-14",
+  "statut_decision": "remplacée par DEC-UEMOA-USU-002"
+ },
+ {
+  "id": "DEC-UEMOA-USU-002",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/taux-usure.md",
+  "ligne": 36,
+  "date": "2026-12-14",
+  "type": "decision",
+  "theme": "taux-usure",
+  "texte": "[remplace DEC-UEMOA-USU-001] Le caractère bloquant se règle sur chaque seuil d'usure (interrupteur « Bloquant » du seuil, non coché par défaut ; les seuils du seed sont non bloquants), et non par un réglage global. Seuil non bloquant : un TEG supérieur au taux d'usure ne refuse ni la soumission ni l'approbation ; l'avertissement (TEG, taux, texte de référence) est affiché sur la fiche et tracé dans l'historique du dossier. Seuil bloquant : refus. Restructuration et consolidation restent bloquées. Décision de Pierre (Synapses IT), 14/12/2026 : le caractère bloquant se règle sur chaque seuil.",
+  "regles": [
+   "UEMOA-USU-001",
+   "UEMOA-USU-007"
+  ],
+  "ticket": "EDIP-831",
+  "date_decision": "2026-12-14",
   "statut_decision": "en vigueur",
   "implemente_par": [
    {
     "ticket": "EDIP-831",
-    "code": "sfd-credit-service : ParametreUsureServiceImpl (réglage institution, GET/PUT /parametrage/usure), DossierCreditServiceImpl#verifierUsureApprobation et #verifierUsureSoumission (blocage selon le réglage, sinon avertissement tracé USURE_AVERTISSEMENT) ; tests ParametreUsureServiceImplTest, DossierCreditServiceImplTest (approbation à 31 % acceptée en mode avertir, refusée en mode bloquer) ; e2e credit-usure-reglage.spec.ts ; sfd-angular : seuil-usure-liste (réglage)",
+    "code": "sfd-credit-service : SeuilUsure#bloquant, DossierCreditServiceImpl#verifierUsure (usure à la soumission et à l'approbation : refus si le seuil est bloquant, sinon avertissement tracé USURE_AVERTISSEMENT) ; tests DossierCreditServiceImplTest (approbation à 31 % acceptée avec seuil non bloquant, refusée avec seuil bloquant), SeuilUsureServiceImplTest, ControleUsureServiceImplTest ; e2e credit-usure-bloquant.spec.ts ; sfd-angular : seuil-usure-liste (interrupteur et colonne Bloquant)",
     "date": "2026-12-14"
    }
   ]
@@ -16733,11 +16752,11 @@
   "id": "Q-UEMOA-USU-001",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 41,
+  "ligne": 42,
   "date": "2026-12-14",
   "type": "question",
   "theme": "taux-usure",
-  "texte": "Le taux d'usure est un plafond légal : le mode « avertir seulement » (défaut, DEC-UEMOA-USU-001) est-il compatible avec la loi uniforme sur l'usure et les sanctions de UEMOA-USU-007 pour une institution qui l'applique à un crédit réellement décaissé ? Loi uniforme non lue.",
+  "texte": "Le taux d'usure est un plafond légal : un seuil non bloquant (défaut, DEC-UEMOA-USU-002) est-il compatible avec la loi uniforme sur l'usure et les sanctions de UEMOA-USU-007 pour une institution qui l'applique à un crédit réellement décaissé ? Loi uniforme non lue.",
   "regles": [
    "UEMOA-USU-001",
    "UEMOA-USU-005",
@@ -16748,12 +16767,12 @@
   "date_question": "2026-12-14"
  },
  {
-  "id": "IMP-UEMOA-1042",
+  "id": "IMP-UEMOA-1043",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 47,
+  "ligne": 48,
   "regles": [
    "UEMOA-USU-001",
    "UEMOA-USU-009"
@@ -16764,12 +16783,12 @@
   "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
  },
  {
-  "id": "IMP-UEMOA-1043",
+  "id": "IMP-UEMOA-1044",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 48,
+  "ligne": 49,
   "regles": [
    "UEMOA-USU-002",
    "UEMOA-USU-004"
@@ -16780,12 +16799,12 @@
   "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
  },
  {
-  "id": "IMP-UEMOA-1044",
+  "id": "IMP-UEMOA-1045",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 49,
+  "ligne": 50,
   "regles": [
    "UEMOA-USU-008"
   ],
@@ -16795,12 +16814,12 @@
   "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
  },
  {
-  "id": "IMP-UEMOA-1045",
+  "id": "IMP-UEMOA-1046",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 50,
+  "ligne": 51,
   "regles": [
    "UEMOA-USU-001"
   ],
@@ -16810,26 +16829,26 @@
   "note": "Écran de saisie des seuils et bandeau d'alerte (simulateur, demande, produit, restructuration, consolidation)"
  },
  {
-  "id": "IMP-UEMOA-1046",
+  "id": "IMP-UEMOA-1047",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 51,
+  "ligne": 52,
   "regles": [
    "UEMOA-USU-001",
-   "DEC-UEMOA-USU-001"
+   "DEC-UEMOA-USU-002"
   ],
   "ticket": "EDIP-831",
-  "code": "sfd-credit-service : ParametreUsureServiceImpl (réglage institution, GET/PUT /parametrage/usure), DossierCreditServiceImpl#verifierUsureApprobation et #verifierUsureSoumission (blocage selon le réglage, sinon avertissement tracé USURE_AVERTISSEMENT) ; tests ParametreUsureServiceImplTest, DossierCreditServiceImplTest (approbation à 31 % acceptée en mode avertir, refusée en mode bloquer) ; e2e credit-usure-reglage.spec.ts ; sfd-angular : seuil-usure-liste (réglage)",
+  "code": "sfd-credit-service : SeuilUsure#bloquant, DossierCreditServiceImpl#verifierUsure (usure à la soumission et à l'approbation : refus si le seuil est bloquant, sinon avertissement tracé USURE_AVERTISSEMENT) ; tests DossierCreditServiceImplTest (approbation à 31 % acceptée avec seuil non bloquant, refusée avec seuil bloquant), SeuilUsureServiceImplTest, ControleUsureServiceImplTest ; e2e credit-usure-bloquant.spec.ts ; sfd-angular : seuil-usure-liste (interrupteur et colonne Bloquant)",
   "date": "2026-12-14",
-  "note": "Défaut = avertir ; restructuration et consolidation inchangées (blocage)"
+  "note": "Défaut = non bloquant ; restructuration et consolidation inchangées (blocage)"
  },
  {
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 55,
+  "ligne": 56,
   "date": "2026-10-13",
   "texte": "Loi uniforme portant définition et répression de l'usure : numéro, date, définition du TEG et assiette (frais, assurance, commissions) NON TROUVÉS dans les sources primaires lues.",
   "id": "LAC-UEMOA-USU-01",
@@ -16839,7 +16858,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 56,
+  "ligne": 57,
   "date": "2026-10-13",
   "texte": "Équivalence « SFD » (2013) et « institutions de microfinance » (2025) : la décision 2025 emploie « institutions de microfinance » ; équivalence présumée mais non écrite.",
   "id": "LAC-UEMOA-USU-02",
@@ -16849,7 +16868,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 57,
+  "ligne": 58,
   "date": "2026-10-13",
   "texte": "Taux créditeur minimum de rémunération de l'épargne SFD : NON TROUVÉ (Instr. n°003-03-2011 conditions de banque, source secondaire, hors épargne réglementée).",
   "id": "LAC-UEMOA-USU-03",
@@ -16859,7 +16878,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
   "fichier": "uemoa-bceao/taux-usure.md",
-  "ligne": 58,
+  "ligne": 59,
   "date": "2026-10-13",
   "texte": "Mode de publication au Journal officiel par État (dates nationales) : non vérifié.",
   "id": "LAC-UEMOA-USU-04",
