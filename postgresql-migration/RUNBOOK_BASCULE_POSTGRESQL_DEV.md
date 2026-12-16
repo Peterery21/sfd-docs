@@ -4,7 +4,7 @@ Statut : **préparé, NON exécuté**. Aucune commande de ce document n'a été 
 sont saisis au moment de l'exécution ou générés sur le VPS dans un fichier `chmod 600` hors dépôt.
 
 ## 0. État constaté (lecture seule)
-- VPS `82.180.131.215`. Conteneurs applicatifs `sfd-<service>-dev` (21 services + `sfd-angular-dev`, `sfd-angular-monolith-dev`, portails Angular), réseau `dev-network`.
+- VPS dev (hôte : `VPS_HOST` de `~/.jenkins-vps.env`, jamais écrit dans ce dépôt public). Conteneurs applicatifs `sfd-<service>-dev` (21 services + `sfd-angular-dev`, `sfd-angular-monolith-dev`, portails Angular), réseau `dev-network`.
 - SQL Server : conteneur `sql-server-dev` (2019), réseau `dev-network`, données `/home/ubuntu/pierre/sqlserver/sql-server` (volume hôte). **Il n'est jamais arrêté ni modifié.**
 - PostgreSQL : un conteneur `pg_container` (postgres:15.2, port 5432) + `pgadmin4_container` **existent déjà** sur le VPS (réseau `postgres_default`, données `/home/ubuntu/pierre/postgres/data/postgresql`). Il n'y a donc **rien à installer** : on y crée un rôle applicatif et la base `sfd`, et on le rattache à `dev-network`.
 - Le moteur d'un service est choisi par `DATABASE_URL` (le dialecte Hibernate est détecté, les `application-dev.yml` ont pour défaut SQL Server). Les Jenkinsfiles ne fixent pas la base ; le déploiement fait `docker run` avec `springEnv` + `--network dev-network`.

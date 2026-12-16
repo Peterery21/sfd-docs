@@ -1,0 +1,1367 @@
+code,niveau,classe,libelle_ocr_normalise
+10,2,1,Capital i réserves
+101,3,1,Capital social
+1011,4,1,"Capital sousert, non appelé"
+1012,4,1,"Capital souscrit, appelé, non versé"
+1013,4,1,"Capital souscrit, appelé, versé, non amorti"
+1014,4,1,"Capital souscrit, appelé, versé, amorti"
+1018,4,1,Capital souscrit soumis a des conditions particuliéres
+102,3,1,Capital par dotation
+1021,4,1,Dotation initiale
+1022,4,1,Dotations compléementaires
+1028,4,1,Autres dotations
+103,3,1,Capital personnel
+104,3,1,Compte de l'exploitant
+1041,4,1,Apports temporaires
+1042,4,1,Opérations courantes
+1043,4,1,"Rémunérations, impots et autres charges personnelles"
+1047,4,1,Prélévements d'autocghsommation
+1048,4,1,Autres prélévements
+105,3,1,Primes liees au capital social
+1051,4,1,Primes d'émission
+1052,4,1,Primes d'apport
+1053,4,1,Primes de fusion
+1054,4,1,Primes de conversion
+1058,4,1,Autres primes
+106,3,1,Écarts de réévaluation
+1061,4,1,Ecarts de réévaluation légale
+1062,4,1,Ecarts de réévaluation libre
+109,3,1,"Apporteurs, capital souscrit, non appele"
+11,2,1,Réserves
+111,3,1,Reserve legale
+112,3,1,Réserves statutaires ou contractuelles
+113,3,1,Réserves réglementées
+1131,4,1,Réserves de plus-values nettes à long terme
+1132,4,1,Reéserves d’attribution gratuite d’actions au personnel salarié et aux dirigeants
+1133,4,1,Reserves consécutives à l'octroi de subventions d'investissement
+118,3,1,Autres réserves
+1181,4,1,Reserves facultatives
+12,2,1,Report a nouveau
+121,3,1,Report a nouveau crediteur
+129,3,1,Report a nouveau debiteur
+1291,4,1,Perte nette à reporter
+1292,4,1,Perte - Amortissements réputés différés
+13,2,1,Résultat net de l'exercice
+130,3,1,Résultat en insance d’affectation
+1301,4,1,Résultat en instance d'affectation : Bénéfice
+1309,4,1,Résultat en instance d'affectation : Perte
+131,3,1,Résultat net; benefice
+132,3,1,Marge commerciale (mc)
+133,3,1,Valeur ajoutee (v.a.)
+134,3,1,Réserves des valeurs mobiliéres donnant accés au capital
+135,3,1,Résultat d'exploitation (r.e.)
+136,3,1,Résultat financier (r-f.)
+137,3,1,Résultat des activités ordinaires ( R.A.O.)
+138,3,1,Autres réserves réglementées
+1381,4,1,Résultat de fusion
+1382,4,1,Résultat d’apport partiel d’actif
+1383,4,1,Résultat de scission
+1384,4,1,Résultat de liquidation
+139,3,1,Résultat net : perte
+14,2,1,Subventions d'investissement
+141,3,1,Subventions d'equipement
+1411,4,1,Etat
+1412,4,1,Régions
+1413,4,1,Départements
+1414,4,1,Communes et collectivités publiques décentralisces
+1415,4,1,Entités publiques ou mixtes
+1416,4,1,Entités et organismes privés
+1417,4,1,Organismes internationaux
+1418,4,1,Autres
+148,3,1,Autres subventions d'investissement
+15,2,1,Provisions réglementées et fonds assimilés
+151,3,1,Amortissements derogatoires
+152,3,1,Plus-values de cession a reinvestir
+153,3,1,Fonds reglementes
+1531,4,1,Fonds National
+1532,4,1,Prélevement pour le Budget
+154,3,1,Provisions speciales de réévaluation
+155,3,1,Provisions réglementées relatives aux immobilisations
+1551,4,1,Reconstitution des gisements miniers et pétroliers
+156,3,1,Provisions réglementées relatives aux stocks
+1561,4,1,Hausse de prix
+1562,4,1,Fluctuation des cours
+157,3,1,Provisions pour investissement
+158,3,1,Autres provisions et fonds reglementes
+16,2,1,Emprunts et dettes assimilées dettes de location acquisition
+161,3,1,Emprunts obligataires
+1611,4,1,Emprunts obligataires ordinaires
+1612,4,1,Emprunts obligataires convertibles en actions
+1613,4,1,Emprunts obligataires remboursables en actions
+1618,4,1,Autres emprunts obligataires
+162,3,1,Emprunts et dettes aupres des établissements de crédit
+163,3,1,Awances reçues de l'etat
+164,3,1,Avances reçues et comptes courants bloques
+165,3,1,Depots et cautionnements recus
+1651,4,1,Deépéts
+1652,4,1,Cautionnements
+166,3,1,Intérêts courus
+1661,4,1,sur emprunts obligataires
+1662,4,1,sur emprunts et dettes auprés des établissements de credit
+1663,4,1,sur avances recues de |'Etat
+1664,4,1,sur avances recues et comptes courants blaqués
+1665,4,1,sur dépéts et cautionnements recus
+1667,4,1,sur avances assorties de conditions particuliéres
+1668,4,1,sur autres empnunts et dettes
+167,3,1,Avances assorties de conditions particulieres
+1671,4,1,Avances bloguées pour augmentation du capital
+1672,4,1,Avances conditionnées par |'Etat
+1673,4,1,Avances conditionnées par les autres organismes africains
+1674,4,1,Avances conditionnées par les organismes internationaux
+168,3,1,Autres emprunts et dettes
+1681,4,1,Rentes viageres capitalisées
+1682,4,1,Billets de fonds
+1683,4,1,Dettes consécutives a des titres empruntées
+1684,4,1,Emprunts participatifs
+1685,4,1,Participation des travailleurs aux bénéfices
+1686,4,1,Emprunts et dettes contractés auprés des autres tiers
+17,2,1,Sc dettes de location acquisition
+172,3,1,Dettes de location acquisition/ credit-bail immobilier
+173,3,1,Dettes de location acquisition! credit-bail mobilier
+174,3,1,Dettes de location acquisition ‘location de vente
+176,3,1,Intérêts courus
+1762,4,1,sur dettes de location acquisition / erédit-bail immobilicr
+1763,4,1,dettes de location acquisition /crédit-bail mobilier
+1764,4,1,sur dettes de location acquisition /location-vente
+1768,4,1,sur autres dettes de location acquisition
+178,3,1,Autres dettes de location ac can
+18,2,1,Dettes liées à des participations et comptes de liaison des établissements et sociétés en participation
+181,3,1,Dettes liees a des participations
+1811,4,1,Dettes liées a des participations (groupe)
+1812,4,1,Dettes.liées à des participations (hors groupe)
+182,3,1,Dettes lifes a des societes en participation
+183,3,1,Intérêts courus sur dettes lifes a des participations
+184,3,1,Comptes permanents bloques des établissements et succursales
+185,3,1,Comptes permanents non bloques des établissements et succursales
+186,3,1,Comptes de liaison charges
+187,3,1,Comptes de liaison produits
+188,3,1,Reserves diverses
+19,2,1,Provisions pour risques et charges
+191,3,1,Provisions pour litiges
+192,3,1,Provisions pour garanties donnees aux clients
+193,3,1,Provisions pour pertes sur marches a achevement futur
+194,3,1,Provisions pour pertes de change
+195,3,1,Provisions pour impôts
+196,3,1,Provisions pour pensions et obligations similaires
+1961,4,1,Provisions pour pensions et obligations similaires -engagement de retraite
+1962,4,1,Actif du régime de retraite
+197,3,1,Provisions pour restructuration
+198,3,1,Autres provisions pour risques et charges
+1981,4,1,Provisions pour amendes et pénalites
+1983,4,1,Provisions pour propre assureur
+1984,4,1,Provisions pour démantélement et remise en état
+1985,4,1,"Provisions pour droits à réduction ou avantage en nature (Chéques cadeau, cartes de fidélité...)"
+1988,4,1,Provisions pour divers risques et charges
+21,2,2,Immobilisations incorporelles terrains
+211,3,2,Frais de développement
+212,3,2,"Brevets, licences, concessions, et droits similaires"
+2121,4,2,Brevets
+2122,4,2,Licences
+2123,4,2,Concessions de service public
+2128,4,2,Autres concessions et droits similaires
+213,3,2,Logiciels et sites internet
+2131,4,2,Logiciels
+2132,4,2,Sites internet
+214,3,2,Marques
+215,3,2,Fonds commercial
+216,3,2,Droit au bail
+217,3,2,Investissements de creation
+218,3,2,Autres droits et valeurs incorporels
+2181,4,2,Frais de prospection et d’évaluation de ressources minérales
+2182,4,2,Cotts d'obtention du contrat
+2183,4,2,"Fichiers clients, notices, titres de journaux et magazines"
+2184,4,2,Coats des franchises
+2188,4,2,Divers droits et valeurs incorporelles
+219,3,2,Immobilisations incorporelles en cours
+2191,4,2,Frais de développement
+2193,4,2,Logiciels et interngt
+2198,4,2,Autres droits et valeurs incorporels
+22,2,2,Terrains
+221,3,2,Terrains agricoles et forestiers
+2211,4,2,Terrains d'exploitation agricole
+2212,4,2,Terrains d'exploitation forestiére
+2218,4,2,Autres terrains
+222,3,2,Terrains nus
+2221,4,2,Terrains a batir
+2228,4,2,Autres terrains nus
+223,3,2,Terrains batis
+2231,4,2,pour batiments industriels et agricoles
+2232,4,2,pour bitiments administratifs et commerciaux
+2234,4,2,pour batiments affectés aux autres opérations professionnelles
+2235,4,2,pour batiments affectés aux autres opérations non professionnelles
+2238,4,2,Autres terrains batis
+224,3,2,Travaux de mise en valeur des terrains
+2241,4,2,Plantation d'arbres et d'arbustes
+2245,4,2,Améliorations du fonds
+2248,4,2,Autres travaux
+225,3,2,Terrains de carrieres ~ trefonds
+2251,4,2,Carriéres
+226,3,2,Terrains aménagés
+2261,4,2,Parkings
+227,3,2,Terrains mis en concession
+228,3,2,Autres terrains
+2281,4,2,Terrains - immeubles de placement
+2285,4,2,Terrains des logements affectés au personnel
+2286,4,2,Terrains de location - acquisition
+2288,4,2,Divers terrains
+229,3,2,Aménagements de terrains en cours
+2291,4,2,Terrains agricoles et forestiers
+2292,4,2,Terrains nus
+2295,4,2,Terrains de carriéres - tréfonds
+2298,4,2,Autres terrains
+23,2,2,"Batiments, installations techniques et agencements"
+231,3,2,"Bâtiments industriels, agricoles, administratifs et commerciaux sur sol propre"
+2311,4,2,Batiments industriels
+2312,4,2,Batiments agricoles
+2313,4,2,Batiments administratifs et commerciaux
+2314,4,2,Batiments affectés au logement du personnel
+2315,4,2,Batiments - immeubles de placement
+2316,4,2,Batiments de location - acquisition
+232,3,2,"Bâtiments industriels, agricoles, administratifs et commerciaux sur sol d’autrui"
+2321,4,2,Batiments industriels
+2322,4,2,Batiments agricoles
+2323,4,2,Batiments administratifs et commerciaux
+2324,4,2,Batiments affectés au logement du personnel
+2325,4,2,Batiments - immcubles de placement
+2326,4,2,Batiments de location - acquisition
+233,3,2,Ouvrages d’infrastructure
+2331,4,2,Voies de terre
+2332,4,2,Voices de fer
+2333,4,2,Voies d’cau
+2334,4,2,"Barrages, Digues"
+2335,4,2,Pistes d’aérodrome
+2338,4,2,Autres ouvrages d’ infrastructures
+234,3,2,"Amenagements, agencements et installations techniques"
+2341,4,2,Installations complexes spécialisées sur sol propre
+2342,4,2,Installations complexes spécialisées sur sol d’autrui
+2343,4,2,Installations a4 caractére spécifique sur so] propre
+2344,4,2,Installations à caractére spécifique sur sol d’autrui
+2345,4,2,Aménagements et agencements des batiments
+235,3,2,Aménagements de bureaux
+2351,4,2,Installations générales
+2358,4,2,Autres aménagements de bureaux
+237,3,2,"Bâtiments industriels, agricoles et commerciaux mis en concession"
+238,3,2,Autres installations et seems
+239,3,2,"Bâtiments amenagements, agencements et installations en cours"
+2391,4,2,Batiments en cours
+2392,4,2,Installations en cours
+2393,4,2,Ouvrages d’infrastructure en cours
+2394,4,2,Aménagements et agencements et installations techniques en cours
+2395,4,2,Aménagements de bureaux en cours
+2398,4,2,Autres installations et agencements en cours
+24,2,2,"Matériel, mobilier et actifs biologiques"
+241,3,2,Matériel et outillage industriel et commercial
+2411,4,2,Matériel industriel
+2412,4,2,Outillage industriel
+2413,4,2,Materiel commercial
+2414,4,2,Outillage commercial
+2416,4,2,Matériel et outillage industriel et commercial de location — acquisition
+242,3,2,Matériel et outillage agricole
+2421,4,2,Matériel agricole
+2422,4,2,Outillage agricole
+2426,4,2,Matériel et outillage agricole de location — acquisition
+243,3,2,Matériel d'emballage recuperable et [identifiable
+244,3,2,Matériel et mobilier
+2441,4,2,Matériel de bureau
+2442,4,2,Matériel informatique
+2443,4,2,Matériel bureautique
+2444,4,2,Mobilier de bureau
+2445,4,2,Matériel et mobilier - immcubles de placement
+2446,4,2,Matériel et mobilier de location - acquisition
+2447,4,2,Matériel et mobilier des logements du personnel
+245,3,2,Matériel de transport
+2451,4,2,Matériel automobile
+2452,4,2,Matériel ferroviaire
+2453,4,2,"Materiel fluvial, lagunaire"
+2454,4,2,Matériel naval
+2455,4,2,Matériel aérien
+2456,4,2,Matériel de transport de location - acquisition
+2457,4,2,Matéricl hippomobile
+2458,4,2,Autres matériels de transport
+246,3,2,Actifs biologiques
+2461,4,2,"Cheptel, animaux de trait"
+2462,4,2,"Cheptel, animaux reproducteurs"
+2463,4,2,Animaux de garde
+2465,4,2,Plantations agricoles
+2468,4,2,Autres actifs biologiques
+247,3,2,"Agencements, aménagements du matériel et actifs biologiques"
+2471,4,2,Agencements et aménagements du matériel
+2472,4,2,Agencements et aménagements des actifs biologiques
+2478,4,2,"Autres agencements, aménagements du matériel et actifs biologiques"
+248,3,2,Autres materiels et mobiliers
+2481,4,2,Collections et cuvres d'art
+2488,4,2,Divers matériels mobiliers
+249,3,2,Materiels et actifs biologiques en cours
+2491,4,2,Matériel et outillage industriel et commercial
+2492,4,2,Matériel et outillage agricole
+2493,4,2,Matcricl d'emballage récupérable et identifiable
+2494,4,2,Matéricl et mobilier de bureau
+2495,4,2,Matériel de transport
+2496,4,2,Actifs biologiques
+2497,4,2,Agencements et aménagements du matéricl et des actifs biologiques
+2498,4,2,Autres matéricls et actifs biologiques en cours
+25,2,2,Avances et acomptes verses sur immobilisations
+251,3,2,Avances et acomptes verses sur immobilisations incorporelles
+252,3,2,Avances et acomptes verses sur immobilisations corporelles
+26,2,2,Titres de participation autres immobilisations financières
+261,3,2,Titres de participation dans des societes sous controle exclusif
+262,3,2,Titres de participation dans des societes sous controle conjoint
+263,3,2,Titres de participatjon dans des societes conferant une influence notable
+265,3,2,Participations dans des organismes professionnels
+266,3,2,Parts dans des groupements d'interet economique (g.le.)
+268,3,2,Autres titres de participation
+27,2,2,Autres immoblisations financières
+271,3,2,Prêts et créances
+2711,4,2,Préts participatifs
+2712,4,2,Préts aux associés
+2713,4,2,Billets de fonds
+2714,4,2,Titres prétés
+2718,4,2,Autres préts et créances
+272,3,2,Prêts au personnel
+2721,4,2,Préts immobiliers
+2722,4,2,Préts mobiliers et d’ installation
+2728,4,2,Autres préts au personnel
+273,3,2,Créances sur l’etat
+2731,4,2,Retenues de garantie
+2733,4,2,Fonds régiementé
+2734,4,2,Creances sur le concedant
+2738,4,2,"Autres créances sur |""Etat"
+274,3,2,Titres immobilises
+2741,4,2,Titres immobilises de ]‘activite de portefeuille (T.1.A.P.)
+2742,4,2,Titres participatifs
+2743,4,2,Certificats d'investissement
+2744,4,2,Parts de fonds commun de placement (F.C.P.)
+2745,4,2,Obligations
+2746,4,2,Actions ou parts propres
+2748,4,2,Autres titres immobilisés
+275,3,2,Depots et cautionnements verses
+2751,4,2,Depots pour loyers d’avance
+2752,4,2,Dépéts pour !’électricité
+2753,4,2,Dépéts pour l’eau
+2754,4,2,Dépéts pour le gaz
+2755,4,2,"Dépéts pour le téléphone, le télex, la télécopie"
+2756,4,2,Cautionnements sur marchés publics
+2757,4,2,Cautionnements sur autres opérations
+2758,4,2,Autres dépdts et cautionnement
+276,3,2,Intérêts courus
+2761,4,2,Préts et créances non commerciales
+2762,4,2,Préts au personnel
+2763,4,2,Créances sur !'Etat
+2764,4,2,Titres immobilisés
+2765,4,2,Dépéts et cautionnements versés
+2767,4,2,Créances rattachées a des participations
+2768,4,2,Immobilisations financiéres diverses
+277,3,2,Créances rattachees a des participations et avances a des g.le
+2771,4,2,Créances rattachées a des participations (groupe)
+2772,4,2,Créances rattachées à des participations (hors groupe)
+2773,4,2,Créances rattachées a des sociétés en participation
+2774,4,2,Avances a des Groupements d’intérét économique (G.I.EF.)
+278,3,2,Immobilisations financières diverses
+2781,4,2,Créances diverses groupe
+2782,4,2,Créances diverses hors groupe
+2784,4,2,Banques dépdts à terme
+2785,4,2,Or et métaux précieux (')
+2788,4,2,Autres immobilisations financiéres
+28,2,2,Amortissements
+281,3,2,Amortissements des immobilisations incorporelles
+2811,4,2,Amortissements des frais de développement
+2812,4,2,"Amortissements des brevets, licences, concessions et droits similaires"
+2813,4,2,Amortissements des logicicls et sites internet
+2814,4,2,Amortissements des marques
+2815,4,2,Amortissements du fonds commercial
+2816,4,2,Amortissements du droit au bail
+2817,4,2,Amortissements des investissements de création
+2818,4,2,Amortissements des autres droits et valeurs incorporels
+282,3,2,Amortissements des terrains
+2824,4,2,Amortissements des travaux de mise en valeur des terrains
+283,3,2,"Amortissements des batiments, installations techniques et agencements"
+2831,4,2,"Amortissements des batiments industriels, agricoles, administratifs et commerciaux sur sol propre"
+2832,4,2,"Amortissements des batiments industriels, agricoles, administratifs et commerciaux sur sol d'autrui"
+2833,4,2,Amortissements des ouvrages d'infrastructure
+2834,4,2,"Amortissements des aménagements, agencements et installations techniques"
+2835,4,2,Amortissements des aménagements de bureaux
+2837,4,2,"Amortissements des bdtiments industriels, agricoles et commerciaux mis en concession"
+2838,4,2,Amortissements des autres installations et agencements
+284,3,2,Amortissements du matériel
+2841,4,2,Amortissements du matériel et outillage industriel et commercial
+2842,4,2,Amortissements du matériel et outillage agricole
+2843,4,2,Amortissements du materiel d'emballage récupérable et identifiable
+2844,4,2,Amortissements du matériel et mobilicr
+2845,4,2,Amortissements du matériel de transport
+2846,4,2,Amortissements des actifs biologiques
+2847,4,2,Amortissements des agencements et aménagements du matéricl et des actifs biologiques
+2848,4,2,Amortissements des autres mateériels
+29,2,2,Dépréciations des immobilisations
+291,3,2,Dépréciations des immobilisations incorporelles
+2911,4,2,Dépréciations des frais de développement
+2912,4,2,"Dépréciations des brevets, licences, concessions ect droits similaires"
+2913,4,2,Dépréciations des logicicls et sites internct
+2914,4,2,Dépréciations des marques
+2915,4,2,Dépréciations du fonds commercial
+2916,4,2,Dépréciations du droit au bail
+2917,4,2,Dépréciations des investissements de création
+2918,4,2,Dépréciations des autres droits et valeurs incorporels
+2919,4,2,Dépréciations des immobilisations incorporelles cn cours
+292,3,2,Dépréciations des terrains
+2921,4,2,Deépréciations des terrains agricoles et forestiers
+2922,4,2,Dépréciations des terrains nus
+2923,4,2,Dépréciations des terrains batis
+2924,4,2,Dépréciations des travaux de mise en valeur des terrains
+2925,4,2,Dépréciations des terrains de gisement
+2926,4,2,Deépréciations des terrains aménagés
+2927,4,2,Dépréciations des terrains mis en concession
+2928,4,2,Dépréciations des autres terrains
+2929,4,2,Dépréciations des aménagements de terrains en cou
+293,3,2,"Dépréciations des batiments, installations techniques et agencements"
+2931,4,2,"Dépréciations des batiments industriels, agricoles, administratifs et commerciaux sur sol propre"
+2932,4,2,"Dépréciations des bitiments industriels, agricoles, administratifs et commierciaux sur sol d'autrui"
+2933,4,2,Dépréciations des ouvrages d'infrastructures
+2934,4,2,"Dépréciations des aménagements, agencements et installations techniques"
+2935,4,2,Deépréciations des aménagements de bureaux
+2937,4,2,"Depréciations des bitiments industriels, agricoles et commerciaux mis en concession"
+2938,4,2,Dépréciations des autres installations et agencements
+2939,4,2,Dépréciations des batiments et installations en cours
+294,3,2,"Dépréciations de materiel, du mobilier et de l'actif biologique"
+2941,4,2,Dépréciations du matériel et outillage industriel et commercial
+2942,4,2,Deépréciations du matériel et outillage agricole
+2943,4,2,Dépreéciations du matériel d'emballage récupérable et identifiable
+2944,4,2,Dépréciations du matériel et mobilier
+2945,4,2,Dépréciations du matériel de transport
+2946,4,2,Dépréciations des actifs biologiques
+2947,4,2,Dépréciations des agencements et aménagements du matériel et des actifs biologiques
+2948,4,2,Dépréciations des autres matéricls
+2949,4,2,Dépréciations de matériel en cours
+295,3,2,Dépréciations des avances et acomptes verses sur immobilisations
+2951,4,2,Dépréciations des avances et acomptes versés sur immobilisations incorporelles
+2952,4,2,Dépréciations des avances et acomptes versés sur immobilisations corporelles
+296,3,2,Dépréciations des titres de participation
+2961,4,2,Dépréciations des titres de participation dans des sociétés sous contrdle exclusif
+2962,4,2,Dépréciations des titres de participation dans les sociétés sous contrdle conjoint
+2963,4,2,Dépréciations des titres de participation dans les sociétés conférant influence notable
+2965,4,2,Dépréciations des participations dans des organismes professionnels
+2966,4,2,Dépréciations des parts dans des GIE
+2968,4,2,Dépréciations des autres titres de participation
+297,3,2,Dépréciations des autres immobilisations financières
+2971,4,2,Dépréciations des préts et créances
+2972,4,2,Dépréciations des préts au personnel
+2973,4,2,Dépréciations des créances sur |'Etat
+2974,4,2,Deépréciations des titres immobilisés
+2975,4,2,Dépréciations des dépdts et cautionnements versés
+2977,4,2,Dépréciations des créances rattachées a des particfpations et avances a des GIE
+2978,4,2,Dépréciations des créances financiéres diverses MARCHANDISES
+31,2,3,Marchandises
+311,3,3,Marchandises a
+3111,4,3,Marchandises Al
+3112,4,3,Marchandises A2
+312,3,3,Marchandises b
+3121,4,3,Marchandises BI
+3122,4,3,Marchandises B2
+313,3,3,Actifs biologiques
+3131,4,3,Animaux
+3132,4,3,Végetaux
+318,3,3,Marchandises hors activités ordinaires (h.a.o.)
+32,2,3,Matières premières et fournitures liees
+321,3,3,Matières a
+322,3,3,Matières b
+323,3,3,"Fournitures (a,b)"
+33,2,3,Autres approvisionnements
+331,3,3,Matières consommables
+332,3,3,Fournitures d'atelier eyd'usine
+333,3,3,Fournitures de magasi
+334,3,3,Fournitures de bureau
+335,3,3,Emballages
+3351,4,3,Emballages perdus
+3352,4,3,Emballages reupérables non identifiables
+3353,4,3,Emballages à usage mixte
+3358,4,3,Autres emballages
+338,3,3,Autres matières
+34,2,3,Produits en cours
+341,3,3,Produits en cours
+3411,4,3,Produits en cours Pl
+3412,4,3,Produits en cours P2
+342,3,3,Travaux en cours
+3421,4,3,Travaux en cours Tl
+3422,4,3,Travaux en cours T2
+343,3,3,Produits intermediaires en cours
+3431,4,3,Produits intermédiaires A
+3432,4,3,Produits intermédiaires B
+344,3,3,Produits residuels en cours
+3441,4,3,Produits résiduels A
+3442,4,3,Produits résiduels B
+345,3,3,Actifs biologiques en cours
+3451,4,3,Animaux
+3452,4,3,Veéegétaux
+35,2,3,Services en cours
+351,3,3,Etudes en cours
+3511,4,3,Etudes en cours E1
+3512,4,3,Etudes en cours E2
+352,3,3,Prestations de services en cours
+3521,4,3,Prestations de services $1]
+3522,4,3,Prestations de services $2
+36,2,3,Produits finis
+361,3,3,Produits finis a
+362,3,3,Produits finisb
+363,3,3,Actifs biologiques
+3631,4,3,Animaux
+3632,4,3,Veégeétaux
+3638,4,3,Autres stocks (activités annexes)
+37,2,3,Produits intermediaires et residuels
+371,3,3,Produits intermediaires
+3711,4,3,Produits intermédiaires A
+3712,4,3,Produits intermédiaires B
+372,3,3,Produits residuels
+3721,4,3,Déchets
+3722,4,3,Rebuts
+3723,4,3,Matiéres de Récuperation
+373,3,3,Actifs biologiques
+3731,4,3,Animaux
+3732,4,3,Végétaux
+3738,4,3,Autres stocks (activités annexes)
+38,2,3,"Stocks en cours de route, en consignation ou en depot"
+381,3,3,Marchandises en cours de route
+382,3,3,Matières premières et fournitures liees en cours de route
+383,3,3,Autres approvisionnements en cours de route
+386,3,3,Produits finis en cours de route
+387,3,3,Stock en consignation ou en depot
+3871,4,3,Stock en consignation
+3872,4,3,Stock en dépdt
+388,3,3,Stock provenant d'immobilisations mises hors service ou au rebut
+39,2,3,Dépréciations des stocks et encours de production
+391,3,3,Dépréciations des stocks de marchandises
+392,3,3,Dépréciations des stocks de matières premières et fournitures liees
+393,3,3,Dépréciations des stocks d'autres appovisionnements
+394,3,3,Dépréciations des productions en “el
+395,3,3,Dépréciations des services en cours
+396,3,3,Dépréciations des stocks de produits finis
+397,3,3,Dépréciations des stocks de produits intermediaires et residuels
+398,3,3,"Dépréciations des stocks en cours de route, en consignation ou en depot"
+40,2,4,Fournisseurs et comptes rattachés
+401,3,4,"Fournisseurs, dettes en compte"
+4011,4,4,Fournisseurs
+4012,4,4,Fournisseurs Groupe
+4013,4,4,Fournisseurs sous-traitants
+4016,4,4,"Fournisseurs, réserve de propricte"
+4017,4,4,"Fournisseurs, retenues de garantie"
+402,3,4,"Fournisseurs, effets a payer"
+4021,4,4,"Fournisseurs, Effets a payer"
+4022,4,4,"Fournisseurs - Groupe, Effets a payer"
+4023,4,4,"Fournisscurs sous-traitants, Effets a payer"
+404,3,4,"Fournisseurs, acquisitions courantes d’immobilisations"
+4041,4,4,"Fournisseurs dettes en compte, immobilisations incorporelles"
+4042,4,4,"Fournisscurs dettes en compte, immobilisations corporelles"
+4046,4,4,"Fournisseurs effets à payer, immobilisations incorporelles"
+4047,4,4,"Fournisseurs effets à payer, immobilisations corporelles"
+408,3,4,"Fournisseurs, factures non parvenues"
+4081,4,4,Fournisscurs
+4082,4,4,Fournisscurs - Groupe
+4083,4,4,Fournisseurs sous-traitants
+4086,4,4,"Fourisseurs, intéréts courus"
+409,3,4,Fournisseurs débiteurs
+4091,4,4,Fournisseurs avances ect acomptes verses
+4092,4,4,Fournisseurs - Groupe avances et acomptes versés
+4093,4,4,Fournisseurs sous-traitants avances et acomptes versés
+4094,4,4,Fournisseurs créances pour emballages et matériels a rendre
+4098,4,4,"Fournisseurs, rabais, remises, ristournes et autres avoirs a obtenir"
+41,2,4,Clients et comptes rattachés
+411,3,4,Clients
+4112,4,4,Clients - Groupe
+4114,4,4,"Clients, Etat et Collectivités publiques"
+4115,4,4,"Clients, organismes internationaux"
+4116,4,4,"Clients, réserve de propriété"
+4117,4,4,"Clients, retenues de garantie"
+4118,4,4,"Clients, dégrevement de Taxes sur la Valeur Ajoutée (T.V.A.)"
+412,3,4,"Clients, effets a recevoir en portefeuille"
+4121,4,4,"Clients, Effets à recevoir"
+4122,4,4,"Clients - Groupe, Effets à recevoir"
+4124,4,4,"Etat et Collectivités publiques, Effets a recevoir"
+413,3,4,"Clients, cheques, effets et autres valeurs impayes"
+4131,4,4,"Clients, chéques impayés"
+4132,4,4,"Clients, effets impayes"
+4133,4,4,"Clients, cartes de crédit impayécs"
+4138,4,4,"Clients, autres valeurs impayées"
+414,3,4,Créances sur cessions courantes d'immobilisations
+4141,4,4,"Créances en compte, immobilisations incorporelles"
+4142,4,4,"Créances en compte, immobilisations corporclles"
+4146,4,4,"Effets à recevoir, immobilisations incorporelles"
+4147,4,4,"Effets à recevoir, immobilisations corporelles"
+415,3,4,"Clients, effets escomptes non echus"
+416,3,4,Créances clients litigieuses ou douteuses
+4161,4,4,Créances litigicuses
+4162,4,4,Créances doutcuses
+418,3,4,"Clients, produits a recevoir"
+4181,4,4,"Clients, factures à établir"
+4186,4,4,"Clients, intéréts courus"
+419,3,4,Clients créditeurs
+4191,4,4,"Clients, avances et acomptes regus"
+4192,4,4,"Clients - Groupe, avances et acomptes regus"
+4194,4,4,"Clients, dettes pour emballages et matériels consignés"
+4198,4,4,"Clients, rabais, remises, ristourncs et autres avoirs à accorder"
+42,2,4,Personnel organismes sociaux
+421,3,4,"Personnel, avances et acomptes"
+4211,4,4,"Personnel, avances"
+4212,4,4,"Personnel, acomptes"
+4213,4,4,Frais avancés et fournitures au personnel
+422,3,4,"Personnel, remunerations dues"
+423,3,4,"Personnel, oppositions, saisies-arrets"
+4231,4,4,"Personnel, oppositions"
+4232,4,4,"Personnel, saisies arréts"
+4233,4,4,"Personnel, avis a ticrs détenteur"
+424,3,4,"Personnel, oeuvres sociales internes"
+4241,4,4,Assistance médicale
+4242,4,4,Allocations familiales
+4245,4,4,Organismes sociaux rattachés a l'entite
+4248,4,4,Autres weuvres sociales internes
+425,3,4,Representants du personnel
+4251,4,4,Délégués du personnel
+4252,4,4,"Syndicats et Comités d’entreprises, d'Etablissement"
+4258,4,4,Autres représentants du personnel
+426,3,4,"Personnel, participation aux benefices et au capital"
+4261,4,4,Participation aux bénéfices
+4264,4,4,Participation au capital
+427,3,4,Personnel - depots
+428,3,4,"Personnel, charges a payer et prodyits a recevoir"
+4281,4,4,Dettes provisionnées pour congés a payer
+4286,4,4,Autres Charges a payer
+4287,4,4,Produits à recevoir
+43,2,4,Organismes sociaux
+431,3,4,Sécurité sociale
+4311,4,4,Prestations familiales
+4312,4,4,Accidents de travail
+4313,4,4,Caisse de retraite obligatoire
+4314,4,4,Caisse de retraite facultative
+4318,4,4,Autres cotisations sociales
+432,3,4,Caisses de retraite complementaire
+433,3,4,Autres organismes sociaux
+4331,4,4,Mutuelle
+4332,4,4,Assurances Retraite
+4333,4,4,Assurances et organismes de santé
+438,3,4,"Organismes sociaux, charges a payer et produits a recevoir"
+4381,4,4,Charges sociales sur gratifications & payer
+4382,4,4,Charges sociales sur congés & payer
+4386,4,4,Autres charges a payer
+4387,4,4,Produits à recevoir
+44,2,4,État et collectivités publiques
+441,3,4,"Etat, impot sur les benefices"
+442,3,4,"Etat, autres impôts et taxes"
+4421,4,4,Impaéts et taxes d'Etat
+4422,4,4,Impéts et taxes pour les collectivités publiques
+4423,4,4,Impéts et taxes recouvrables sur des obligataires
+4424,4,4,Impdts et taxes recouvrables sur des associés
+4426,4,4,Droits de douane
+4428,4,4,Autres impots et taxcs
+443,3,4,"Etat, t.v.a. facturee"
+4431,4,4,T.V.A. facturée sur ventes
+4432,4,4,T.V.A. facturée sur prestations de services
+4433,4,4,"T.V.A, facturée sur travaux"
+4434,4,4,T.V_A. facturée sur productiog livrée à soi-méme
+4435,4,4,T.V_A. sur factures a ay
+444,3,4,"Etat, t.v.a. due ou crédit de t.v.a"
+4441,4,4,"Etat, T.V.A. due"
+4449,4,4,"Etat, crédit de T.V.A. a reporter"
+445,3,4,"Etat, t.v.a. recuperable"
+4451,4,4,T.V.A. récupérable sur immobilisations
+4452,4,4,T.V.A. récupérable sur achats
+4453,4,4,T.V.A. récupérable sur transport
+4454,4,4,"T.V.A, récupérable sur services extéricurs et autres charges"
+4455,4,4,"T.V.A, récupérable sur factures non parvenues"
+4456,4,4,T.V.A. transférée par d'autres entités
+446,3,4,"Etat, autres taxes sur le chiffre d'affaires"
+447,3,4,"Etat, impôts retenus a la source"
+4471,4,4,mpét Général sur le revenu
+4472,4,4,Impéts sur salaires
+4473,4,4,Contribution nationale
+4474,4,4,Contribution nationale de solidarité
+4478,4,4,Autres impdots et contributions
+448,3,4,"Etat, charges a payer et produits a recevoir"
+4486,4,4,Charges a payer
+4487,4,4,Produits a recevoir
+449,3,4,"Etat, créances et dettes diverses"
+4491,4,4,"Etat, obligations cautionnées"
+4492,4,4,"Etat, avances et acomptes versés sur impéts"
+4493,4,4,"Etat, fonds de dotation a recevoir"
+4494,4,4,"Etat, subventions investissement a recevoir"
+4495,4,4,"Fiat, subventions d'exploitation a recevoir"
+4496,4,4,"Etat, subventions d'équilibre a recevoir"
+4497,4,4,Etat avances sur subventions
+4499,4,4,"Etat, fonds réglementés provisionnés"
+45,2,4,Organismes internationaux
+451,3,4,Operations avec les organismes africains
+452,3,4,Operations avec les autres organismes internationaux
+458,3,4,"Organismes internationqux, fonds de dotation et subventions a recevoir"
+4581,4,4,"Organismes internationaux, fonds de dotation à recevoir"
+4582,4,4,"Organismes internationaux, subventions a recevoir"
+46,2,4,Apporteurs associés et groupe débiteurs et créditeurs divers
+461,3,4,"Apporteurs, operations sur le capital"
+4611,4,4,"Apporteurs, apports cn nature"
+4612,4,4,"Apporteurs, apports en numéraire"
+4613,4,4,"Apporteurs, capital appelé, non verse"
+4614,4,4,"Apporteurs, compte d’ apport, opérations de restructuration (fusion...)"
+4615,4,4,"Apporteurs, versements recus sur augmentation de capital"
+4616,4,4,"Apporteurs, versements anticipés"
+4617,4,4,Apporteurs défaillants
+4618,4,4,"Apporteurs, titres à échanger"
+4619,4,4,"Apporteurs, capital a rembourser"
+462,3,4,"Associés ('), comptes courants"
+4621,4,4,Principal
+4626,4,4,Intéréts courus
+463,3,4,"Associés ('), operations faites en commun et gie"
+4631,4,4,Opérations courantes
+4636,4,4,Intéréts courus
+465,3,4,"Associés ('), dividendes a payer"
+466,3,4,"Groupe, comptes courants"
+467,3,4,Apporteurs restant du sur capital appele
+47,2,4,Débiteurs et créditeurs divers
+471,3,4,Débiteurs et créditeurs divers
+4711,4,4,Debiteurs divers
+4712,4,4,Créditeurs divers
+4713,4,4,Obligataires
+4715,4,4,Rémunérations d’administrateurs
+4716,4,4,Compte d'affacturage
+4717,4,4,Debiteurs divers - retenues de garantie
+4718,4,4,"Apport, compte de fusion et opérations assimilées"
+4719,4,4,Bons de souscription d’actions et d’ obligations
+472,3,4,Créances et dettes sur titres de placement
+4721,4,4,Créances sur cessions de titres de placement
+4726,4,4,Versements restant a effectuer sur titres de placement non libérés
+473,3,4,Intermediaires - operations faites pour compte de tiers
+4731,4,4,Mandants
+4732,4,4,Mandataires
+4733,4,4,Commettants
+4734,4,4,Commissionnaires
+4739,4,4,"Etat, Collectivités publiques, fonds global d’allocation"
+474,3,4,Compte de repartition periodique des charges et des produits
+4746,4,4,Compte de repartition périodique des charges
+4747,4,4,Compte de répartition périodique des produits
+475,3,4,"Compte transitoire, ajustement special lie a la revision du syscohada"
+4751,4,4,Compte actif
+4752,4,4,Compte passif
+476,3,4,Charges constatees d'avance
+477,3,4,Produits constates d'avance
+478,3,4,Écarts de conversion - actif
+4781,4,4,Diminution des créances d’exploitation
+4782,4,4,Diminution des créances financiéres
+4783,4,4,Augmentation des dettes d’exploitation
+4784,4,4,Augmentation des dettes financiéres
+4786,4,4,Differences d’évaluation sur instruments de trésoreric
+4788,4,4,Differences compensees par couverture de change
+479,3,4,Écarts de conversion - passif
+4791,4,4,Augmentation des créances d’exploitation
+4792,4,4,Augmentation des créances financiéres
+4793,4,4,Diminution des dettes d'exploitation
+4794,4,4,Diminution des dettes d’exploitation
+4797,4,4,Différences d’évaluation sur instruments de trésorerie
+4798,4,4,Différences compensées par couverture de change
+48,2,4,Créances et dettes hors activités ordinaires (H.A.O.)
+481,3,4,Fournisseurs d'investissements
+4811,4,4,mmobilisations incorporelles
+4812,4,4,mmobilisations corporelles
+4813,4,4,Versements restant à effectuer sur titres de participation et titres immobilisés non libérés
+4816,4,4,"Réserve de propricté """""
+4817,4,4,"Retenues de garantie ‘""’"
+4818,4,4,"Factures non parvenues '"""
+482,3,4,"Fournisseurs d'investissements, effets a payer"
+4821,4,4,Immobilisations incorporelles
+4822,4,4,Immobilisations corporelles
+484,3,4,Autres dettes hors activités ordinaires (H.A.O.)
+485,3,4,Créances sur cessions d'immobilisations
+4851,4,4,"En compte, immobilisations incorporelles"
+4852,4,4,"En compte, immobilisations corporelles"
+4853,4,4,"Effets a recevoir, immobilisations incorporelles"
+4854,4,4,"Effets a recevoir, immobilisations corporelles"
+4855,4,4,Effets escomptés non échus
+4857,4,4,Retenues de garantie
+4858,4,4,Factures a établir
+488,3,4,"Autres créances hors activités ordinaires (h.a.o,)"
+49,2,4,Dépréciations et provisions pour risques a court terme (tiers)
+490,3,4,Dépréciations des comptes fournisseurs
+491,3,4,Dépréciations des comptes clients
+4911,4,4,Créances litigicuses
+4912,4,4,Créances doutcuses
+492,3,4,Dépréciations des comptes personnel
+493,3,4,Dépréciations des comptes organismes sociaux
+494,3,4,Dépréciations des comptes État et collectivités publiques
+496,3,4,Dépréciations des comptes apporteurs associés et groupe
+4962,4,4,"Associés, comptes courants"
+4963,4,4,"Associés, operations faites en commun"
+4966,4,4,"Groupe, comptes courants"
+497,3,4,Dépréciations des comptes débiteurs divers
+498,3,4,Dépréciations des comptes de créances h.a.o
+4985,4,4,Créances sur cessions d'immobilisations
+4986,4,4,Créances sur cessions de titres de placement
+4988,4,4,Autres créances ILA.O
+499,3,4,Provisions pour risques a court terme
+4991,4,4,sur operations d'exploitation
+4997,4,4,sur opérations financiére
+4998,4,4,sur opérations H.A.O. ©) ABBE 5 COMPTES DE TRESORERIE
+50,2,5,Titres de placement valeurs a encaisser
+501,3,5,Titres du tresor et bons de caisse a court terme
+5013,4,5,Bons de caisse a court terme
+5016,4,5,Frais d'acquisition des titres de trésor et bons de caisse
+502,3,5,Actions
+5021,4,5,Actions ou parts propres
+5022,4,5,Actions cotées
+5024,4,5,Actions démembrées (certificats d'investissement ; droits de vote)
+5025,4,5,Autres actions
+5026,4,5,Frais d’acquisition des actions
+503,3,5,Obligations
+5031,4,5,Obligations émises par la société et rachetées par clle
+5032,4,5,Obligations cotees
+5033,4,5,Obligations non cotees
+5035,4,5,Autres obligations
+5036,4,5,Frais d'acquisition des obligations
+504,3,5,Bons de souscription
+5042,4,5,Bons de souscription d'actions
+505,3,5,Titres negociables hors region
+506,3,5,Intérêts courus
+5061,4,5,Titres du Tresor et bons de caisse à court terme
+5062,4,5,Actions
+5063,4,5,Obligations
+51,2,5,Valeurs a encaisser
+512,3,5,Effets a l'encaissement
+514,3,5,Chèques a l'encaissement
+515,3,5,Cartes de crédit a encaisser
+518,3,5,Autres valeurs a l'encaissement
+5181,4,5,Warrants
+5182,4,5,Billets de fonds
+5185,4,5,Cheques de voyage
+5186,4,5,Coupons échus
+5187,4,5,Intéréts échus des obligations
+52,2,5,Banques établissements financiers et assimilés
+521,3,5,Banques locales
+5215,4,5,Banques en devises
+523,3,5,Banques autres etats zone monetaire
+524,3,5,Banques hors zone monetaire
+526,3,5,"Banques, intérêts courus"
+5261,4,5,"Banque, intéréts courus charges à payer"
+5267,4,5,"Banque, intéréts courus produits a recevoir"
+53,2,5,Banques
+532,3,5,Tresor
+536,3,5,"Établissements financiers, intérêts courus"
+538,3,5,Autres organismes financiers
+54,2,5,Instruments de trésorerie
+541,3,5,Options de taux d'interet
+542,3,5,Options de taux de change
+543,3,5,Options de taux boursiers
+544,3,5,Instruments de marches a terme
+545,3,5,"Avoirs d'or et autres metaux precieux '""’"
+55,2,5,Instruments de monnaie electronique
+551,3,5,Monnaie electronique - carte carburant
+552,3,5,Monnaie electronique - telephone portable
+553,3,5,Monnaie electronique - carte peage
+554,3,5,Porte -monnaie electronique
+558,3,5,AUTRES INSTRUMENTS MONNAIES aw; Pe dinstruments de trésorene
+56,2,5,"Banques, credits de trésorerie et d'escompte caisse"
+561,3,5,Credits de trésorerie
+564,3,5,Escompte de credits de campagne
+565,3,5,Escompte de credits ordinaires
+566,3,5,"Banques, credits de tresorerie, intérêts courus"
+57,2,5,Caisse
+571,3,5,Caisse siege social
+572,3,5,Caisse succursale a
+5721,4,5,en monnaic nationale
+573,3,5,Caisse succursale b
+5731,4,5,en monnaie nationale
+5732,4,5,en devises
+58,2,5,"Régies d'avances, accréditifs et virements internes"
+581,3,5,Régies d'avance
+588,3,5,Autres virements internes
+59,2,5,Dépréciations et provisions pour risque a court terme
+590,3,5,Dépréciations des titres de placement
+591,3,5,Dépréciations des titres et valeurs a encaisser
+592,3,5,Dépréciations des comptes banques
+593,3,5,Dépréciations des comptes établissements financiers et assimilés
+594,3,5,Dépréciations des comptes d' instruments de trésorerie
+599,3,5,Provisions pour risque a court terme a caractere financier
+60,2,6,Achats et variations de stocks services extérieurs
+601,3,6,Achats de marchandises
+6011,4,6,dans la Région (')
+6012,4,6,hors Région (*)
+6013,4,6,aux entités du groupe dans la Région
+6014,4,6,aux entités du groupe hors Région
+6015,4,6,frais sur achats (°)
+6019,4,6,"Rabais, Remises et Ristournes obtenus (non ventilés}"
+602,3,6,Achats de matières premières et fournitures liees
+6021,4,6,dans la Région (*)
+6022,4,6,hors Région (*)
+6023,4,6,aux entités du groupe dans la Région
+6024,4,6,aux entités du groupe hors Région
+6025,4,6,frais sur achats (°)
+6029,4,6,"Rabais, Remises et Ristournes obtenus (non ventilés)"
+603,3,6,Variations des stocks de biens achetes
+6031,4,6,Variations des stocks de marchandises
+6032,4,6,Variations des stocks de matiéres premiéres et fournitures lice’
+6033,4,6,Variations des stocks d'autres approvisionnements
+604,3,6,Achats stockes de matières et fournitures consommables
+6041,4,6,Matiéres consommables
+6042,4,6,Matiéres combustibles
+6043,4,6,Produits d'entretien
+6044,4,6,Fournitures d'atclicr et d'usine
+6045,4,6,Frais sur achats (')
+6046,4,6,Fournitures de magasin
+6047,4,6,Fournitures de bureau
+6049,4,6,"Rabais, Remises et Ristournes obtenus (non ventilés)"
+605,3,6,Autres achats
+6051,4,6,Fournitures non stockables -Eau
+6052,4,6,Fournitures non stockables - Electricité
+6053,4,6,Fournitures non stockables — Autres énergies
+6054,4,6,Fournitures d'entretien non stockables
+6055,4,6,Fournitures de bureau non stockables
+6056,4,6,Achats de petit matcricl et outillage
+6057,4,6,Achats d'études et prestations de services
+6058,4,6,"Achats de travaux, matériels et équipements"
+6059,4,6,"Rabais, Remises et Ristournes obtenus (non ventilés)"
+608,3,6,Achats d'emballages
+6081,4,6,Emballages perdus
+6082,4,6,Emballages récupérables non identifiables
+6083,4,6,Emballages à usage mixte
+6085,4,6,"Frais sur achats ("")"
+6089,4,6,"Rabais, Remises et Ristournes obtenus (non ventilés"
+61,2,6,Transports
+612,3,6,Transports sur ventes
+613,3,6,Transports pour le compte de tiers
+614,3,6,Transports du personnel
+616,3,6,Transports de plis
+618,3,6,Autres frais de transport
+6181,4,6,Voyages et déplacements
+6182,4,6,Transports entre établissements ou chantiers
+6183,4,6,Transports administratifs
+62,2,6,Services extérieurs
+621,3,6,Sous-traitance generale
+622,3,6,"Locations, charges locatives"
+6221,4,6,Locations de terrains
+6222,4,6,Locations de batiments
+6223,4,6,Locations de matériels et outillages
+6224,4,6,Malis sur emballages
+6225,4,6,Locations d'emballages
+6226,4,6,Fermages et loyers du foncier
+6228,4,6,Locations et charges locatives diverses
+623,3,6,Redevances de location acquisition
+6232,4,6,Crédit-bail immobilier
+6233,4,6,Crédit-bail mobilier
+6234,4,6,Location vente
+6238,4,6,Autres contrats de location acquisition
+624,3,6,"Entretien, reparations, remise en État et maintenance"
+6241,4,6,Entretien et réparations des biens immobiliers
+6242,4,6,Entretien et reparations des biens mobiliers
+6243,4,6,Maintenance
+6244,4,6,Charges de démantélement et remise en état
+6248,4,6,Autres entretiens et réparations
+625,3,6,Primes d'assurance
+6251,4,6,Assurances multirisques
+6252,4,6,Assurances matériel de transport
+6253,4,6,Assurances risques d'exploitation
+6254,4,6,Assurances responsabilité du productcur
+6255,4,6,Assurances insolvabilité clients
+6257,4,6,Assurances transport sur ventes
+6258,4,6,Autres primes d'assurances
+626,3,6,"Etudes, recherches et documentation"
+6261,4,6,Etudes et recherches
+6265,4,6,Documentation générale
+6266,4,6,Documentation technique
+627,3,6,"Publicite, publications, relations publiques"
+6271,4,6,"Annonces, insertions"
+6272,4,6,"Catalogues, imprimés publicitaires"
+6273,4,6,Echantillons
+6274,4,6,Foires et expositions
+6275,4,6,Publications
+6276,4,6,Cadcaux a la clicntéle
+6277,4,6,"Frais de colloques, séminaires, conférences"
+6278,4,6,Autres charges de publicité et relations publiques
+628,3,6,Frais de telecommunications
+6281,4,6,Frais de téléphone
+6282,4,6,Frais de telex
+6283,4,6,Frais de télécopie
+6288,4,6,Autres frais de télécommunications
+63,2,6,Autres services extérieurs
+631,3,6,Frais bancaires
+6311,4,6,"Frais sur titres (vente, garde)"
+6312,4,6,Frais sur effets
+6313,4,6,Location de coffres
+6314,4,6,Commissions d'affacturage
+6315,4,6,Commissions sur cartes de crédit
+6316,4,6,Frais d'émission d'emprunts
+6317,4,6,Frais sur instruments ngonnaie électronique
+6318,4,6,Autres frais “dy
+632,3,6,Remunerations d'intermediaires et de conseils
+6322,4,6,Commissions et courtages sur ventes
+6324,4,6,Honoraires des professions réglementées
+6325,4,6,Frais d'actes et de contenticux
+6326,4,6,Rémunérations d’affacturage
+6327,4,6,Rémunérations des autres prestataires de services
+6328,4,6,Divers frais
+633,3,6,Frais de formation du personnel
+634,3,6,"Redevances pour brevets, licences, logiciels, concessions et droits et valeurs similaires"
+6342,4,6,"Redevances pour brevets, licences"
+6343,4,6,Redevances pour logiciels
+6344,4,6,Redevances pour marques
+6345,4,6,Redevances pour sites internct
+6346,4,6,"Redevances pour concessions, droits et valeurs similaires"
+635,3,6,Cotisations
+6351,4,6,Cotisations
+6358,4,6,Concours divers
+637,3,6,Remunerations de personnel exterieur a l'entite
+6371,4,6,Personnel intérimaire
+6372,4,6,Personnel detaché ou préte a l'entite
+638,3,6,Autres ciiarges externes
+6381,4,6,Frais de recrutement du personnel
+6382,4,6,Frais de démenagement
+6383,4,6,Réceptions
+6384,4,6,Missions
+6385,4,6,Charges de copropriété
+64,2,6,Impôts et taxes
+641,3,6,Impôts et taxes directs
+6411,4,6,mpots fonciers et taxes annexes
+6412,4,6,"Patentes, licences et taxes annexes"
+6413,4,6,Taxes sur appointements et salaires
+6414,4,6,Taxes d'apprentissage
+6415,4,6,Formation professionnelle continue
+6418,4,6,Autres impéts et taxes “LU
+645,3,6,Impôts et taxes indirects
+646,3,6,Droits denregistrement
+6461,4,6,Droits de mutation
+6462,4,6,Droits de timbre
+6463,4,6,Taxes sur les véhicules de société
+6464,4,6,Vignettes
+6468,4,6,Autres droits
+647,3,6,"Penalites, amendes fiscales"
+6471,4,6,"Peénalites d'assictte, impéts directs"
+6472,4,6,"Pénalités d'assiette, impéts indirects"
+6473,4,6,"Peénalités de recouvrement, impdts directs"
+6474,4,6,"Peénalités de recouvrement, impéts indirects"
+6478,4,6,Autres pénalites et amendes fiscales
+648,3,6,Autres impôts et taxes
+65,2,6,Autres charges
+651,3,6,Pertes sur créances clients et autres débiteurs
+6515,4,6,Autres débiteurs
+652,3,6,Quote-part de résultat sur operations faites en commun
+6521,4,6,Quote-part transférée de béenéfices (comptabilité du gérant)
+6525,4,6,Pertes imputées par transfert (comptabilité des associés non gérants)
+654,3,6,Valeurs comptables des cessions courantes d’immobilisations
+6541,4,6,Immobilisations incorporcelles
+6542,4,6,Immobilisations corporelles
+656,3,6,Perte de change sur créances et dettes commerciale
+657,3,6,Pénalités et amendes penales
+658,3,6,Charges diverses
+6581,4,6,Indemnités de fonction et autres rémunérations d'administrateurs
+6582,4,6,Dons
+6588,4,6,Autres charges diverses a
+659,3,6,Charges pour dépréciations et provisions pour risques a court terme d'exploitation
+6591,4,6,sur risques a court terme
+6593,4,6,sur stocks
+6594,4,6,sur eréances
+6598,4,6,Autres charges pour dépréciations et provisions pour risques à court terme
+66,2,6,Charges de personnel frais financiers et charges assimilées
+661,3,6,Remunerations directes versees au personnel national
+6611,4,6,Appointements salaires et commissions
+6612,4,6,Primes et gratifications
+6613,4,6,Congés payés
+6614,4,6,"Indemnités de préavis, de licenciement et de recherche d'embauche"
+6615,4,6,Indemnités de maladie versées aux travailleurs
+6616,4,6,Supplément familial
+6617,4,6,Avantages cn nature
+6618,4,6,Autres rémunérations directes
+662,3,6,Remunerations directes versees au personnel non national
+6621,4,6,Appointements salaires et commissions
+6622,4,6,Primes et gratifications
+6623,4,6,Congés payés
+6624,4,6,"Indemnités de préavis, de licenciement et de recherche d'embauche"
+6625,4,6,Indemnités de maladic versées aux travailleurs
+6626,4,6,Supplément familial
+6627,4,6,Avantages en nature
+6628,4,6,Autres rémuneérations directes
+663,3,6,Indemnites forfaitaires versees au personnel
+6631,4,6,Indemnités de logement
+6632,4,6,Indemnités de représentation
+6633,4,6,Indemnités d'expatriation
+6634,4,6,Indemnités de transport
+6638,4,6,Autres indemnités et avantages divers
+664,3,6,Charges sociales
+6641,4,6,Charges sociales sur rémunération du personnel national
+6642,4,6,Charges sociales sur rémunération du personnel non national
+666,3,6,Remunerations et charges sociales de l'exploitant individuel
+6661,4,6,Rémunération du travail de l'exploitant
+6662,4,6,Charges sociales
+667,3,6,Remuneration transferee de personnel exterieur
+6671,4,6,Personnel intérimaire
+6672,4,6,Personnel detache ou prété a l’entité
+668,3,6,Autres charges sociales
+6681,4,6,"Versements aux Syndicats et Comiteés d'entreprise, d'établissement"
+6682,4,6,Versements aux Comités d’hygiéne et de sécurité
+6683,4,6,Versements et contributions aux autres ceuvres sociales
+6684,4,6,Medecine du travail et pharmacie
+6685,4,6,Assurances et organismes de santé
+6686,4,6,Assurances retraite et fonds de pension
+6687,4,6,Majorations et pénalités sociales
+6688,4,6,Charges sociales diverses
+67,2,6,Frais financiers et charges assimilées
+671,3,6,Intérêts des emprunts
+6711,4,6,Emprunts obligataires
+6712,4,6,Emprunts auprés des établissements de crédit
+6713,4,6,Dettes liées a des participations
+6714,4,6,Primes de remboursement des obligations
+672,3,6,Intérêts dans loyers de location acquisition
+6722,4,6,Intéréts dans loyers de location acquisition/crédit-bail immobilicr
+6723,4,6,Intéréts dans loyers de location acquisition/crédit-bail mobilier
+6724,4,6,Intéréts dans loyers de location acquisition/location-vente
+6728,4,6,Intéréts dans loyers des autres locations acquisition
+673,3,6,Escomptes accordés
+674,3,6,Autres intérêts
+6741,4,6,Avances recues et dépdts créditeurs
+6742,4,6,Comptes courants bloqués
+6743,4,6,Intéréts sur obligations cautionnées
+6744,4,6,Intéréts sur dettes commerciales
+6745,4,6,Intéréts bancaires et sur opérations de financement (escompte...)
+6748,4,6,Intéréts sur deties diverses
+675,3,6,Escomptes des effets de commerce
+676,3,6,Pertes de change moc
+677,3,6,Pertes sur titres de placement
+6771,4,6,Pertes sur cessions de titres de placement
+6772,4,6,Malis provenant d’attribution gratuite d’actions au personnel salarié et aux dirigeants
+678,3,6,Pertes et charges sur risques financiers
+6781,4,6,sur rentes viagéres
+6782,4,6,sur op€rations financiéres
+6784,4,6,sur instruments de trésorerie
+679,3,6,Charges pour dépréciations et provisions pour risques a court terme financières
+6791,4,6,sur risques financiers
+6795,4,6,sur titres de placement
+6798,4,6,Autres charges pour dépréciations et provisions pour risques a court terme financiéres
+68,2,6,Dotations aux amortissements
+681,3,6,Dotations aux amortissements d'exploitation
+6812,4,6,Dotations aux amortissements des immobilisations incorporelles
+6813,4,6,Dotations aux amortissements des immobilisations corporelles
+69,2,6,Dotations aux provisions et aux dépréciations
+691,3,6,Dotations aux provisions et aux dépréciations d'exploitation
+6911,4,6,Dotations aux provisions pour risques et charges
+6913,4,6,Dotations aux dépréciations des immobilisations incorporelles
+6914,4,6,Dotations aux dépréciations des immobilisations corporelles
+697,3,6,Dotations aux provisions et aux dépréciations financières
+6971,4,6,Dotations aux provisions pour risques et charges
+6972,4,6,Dotations aux dépréciations des immobilisations ~f VENTS
+70,2,7,Ventes ral subventions d'exploitation
+701,3,7,Ventes de marchandises
+7011,4,7,dans la Région (')
+7012,4,7,hors Région C)
+7013,4,7,Aux entites du groupe dans la Région
+7014,4,7,aux entités du groupe hors Région
+7019,4,7,"Rabais, remises, ristoumnes accordées (non ventilés)"
+702,3,7,Ventes de produits finis
+7021,4,7,dans la Région (’)
+7022,4,7,"hors Région ("")"
+7023,4,7,aux entités du groupe dans la Région
+7024,4,7,aux entités du groupe hors Région
+7025,4,7,sur internet
+7029,4,7,"Rabais, remises, ristournes accordés (non ventilés)"
+703,3,7,Wventes de produits intermediaires
+7031,4,7,dans la Région (’)
+7032,4,7,hors Région (’)
+7033,4,7,aux entités du groupe dans la Région
+7034,4,7,aux entités du groupe hors Région
+7035,4,7,sur internet
+7039,4,7,"Rabais, remises, ristournes accordés (non ventilés)"
+704,3,7,Ventes de produits residuels
+7041,4,7,dans la Région (*)
+7042,4,7,hors Région ('}
+7043,4,7,aux entités du groupe dans la Région
+7044,4,7,aux entites du groupe hors Région
+7045,4,7,sur internet
+7049,4,7,"Rabais, remises, ristournes accordés (non ventilés)"
+705,3,7,Travaux factures
+7051,4,7,dans la Région (*)
+7052,4,7,hors Région (*)
+7053,4,7,aux entités du groupe dans la Région
+7054,4,7,aux entités du groupe hors Région
+7055,4,7,sur internet
+7059,4,7,"Rabais, remises, ristournes accordés (non ventilés)"
+706,3,7,Services vendus
+7061,4,7,dans la Région (*)
+7062,4,7,hors Région (*)
+7063,4,7,aux entités du groupe dans la Région
+7064,4,7,aux entités du groupe hors Région
+7065,4,7,sur internet
+7069,4,7,"Rabais, remises, ristournes accordés (non ventilés)"
+707,3,7,Produits accessoires
+7071,4,7,"Ports, emballages perdus et autres frais factures"
+7072,4,7,Commissions et courtages ( *)
+7073,4,7,Locations (”)
+7074,4,7,Bonis sur reprises et cessions d'emballages
+7075,4,7,Mise a disposition de personnel (*)
+7076,4,7,"Redevances pour brevets, logiciels, marques et droits similaires (°)"
+7077,4,7,Services exploités dans l'intérgt du personne!
+7078,4,7,Autres produits ~L
+71,2,7,Subventions d'exploitation
+711,3,7,Sur produits a l'exportation
+712,3,7,Sur produits a l'importation
+713,3,7,Sur produits de perequation
+714,3,7,Indemnites et subventions d°exploitation (entité agricole)
+718,3,7,Autres subventions d'exploitation
+7181,4,7,Versées par I'Etat et les collectivités publiques
+7182,4,7,Versées par les organismes internationaux
+7183,4,7,Versées par des tiers
+72,2,7,Production immobilisée
+721,3,7,Immobilisations incorporelles
+722,3,7,Immobilisations corporelles
+7221,4,7,immobilisations corporelles (hors actifs biologiques)
+7222,4,7,immobilisations corporelles (actifs biologiques)
+724,3,7,Production auto-consommee
+726,3,7,Immobilisations financières (')
+73,2,7,Variations des stocks de biens et de services produits
+734,3,7,Variations des stocks de produits en cours
+7341,4,7,Produits en cours
+7342,4,7,Travaux cn cours
+735,3,7,Variations des en-cours de services
+7351,4,7,Etudes en cours
+7352,4,7,Prestations de services en cours
+736,3,7,Wariations des stocks de produits finis
+737,3,7,Variations des stocks de produits intermediaires et residuels
+7371,4,7,Produits intermédiaires
+7372,4,7,Produits résiduels
+75,2,7,Autres produits
+751,3,7,Profits sur créances clients et autres débiteurs
+752,3,7,Quote-part de résultat sur operations faites en commun
+7521,4,7,Quote-part transférée de pertes (comptabilité du gérant)
+7525,4,7,Beénéfices attribues par transfert (comptabilité des associés non gérants)
+754,3,7,Produits des cessions courantes d'immobilisations
+7541,4,7,Immobilisations incorporelles
+7542,4,7,Immobilisations corporelles
+756,3,7,Gains de change sur créances et dettes commerciales
+758,3,7,Produits divers
+7581,4,7,Indemnités de fonction et autres rémunérations d'administrateurs
+7582,4,7,Indemnités d'assurances regues
+7588,4,7,Autres produtts divers
+759,3,7,Reprises de charges pour dépréciations et provisions pour risques a court terme d'exploitation
+7591,4,7,sur risques à court terme
+7593,4,7,sur stocks
+7594,4,7,sur créances
+7598,4,7,sur autres charges pour dépréciations et provisions pour risques à court terme d’exploitation
+77,2,7,Revenus financiers et produits assimilés
+771,3,7,Intérêts de prêts et créances diverses
+7712,4,7,Intéréts de préts
+7713,4,7,Intéréts sur créances diverses
+772,3,7,Revenus de participations et autres titres immobilises
+7721,4,7,Revenus des titres de participation
+7722,4,7,Revenus autres titres immobilisés
+773,3,7,Escomptes obtenus
+774,3,7,Revenus de placement
+7745,4,7,Revenus des obligations
+7746,4,7,Revenus des titres de placement
+775,3,7,Intérêts dans loyers de location acqu vow
+776,3,7,Gains de change financiers
+777,3,7,Gatns sur cessions de titres de placement
+778,3,7,Gains sur risques financiers
+7781,4,7,sur rentes viagéres
+7782,4,7,sur operations financiéres
+7784,4,7,sur instruments de trésorerié
+779,3,7,Reprises de charges pour dépréciations et provisions a court terme financières
+7791,4,7,sur risques financiers
+7795,4,7,sur titres de placement
+7798,4,7,sur autres charges pour dépréciations et provisions pour risques à court terme financiéres
+78,2,7,Transferts de charges
+781,3,7,Transferts de charges d'exploitation
+787,3,7,Transferts de charges financières
+79,2,7,"Reprises de provisions, de dépréciations et autres"
+791,3,7,Reprises de provisions et dépréciations d'exploitation
+7911,4,7,pour risques et charges
+7913,4,7,des immobilisations incorporelles
+7914,4,7,des immobilisations corporelles
+797,3,7,Reprises de provisions et dépréciations financières
+7971,4,7,pour risques et charges
+7972,4,7,des immobilisations financiéres
+798,3,7,Reprises d'amortissements (’)
+799,3,7,REPRISES DE SUBVENTIONS vmomef (*) Cas de révision de plan d’amortissement
+81,2,8,Valeurs comptables des cessions d'immobilisations
+811,3,8,Immobilisations incorporelles
+812,3,8,Immobilisations corporelles
+816,3,8,Immobilisations financières
+82,2,8,Produits des cessions d'immobilisations
+821,3,8,Immobilisations incorporelles
+822,3,8,Immobilisations corporelles
+826,3,8,Immobilisations financières
+83,2,8,Charges hors activités ordinaires
+831,3,8,"Charges h.a.o, constatees"
+833,3,8,Charges liees aux operations de restructuration
+834,3,8,Pertes sur créances h.a.o
+835,3,8,Dons et liberalites accordés
+836,3,8,Abandons de créances consentis
+837,3,8,Charges liees aux operations de liquidation
+839,3,8,Charges pour dépréciations et provisions pour risques a court terme h.a.o
+84,2,8,Produits hors activités ordinaires dotations hors activités ordinaires
+841,3,8,Produits h.a.o constates
+843,3,8,Produits lies aux operations de restructuration
+844,3,8,INDEMNITES ET SUBVENTIONS H.A.O. (entité agricole)
+845,3,8,Dons et liberalites obtenus
+846,3,8,Abandons de créances obtenus
+847,3,8,Produits lies aux operations de liquidation
+848,3,8,Transferts de charges h.a.o
+849,3,8,Reprises de charges pour dépréciations et provisions pour risques a court terme h.a.o
+85,2,8,Dotations hors activités ordinaires
+851,3,8,Dotations aux provisions réglementées
+852,3,8,Dotations aux amortissements h.a.o
+853,3,8,Dotations aux dépréciations h.a.o
+854,3,8,Dotations aux provisions pour risques et charges H.A.O.
+858,3,8,Autres dotations h.a.o
+86,2,8,"Reprises de charges, provisions et dépréciations hao"
+860,3,8,Reprises hors activités ordinaires participation des travailleurs
+861,3,8,Reprises de provisions réglementées
+862,3,8,Reprises d'amortissements hao
+863,3,8,Reprises de dépréciations H.A.O.
+864,3,8,Reprises de provisions pour risques et charges il.a.o
+868,3,8,Autres reprises h.a.o. | se)
+87,2,8,Participation des travailleurs
+871,3,8,Participation legale aux benefices
+874,3,8,Participation contractuelle aux benefices
+878,3,8,Autres participations
+88,2,8,Subventions d’equilibre
+881,3,8,État
+884,3,8,Collectivités publiques
+886,3,8,Groupe
+888,3,8,Autres
+89,2,8,Impôts sur le résultat
+891,3,8,Impôts sur les benefices de l'exercice
+8911,4,8,Activités exercées dans I'Etat
+8912,4,8,Activités exercées dans les autres Etats de la Région
+8913,4,8,Activités exercées hors Région
+892,3,8,Rappel d'impots sur resultats anterieurs
+895,3,8,Impot minimum forfaitaire (l.m.f.)
+899,3,8,Degrevements et annulations d°impots sur resultats anterieurs
+8991,4,8,Dégrévements
+8994,4,8,Annulations pour pertes rétroactives
+90,2,9,Engagements obtenus et engagements accordés
+901,3,9,Engagements de financement obtenus
+9012,4,9,Emprunts restant a encaisser
+9013,4,9,Facilites de financement renouvelables
+9014,4,9,Facilités d'’émission
+902,3,9,Engagements de garantie obtenus
+9021,4,9,Avals obtenus
+9022,4,9,"Cautions, garanties oblenues"
+9023,4,9,Hypothéques obtenues
+9024,4,9,Effets endossés par des tiers
+9028,4,9,Autres garantics obtenucs
+903,3,9,Engagements reciproques
+9031,4,9,Achats de marchandises à terme
+9032,4,9,Achats a terme de devises
+9033,4,9,Commandes fermes des clients
+9038,4,9,Autres engagements réeciproques
+904,3,9,Autres engagements obtenus
+9041,4,9,Abandons de créances conditionnels
+9043,4,9,Ventes avec clause de réserve de propriété
+9048,4,9,Divers engagements obtenus ENGAGEMENTS ACCORDES 905 a 908
+905,3,9,Engagements de financement accorde
+9051,4,9,Crédits accordés non décaissés
+9058,4,9,Autres engagements de financement accordés
+906,3,9,Engagements de garantie accordés
+9061,4,9,Avals accordés
+9062,4,9,"Cautions, garanties accordées"
+9063,4,9,Hypothéques accordées
+9064,4,9,Effects endossés par |'entité
+9068,4,9,Autres garantics accordées
+907,3,9,Engagements reciproques
+9071,4,9,Ventes de marchandises a terme
+9072,4,9,Ventes a terme de devises
+9073,4,9,Commandes fermes aux fournisseurs
+9078,4,9,Autres engagements réciproques
+908,3,9,Autres engagements accordés
+9081,4,9,Annulations conditionnelles de dettes
+9082,4,9,Engagements de retraite
+9083,4,9,Achats avec clause de réserve de propricte
+9088,4,9,Divers engagements accordés
+91,2,9,Contreparties des engagements

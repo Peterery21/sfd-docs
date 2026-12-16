@@ -1,0 +1,20 @@
+# Comptes PCEMF (COBAC/CEMAC) manquants CONFIRMES par une source officielle PCEMF.
+# RESULTAT AUDIT 2026-10-09 : AUCUN compte ne peut etre declare confirme.
+# Raison : les PDF officiels PCEMF (beac.int, "Plan-comptable-des-etablissements-de-microfinance-PCEMF-janvier-2010.pdf"
+# et "Annexes-aux-textes-additifs-au-plan-comptable-des-etablissements-de-microfinance.pdf") repondent HTTP 502
+# (toutes tentatives, aussi via web.archive.org : aucun instantane). Aucune copie texte alternative trouvee.
+# Les candidats (30, 31 et sous-comptes, etc.) sont listes dans cemac_cobac.md avec le statut A CONFIRMER.
+# A relancer des que le PDF est lisible : ajouter ici uniquement les comptes verifies, au format ci-dessous.
+#
+# Format attendu (identique a plan-comptable.yml) :
+#   - code: "30"
+#     libelle: "<libelle officiel>"
+#     classeComptable: "3"
+#     natureCompte: "BILAN"
+#     sensCompte: "DEBITEUR"
+#     mandataire: false
+#     analytique: false
+accounting-norm:
+  code: "COBAC"
+  version: "janvier-2010"
+  comptes: []

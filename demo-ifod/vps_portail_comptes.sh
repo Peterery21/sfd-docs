@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 set -a; . ~/.jenkins-vps.env; set +a
 source ./portail_comptes_env.sh >/dev/null            # exporte APP_PORTAIL_PROVISIONING_COMPTES (+ PASSWORD)
 export APP_PORTAIL_PROVISIONING_PASSWORD="$(python3 -c "import json;print(json.load(open('../../sfd-angular/e2e/demo-ifod/data/agora.json'))['motDePasseUtilisateurs'])")"
-SSH=(ssh -o BatchMode=yes -i "${VPS_SSH_KEY/#\~/$HOME}" "$VPS_SSH_USER@82.180.131.215")
+SSH=(ssh -o BatchMode=yes -i "${VPS_SSH_KEY/#\~/$HOME}" "$VPS_SSH_USER@${VPS_HOST:?VPS_HOST absent de ~/.jenkins-vps.env}")
 IMAGE="$("${SSH[@]}" "docker inspect sfd-portail-employe-dev --format '{{.Config.Image}}'")"
 echo "Image actuelle : $IMAGE"
 # Variables transmises via stdin pour ne pas apparaître dans la liste des processus
@@ -36,4 +36,4 @@ docker logs sfd-portail-employe-dev 2>&1 | grep -iE "comptes? (cr|prov)|provisio
 REMOTE
 } | "${SSH[@]}" bash -s
 echo "Test : un mauvais mot de passe doit donner 401"
-curl -s -m 8 -o /dev/null -w "HTTP %{http_code}\n" -X POST http://82.180.131.215:4634/api/portail-employe/auth/login -H 'Content-Type: application/json' -d '{"matricule":"IFOD-0003","motDePasse":"mauvais"}'
+curl -s -m 8 -o /dev/null -w "HTTP %{http_code}\n" -X POST "http://${VPS_HOST}:4634/"api/portail-employe/auth/login -H 'Content-Type: application/json' -d '{"matricule":"IFOD-0003","motDePasse":"mauvais"}'

@@ -1,0 +1,172 @@
+# Comptes MANQUANTS CONFIRMES - GCEC RDC (audit 2026-10-09)
+# Statut: CONFIRME DANS LA COMPILATION "Cadre des comptes des institutions financieres" (BNL PACAI, 47 p.) = source declaree du plan du depot.
+# ATTENTION: cette compilation n'est PAS le texte BCC (Instruction n°006 / annexe PCCI, GCEC-IFRS non obtenus) -> statut OFFICIEL BCC = A CONFIRMER.
+# Meme format que plan-comptable.yml. Fichier d'audit: NON charge par l'application. Page = page du PDF (1..47).
+accounting-norm:
+  code: "GCEC_MANQUANTS"
+  libelle: "Comptes manquants GCEC RDC - source BNL PACAI"
+  organisation: "RDC"
+  devise: "CDF"
+
+  comptes:
+    # source: compilation BNL PACAI, section GCEC, p.6 (code colle a la ligne precedente dans le PDF)
+    - code: "283"
+      libelle: "Provisions pour dépréciation des valeurs immobilisées"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.16
+    - code: "63"
+      libelle: "Autres charges bancaires"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "08"
+      libelle: "Engagements douteux"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "09"
+      libelle: "Comptes généraux des engagements hors bilan"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.23 (code colle a la ligne precedente dans le PDF)
+    - code: "011"
+      libelle: "Engagements de garantie reçus"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "080"
+      libelle: "Engagements donnés douteux"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "081"
+      libelle: "Engagements reçus douteux"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "082"
+      libelle: "Engagements douteux sur titres"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "084"
+      libelle: "Engagements douteux sur crédit bail et assimilés"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "085"
+      libelle: "Engagements douteux sur instruments financiers à terme"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "086"
+      libelle: "Engagements internes douteux"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "090"
+      libelle: "Compte général des engagements donnés"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "091"
+      libelle: "Compte général des engagements reçus"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "092"
+      libelle: "Compte général des engagements sur titre"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "094"
+      libelle: "Compte général des engagements de crédit-bail"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "095"
+      libelle: "Compte général des engagements sur instruments financiers à terme"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "096"
+      libelle: "Compte général des engagements internes"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section GCEC, p.25
+    - code: "0643"
+      libelle: "Valeurs en consignation P/C des tiers divers"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false

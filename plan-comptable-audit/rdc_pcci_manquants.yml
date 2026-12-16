@@ -1,0 +1,217 @@
+# Comptes MANQUANTS CONFIRMES - PCCI RDC (audit 2026-10-09)
+# Statut: CONFIRME DANS LA COMPILATION "Cadre des comptes des institutions financieres" (BNL PACAI, 47 p.) = source declaree du plan du depot.
+# ATTENTION: cette compilation n'est PAS le texte BCC (Instruction n°006 / annexe PCCI, GCEC-IFRS non obtenus) -> statut OFFICIEL BCC = A CONFIRMER.
+# Meme format que plan-comptable.yml. Fichier d'audit: NON charge par l'application. Page = page du PDF (1..47).
+accounting-norm:
+  code: "PCCI_MANQUANTS"
+  libelle: "Comptes manquants PCCI RDC - source BNL PACAI"
+  organisation: "RDC"
+  devise: "CDF"
+
+  comptes:
+    # source: compilation BNL PACAI, section PCCI, p.26
+    - code: "13"
+      libelle: "Résultat net"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.38
+    - code: "6020"
+      libelle: "Intérêts sur emprunts à plus d'un an"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "062"
+      libelle: "Litiges et contentieux en cours"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "063"
+      libelle: "Autres engagements internes"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.47
+    - code: "064"
+      libelle: "Valeurs en consignation et / ou en dépôts"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.47
+    - code: "083"
+      libelle: "Engagements internes douteux"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.47
+    - code: "093"
+      libelle: "Compte général des engagements internes"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46 (code colle a la ligne precedente dans le PDF)
+    - code: "0400"
+      libelle: "Redevances de crédit-bail mobilier"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46 (code colle a la ligne precedente dans le PDF)
+    - code: "0601"
+      libelle: "Certificats d'enregistrement"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "0611"
+      libelle: "Créances sur Trésor public"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "0612"
+      libelle: "Autres créances à recouvrer"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "0613"
+      libelle: "Autres actifs en souffrance annulés"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "0620"
+      libelle: "Latences fiscales"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "0621"
+      libelle: "Assignations judiciaires en cours"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "0622"
+      libelle: "Condamnations judiciaires non exécutées"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "0623"
+      libelle: "Autres litiges en cours"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "0624"
+      libelle: "Autres passifs en souffrance"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "0630"
+      libelle: "Intérêts courus non perçus sur créances annulées provisoirement"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.46
+    - code: "0631"
+      libelle: "Intérêts non courus à payer sur emprunts"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.47
+    - code: "0632"
+      libelle: "Opérations fermes d'affectation ou fonds commun du personnel"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.47
+    - code: "0641"
+      libelle: "Valeurs en consignation pour compte de l’organe faîtier et autres intermédiaires financiers"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.47
+    - code: "0642"
+      libelle: "Valeurs en consignation pour compte de la clientèle"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # source: compilation BNL PACAI, section PCCI, p.47
+    - code: "0643"
+      libelle: "Valeurs en consignation pour compte des tiers divers"
+      classeComptable: "0"
+      natureCompte: "HORS_BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false

@@ -1,0 +1,2859 @@
+# Comptes SYSCOHADA revise (AUDCIF 26/01/2017, en vigueur 01/01/2018) a 3 chiffres ABSENTS de uemoa|cemac|rdc/syscohada/plan-comptable.yml,
+# CONFIRMES par la source officielle : Acte uniforme relatif au droit comptable et a l'information financiere + SYSCOHADA, edition Journal officiel OHADA
+# (biblio.ohada.org/doc_num.php?explnum_id=2063, "Version complete signee", 1246 p.), Titre VII, Chapitre 2 "Structure du plan de comptes", Section 3 "Liste des comptes" (PDF p.219-274, pages imprimees 216-271).
+# MODE D'EXTRACTION : pages scannees -> OCR (tesseract, 2 passes). Les NUMEROS de comptes sont valides par coherence hierarchique (parent 2 chiffres present, classe de la page).
+# Les LIBELLES sont une transcription OCR normalisee (casse/accents retablis par regles) : a relire avant import (erreurs residuelles possibles).
+# sensCompte = sens normal INDICATIF deduit de la nature (le texte officiel ne le donne pas dans la liste) : a valider.
+# Les codes deja presents dans plan.yml avec un AUTRE libelle ne sont PAS ici (voir syscohada_sycebnl.md, section conflits).
+# Un commentaire "# present dans extension SFD" signale un code que l'extension SFD utilise deja (avec un autre sens).
+accounting-norm:
+  code: "SYSCOHADA"
+  version: "revise-2017"
+  comptes:
+    - code: "103"
+      libelle: "Capital personnel"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "104"
+      libelle: "Compte de l'exploitant"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "109"
+      libelle: "Apporteurs, capital souscrit, non appele"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "111"   # present dans extension SFD sous le libelle: Réserve légale
+      libelle: "Reserve legale"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "112"
+      libelle: "Réserves statutaires ou contractuelles"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "113"
+      libelle: "Réserves réglementées"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "118"
+      libelle: "Autres réserves"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "129"
+      libelle: "Report a nouveau debiteur"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "131"
+      libelle: "Résultat net; benefice"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "132"
+      libelle: "Marge commerciale (mc)"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "133"
+      libelle: "Valeur ajoutee (v.a.)"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "134"
+      libelle: "Réserves des valeurs mobiliéres donnant accés au capital"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "135"
+      libelle: "Résultat d'exploitation (r.e.)"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "136"
+      libelle: "Résultat financier (r-f.)"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "137"
+      libelle: "Résultat des activités ordinaires ( R.A.O.)"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "138"
+      libelle: "Autres réserves réglementées"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "139"
+      libelle: "Résultat net : perte"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "141"
+      libelle: "Subventions d'equipement"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "148"
+      libelle: "Autres subventions d'investissement"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "151"
+      libelle: "Amortissements derogatoires"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "152"
+      libelle: "Plus-values de cession a reinvestir"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "153"
+      libelle: "Fonds reglementes"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "154"
+      libelle: "Provisions speciales de réévaluation"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "155"
+      libelle: "Provisions réglementées relatives aux immobilisations"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "156"
+      libelle: "Provisions réglementées relatives aux stocks"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "157"
+      libelle: "Provisions pour investissement"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "158"
+      libelle: "Autres provisions et fonds reglementes"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "161"
+      libelle: "Emprunts obligataires"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "162"
+      libelle: "Emprunts et dettes aupres des établissements de crédit"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "163"
+      libelle: "Awances reçues de l'etat"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "164"
+      libelle: "Avances reçues et comptes courants bloques"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "165"
+      libelle: "Depots et cautionnements recus"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "166"
+      libelle: "Intérêts courus"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "167"
+      libelle: "Avances assorties de conditions particulieres"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "168"
+      libelle: "Autres emprunts et dettes"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "172"
+      libelle: "Dettes de location acquisition/ credit-bail immobilier"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "173"
+      libelle: "Dettes de location acquisition! credit-bail mobilier"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "174"
+      libelle: "Dettes de location acquisition ‘location de vente"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "176"
+      libelle: "Intérêts courus"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "178"
+      libelle: "Autres dettes de location ac can"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "181"
+      libelle: "Dettes liees a des participations"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "182"
+      libelle: "Dettes lifes a des societes en participation"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "183"
+      libelle: "Intérêts courus sur dettes lifes a des participations"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "184"
+      libelle: "Comptes permanents bloques des établissements et succursales"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "185"
+      libelle: "Comptes permanents non bloques des établissements et succursales"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "186"
+      libelle: "Comptes de liaison charges"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "187"
+      libelle: "Comptes de liaison produits"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "188"
+      libelle: "Reserves diverses"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "191"
+      libelle: "Provisions pour litiges"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "192"
+      libelle: "Provisions pour garanties donnees aux clients"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "193"
+      libelle: "Provisions pour pertes sur marches a achevement futur"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "194"
+      libelle: "Provisions pour pertes de change"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "195"
+      libelle: "Provisions pour impôts"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "196"
+      libelle: "Provisions pour pensions et obligations similaires"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "197"
+      libelle: "Provisions pour restructuration"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "198"
+      libelle: "Autres provisions pour risques et charges"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "212"
+      libelle: "Brevets, licences, concessions, et droits similaires"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "214"
+      libelle: "Marques"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "215"
+      libelle: "Fonds commercial"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "216"
+      libelle: "Droit au bail"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "217"
+      libelle: "Investissements de creation"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "218"
+      libelle: "Autres droits et valeurs incorporels"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "219"
+      libelle: "Immobilisations incorporelles en cours"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "222"
+      libelle: "Terrains nus"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "225"
+      libelle: "Terrains de carrieres ~ trefonds"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "228"
+      libelle: "Autres terrains"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "229"
+      libelle: "Aménagements de terrains en cours"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "234"
+      libelle: "Amenagements, agencements et installations techniques"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "235"
+      libelle: "Aménagements de bureaux"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "237"
+      libelle: "Bâtiments industriels, agricoles et commerciaux mis en concession"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "238"
+      libelle: "Autres installations et seems"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "239"
+      libelle: "Bâtiments amenagements, agencements et installations en cours"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "244"
+      libelle: "Matériel et mobilier"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "245"
+      libelle: "Matériel de transport"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "246"
+      libelle: "Actifs biologiques"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "247"
+      libelle: "Agencements, aménagements du matériel et actifs biologiques"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "248"
+      libelle: "Autres materiels et mobiliers"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "249"
+      libelle: "Materiels et actifs biologiques en cours"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "251"
+      libelle: "Avances et acomptes verses sur immobilisations incorporelles"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "252"
+      libelle: "Avances et acomptes verses sur immobilisations corporelles"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "261"
+      libelle: "Titres de participation dans des societes sous controle exclusif"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "262"
+      libelle: "Titres de participation dans des societes sous controle conjoint"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "263"
+      libelle: "Titres de participatjon dans des societes conferant une influence notable"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "265"
+      libelle: "Participations dans des organismes professionnels"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "266"
+      libelle: "Parts dans des groupements d'interet economique (g.le.)"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "268"
+      libelle: "Autres titres de participation"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "271"
+      libelle: "Prêts et créances"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "272"
+      libelle: "Prêts au personnel"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "273"
+      libelle: "Créances sur l’etat"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "274"
+      libelle: "Titres immobilises"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "275"
+      libelle: "Depots et cautionnements verses"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "276"
+      libelle: "Intérêts courus"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "277"
+      libelle: "Créances rattachees a des participations et avances a des g.le"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "278"
+      libelle: "Immobilisations financières diverses"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "281"   # present dans extension SFD sous le libelle: Amortissements des immobilisations corporelles
+      libelle: "Amortissements des immobilisations incorporelles"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "282"
+      libelle: "Amortissements des terrains"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "283"
+      libelle: "Amortissements des batiments, installations techniques et agencements"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "284"
+      libelle: "Amortissements du matériel"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "291"   # present dans extension SFD sous le libelle: Dépréciations des immobilisations corporelles
+      libelle: "Dépréciations des immobilisations incorporelles"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "292"
+      libelle: "Dépréciations des terrains"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "293"
+      libelle: "Dépréciations des batiments, installations techniques et agencements"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "294"
+      libelle: "Dépréciations de materiel, du mobilier et de l'actif biologique"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "295"
+      libelle: "Dépréciations des avances et acomptes verses sur immobilisations"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "296"
+      libelle: "Dépréciations des titres de participation"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "297"
+      libelle: "Dépréciations des autres immobilisations financières"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "312"
+      libelle: "Marchandises b"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "313"
+      libelle: "Actifs biologiques"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "318"
+      libelle: "Marchandises hors activités ordinaires (h.a.o.)"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "322"
+      libelle: "Matières b"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "323"
+      libelle: "Fournitures (a,b)"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "332"
+      libelle: "Fournitures d'atelier eyd'usine"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "333"
+      libelle: "Fournitures de magasi"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "334"
+      libelle: "Fournitures de bureau"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "335"
+      libelle: "Emballages"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "338"
+      libelle: "Autres matières"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "342"
+      libelle: "Travaux en cours"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "343"
+      libelle: "Produits intermediaires en cours"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "344"
+      libelle: "Produits residuels en cours"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "345"
+      libelle: "Actifs biologiques en cours"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "352"
+      libelle: "Prestations de services en cours"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "362"
+      libelle: "Produits finisb"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "363"
+      libelle: "Actifs biologiques"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "371"
+      libelle: "Produits intermediaires"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "372"
+      libelle: "Produits residuels"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "373"
+      libelle: "Actifs biologiques"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "381"
+      libelle: "Marchandises en cours de route"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "382"
+      libelle: "Matières premières et fournitures liees en cours de route"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "383"
+      libelle: "Autres approvisionnements en cours de route"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "386"
+      libelle: "Produits finis en cours de route"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "387"
+      libelle: "Stock en consignation ou en depot"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "388"
+      libelle: "Stock provenant d'immobilisations mises hors service ou au rebut"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "391"
+      libelle: "Dépréciations des stocks de marchandises"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "392"
+      libelle: "Dépréciations des stocks de matières premières et fournitures liees"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "393"
+      libelle: "Dépréciations des stocks d'autres appovisionnements"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "394"
+      libelle: "Dépréciations des productions en “el"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "395"
+      libelle: "Dépréciations des services en cours"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "396"
+      libelle: "Dépréciations des stocks de produits finis"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "397"
+      libelle: "Dépréciations des stocks de produits intermediaires et residuels"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "398"
+      libelle: "Dépréciations des stocks en cours de route, en consignation ou en depot"
+      classeComptable: "3"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "404"
+      libelle: "Fournisseurs, acquisitions courantes d’immobilisations"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "408"
+      libelle: "Fournisseurs, factures non parvenues"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "409"
+      libelle: "Fournisseurs débiteurs"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "412"   # present dans extension SFD sous le libelle: Crédits en souffrance
+      libelle: "Clients, effets a recevoir en portefeuille"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "413"
+      libelle: "Clients, cheques, effets et autres valeurs impayes"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "414"
+      libelle: "Créances sur cessions courantes d'immobilisations"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "415"
+      libelle: "Clients, effets escomptes non echus"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "418"
+      libelle: "Clients, produits a recevoir"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "419"
+      libelle: "Clients créditeurs"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "423"
+      libelle: "Personnel, oppositions, saisies-arrets"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "424"
+      libelle: "Personnel, oeuvres sociales internes"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "425"
+      libelle: "Representants du personnel"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "426"
+      libelle: "Personnel, participation aux benefices et au capital"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "427"
+      libelle: "Personnel - depots"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "428"
+      libelle: "Personnel, charges a payer et prodyits a recevoir"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "431"
+      libelle: "Sécurité sociale"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "432"
+      libelle: "Caisses de retraite complementaire"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "433"
+      libelle: "Autres organismes sociaux"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "438"
+      libelle: "Organismes sociaux, charges a payer et produits a recevoir"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "444"
+      libelle: "Etat, t.v.a. due ou crédit de t.v.a"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "445"
+      libelle: "Etat, t.v.a. recuperable"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "446"
+      libelle: "Etat, autres taxes sur le chiffre d'affaires"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "447"
+      libelle: "Etat, impôts retenus a la source"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "448"
+      libelle: "Etat, charges a payer et produits a recevoir"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "449"
+      libelle: "Etat, créances et dettes diverses"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "452"
+      libelle: "Operations avec les autres organismes internationaux"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "458"
+      libelle: "Organismes internationqux, fonds de dotation et subventions a recevoir"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "462"
+      libelle: "Associés ('), comptes courants"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "463"
+      libelle: "Associés ('), operations faites en commun et gie"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "465"
+      libelle: "Associés ('), dividendes a payer"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "466"
+      libelle: "Groupe, comptes courants"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "471"   # present dans extension SFD sous le libelle: Comptes transitoires ou d'attente
+      libelle: "Débiteurs et créditeurs divers"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "472"
+      libelle: "Créances et dettes sur titres de placement"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "473"
+      libelle: "Intermediaires - operations faites pour compte de tiers"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "474"
+      libelle: "Compte de repartition periodique des charges et des produits"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "475"
+      libelle: "Compte transitoire, ajustement special lie a la revision du syscohada"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "476"
+      libelle: "Charges constatees d'avance"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "477"
+      libelle: "Produits constates d'avance"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "478"
+      libelle: "Écarts de conversion - actif"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "479"
+      libelle: "Écarts de conversion - passif"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "481"
+      libelle: "Fournisseurs d'investissements"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "482"
+      libelle: "Fournisseurs d'investissements, effets a payer"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "484"
+      libelle: "Autres dettes hors activités ordinaires (H.A.O.)"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "485"
+      libelle: "Créances sur cessions d'immobilisations"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "488"
+      libelle: "Autres créances hors activités ordinaires (h.a.o,)"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "490"
+      libelle: "Dépréciations des comptes fournisseurs"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "491"   # present dans extension SFD sous le libelle: Provisions créances douteuses
+      libelle: "Dépréciations des comptes clients"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "492"
+      libelle: "Dépréciations des comptes personnel"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "493"
+      libelle: "Dépréciations des comptes organismes sociaux"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "494"
+      libelle: "Dépréciations des comptes État et collectivités publiques"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "496"
+      libelle: "Dépréciations des comptes apporteurs associés et groupe"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "497"
+      libelle: "Dépréciations des comptes débiteurs divers"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "498"
+      libelle: "Dépréciations des comptes de créances h.a.o"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "499"
+      libelle: "Provisions pour risques a court terme"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "501"
+      libelle: "Titres du tresor et bons de caisse a court terme"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "502"
+      libelle: "Actions"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "503"
+      libelle: "Obligations"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "504"
+      libelle: "Bons de souscription"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "505"
+      libelle: "Titres negociables hors region"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "506"
+      libelle: "Intérêts courus"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "514"
+      libelle: "Chèques a l'encaissement"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "515"
+      libelle: "Cartes de crédit a encaisser"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "518"
+      libelle: "Autres valeurs a l'encaissement"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "523"
+      libelle: "Banques autres etats zone monetaire"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "524"
+      libelle: "Banques hors zone monetaire"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "526"
+      libelle: "Banques, intérêts courus"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "532"
+      libelle: "Tresor"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "536"
+      libelle: "Établissements financiers, intérêts courus"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "538"
+      libelle: "Autres organismes financiers"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "542"
+      libelle: "Options de taux de change"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "543"
+      libelle: "Options de taux boursiers"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "544"
+      libelle: "Instruments de marches a terme"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "545"
+      libelle: "Avoirs d'or et autres metaux precieux '\"’"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "551"
+      libelle: "Monnaie electronique - carte carburant"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "552"
+      libelle: "Monnaie electronique - telephone portable"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "553"
+      libelle: "Monnaie electronique - carte peage"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "554"
+      libelle: "Porte -monnaie electronique"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "558"
+      libelle: "AUTRES INSTRUMENTS MONNAIES aw; Pe dinstruments de trésorene"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "561"
+      libelle: "Credits de trésorerie"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "564"
+      libelle: "Escompte de credits de campagne"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "565"
+      libelle: "Escompte de credits ordinaires"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "566"
+      libelle: "Banques, credits de tresorerie, intérêts courus"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "571"   # present dans extension SFD sous le libelle: Caisse siège
+      libelle: "Caisse siege social"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "572"   # present dans extension SFD sous le libelle: Caisses agences
+      libelle: "Caisse succursale a"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "573"
+      libelle: "Caisse succursale b"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "581"
+      libelle: "Régies d'avance"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "588"
+      libelle: "Autres virements internes"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "590"
+      libelle: "Dépréciations des titres de placement"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "591"
+      libelle: "Dépréciations des titres et valeurs a encaisser"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "592"
+      libelle: "Dépréciations des comptes banques"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "593"
+      libelle: "Dépréciations des comptes établissements financiers et assimilés"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "594"
+      libelle: "Dépréciations des comptes d' instruments de trésorerie"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "599"
+      libelle: "Provisions pour risque a court terme a caractere financier"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "604"   # present dans extension SFD sous le libelle: Achats d'études et prestations de services
+      libelle: "Achats stockes de matières et fournitures consommables"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "605"   # present dans extension SFD sous le libelle: Fournitures non stockables (eau, énergie)
+      libelle: "Autres achats"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "608"
+      libelle: "Achats d'emballages"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "614"
+      libelle: "Transports du personnel"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "616"
+      libelle: "Transports de plis"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "618"
+      libelle: "Autres frais de transport"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "632"
+      libelle: "Remunerations d'intermediaires et de conseils"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "633"
+      libelle: "Frais de formation du personnel"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "634"
+      libelle: "Redevances pour brevets, licences, logiciels, concessions et droits et valeurs similaires"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "635"
+      libelle: "Cotisations"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "637"
+      libelle: "Remunerations de personnel exterieur a l'entite"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "638"
+      libelle: "Autres ciiarges externes"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "645"
+      libelle: "Impôts et taxes indirects"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "646"   # present dans extension SFD sous le libelle: Droits d'enregistrement et timbre
+      libelle: "Droits denregistrement"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "647"
+      libelle: "Penalites, amendes fiscales"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "648"
+      libelle: "Autres impôts et taxes"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "652"
+      libelle: "Quote-part de résultat sur operations faites en commun"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "654"
+      libelle: "Valeurs comptables des cessions courantes d’immobilisations"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "656"
+      libelle: "Perte de change sur créances et dettes commerciale"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "657"
+      libelle: "Pénalités et amendes penales"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "658"   # present dans extension SFD sous le libelle: Charges diverses d'exploitation
+      libelle: "Charges diverses"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "659"
+      libelle: "Charges pour dépréciations et provisions pour risques a court terme d'exploitation"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "661"
+      libelle: "Remunerations directes versees au personnel national"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "662"
+      libelle: "Remunerations directes versees au personnel non national"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "663"
+      libelle: "Indemnites forfaitaires versees au personnel"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "664"
+      libelle: "Charges sociales"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "666"
+      libelle: "Remunerations et charges sociales de l'exploitant individuel"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "667"
+      libelle: "Remuneration transferee de personnel exterieur"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "668"
+      libelle: "Autres charges sociales"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "671"   # present dans extension SFD sous le libelle: Intérêts des emprunts
+      libelle: "Intérêts des emprunts"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "672"   # present dans extension SFD sous le libelle: Intérêts sur dépôts membres
+      libelle: "Intérêts dans loyers de location acquisition"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "673"
+      libelle: "Escomptes accordés"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "674"
+      libelle: "Autres intérêts"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "675"
+      libelle: "Escomptes des effets de commerce"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "676"
+      libelle: "Pertes de change moc"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "677"
+      libelle: "Pertes sur titres de placement"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "678"
+      libelle: "Pertes et charges sur risques financiers"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "679"
+      libelle: "Charges pour dépréciations et provisions pour risques a court terme financières"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "681"   # present dans extension SFD sous le libelle: Dotations aux amortissements
+      libelle: "Dotations aux amortissements d'exploitation"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "691"   # present dans extension SFD sous le libelle: Impôts sur les bénéfices de l'exercice
+      libelle: "Dotations aux provisions et aux dépréciations d'exploitation"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "697"
+      libelle: "Dotations aux provisions et aux dépréciations financières"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "705"
+      libelle: "Travaux factures"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "706"   # present dans extension SFD sous le libelle: Autres prestations de services
+      libelle: "Services vendus"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "707"   # present dans extension SFD sous le libelle: Produits accessoires
+      libelle: "Produits accessoires"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "711"   # present dans extension SFD sous le libelle: Commissions et frais de dossier crédit
+      libelle: "Sur produits a l'exportation"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "712"
+      libelle: "Sur produits a l'importation"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "713"
+      libelle: "Sur produits de perequation"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "714"
+      libelle: "Indemnites et subventions d°exploitation (entité agricole)"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "718"
+      libelle: "Autres subventions d'exploitation"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "721"
+      libelle: "Immobilisations incorporelles"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "722"
+      libelle: "Immobilisations corporelles"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "724"
+      libelle: "Production auto-consommee"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "726"
+      libelle: "Immobilisations financières (')"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "734"
+      libelle: "Variations des stocks de produits en cours"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "735"
+      libelle: "Variations des en-cours de services"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "736"
+      libelle: "Wariations des stocks de produits finis"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "737"
+      libelle: "Variations des stocks de produits intermediaires et residuels"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "754"
+      libelle: "Produits des cessions courantes d'immobilisations"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "756"
+      libelle: "Gains de change sur créances et dettes commerciales"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "758"   # present dans extension SFD sous le libelle: Autres produits d'exploitation
+      libelle: "Produits divers"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "759"
+      libelle: "Reprises de charges pour dépréciations et provisions pour risques a court terme d'exploitation"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "771"   # present dans extension SFD sous le libelle: Intérêts sur crédits
+      libelle: "Intérêts de prêts et créances diverses"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "772"   # present dans extension SFD sous le libelle: Commissions sur crédits
+      libelle: "Revenus de participations et autres titres immobilises"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "773"   # present dans extension SFD sous le libelle: Intérêts de retard
+      libelle: "Escomptes obtenus"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "774"   # present dans extension SFD sous le libelle: Produits des placements
+      libelle: "Revenus de placement"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "775"
+      libelle: "Intérêts dans loyers de location acqu vow"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "776"
+      libelle: "Gains de change financiers"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "777"
+      libelle: "Gatns sur cessions de titres de placement"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "778"
+      libelle: "Gains sur risques financiers"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "779"
+      libelle: "Reprises de charges pour dépréciations et provisions a court terme financières"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "781"
+      libelle: "Transferts de charges d'exploitation"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "787"
+      libelle: "Transferts de charges financières"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "791"   # present dans extension SFD sous le libelle: Reprises de provisions
+      libelle: "Reprises de provisions et dépréciations d'exploitation"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "797"
+      libelle: "Reprises de provisions et dépréciations financières"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "798"
+      libelle: "Reprises d'amortissements (’)"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "799"
+      libelle: "REPRISES DE SUBVENTIONS vmomef (*) Cas de révision de plan d’amortissement"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "812"
+      libelle: "Immobilisations corporelles"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "816"
+      libelle: "Immobilisations financières"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "822"
+      libelle: "Immobilisations corporelles"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "826"
+      libelle: "Immobilisations financières"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "831"
+      libelle: "Charges h.a.o, constatees"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "833"
+      libelle: "Charges liees aux operations de restructuration"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "834"
+      libelle: "Pertes sur créances h.a.o"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "835"
+      libelle: "Dons et liberalites accordés"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "836"
+      libelle: "Abandons de créances consentis"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "837"
+      libelle: "Charges liees aux operations de liquidation"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "839"
+      libelle: "Charges pour dépréciations et provisions pour risques a court terme h.a.o"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "841"
+      libelle: "Produits h.a.o constates"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "843"
+      libelle: "Produits lies aux operations de restructuration"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "844"
+      libelle: "INDEMNITES ET SUBVENTIONS H.A.O. (entité agricole)"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "845"
+      libelle: "Dons et liberalites obtenus"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "846"
+      libelle: "Abandons de créances obtenus"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "847"
+      libelle: "Produits lies aux operations de liquidation"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "848"
+      libelle: "Transferts de charges h.a.o"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "849"
+      libelle: "Reprises de charges pour dépréciations et provisions pour risques a court terme h.a.o"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "851"
+      libelle: "Dotations aux provisions réglementées"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "852"
+      libelle: "Dotations aux amortissements h.a.o"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "853"
+      libelle: "Dotations aux dépréciations h.a.o"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "854"
+      libelle: "Dotations aux provisions pour risques et charges H.A.O."
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "858"
+      libelle: "Autres dotations h.a.o"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "860"
+      libelle: "Reprises hors activités ordinaires participation des travailleurs"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "861"
+      libelle: "Reprises de provisions réglementées"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "862"
+      libelle: "Reprises d'amortissements hao"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "863"
+      libelle: "Reprises de dépréciations H.A.O."
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "864"
+      libelle: "Reprises de provisions pour risques et charges il.a.o"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "868"
+      libelle: "Autres reprises h.a.o. | se)"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "871"
+      libelle: "Participation legale aux benefices"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "874"
+      libelle: "Participation contractuelle aux benefices"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "878"
+      libelle: "Autres participations"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "881"
+      libelle: "État"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "884"
+      libelle: "Collectivités publiques"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "886"
+      libelle: "Groupe"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "888"
+      libelle: "Autres"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "891"
+      libelle: "Impôts sur les benefices de l'exercice"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "892"
+      libelle: "Rappel d'impots sur resultats anterieurs"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "895"
+      libelle: "Impot minimum forfaitaire (l.m.f.)"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "899"
+      libelle: "Degrevements et annulations d°impots sur resultats anterieurs"
+      classeComptable: "8"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "902"
+      libelle: "Engagements de garantie obtenus"
+      classeComptable: "9"
+      natureCompte: "ANALYTIQUE"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "903"
+      libelle: "Engagements reciproques"
+      classeComptable: "9"
+      natureCompte: "ANALYTIQUE"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "904"
+      libelle: "Autres engagements obtenus"
+      classeComptable: "9"
+      natureCompte: "ANALYTIQUE"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "905"
+      libelle: "Engagements de financement accorde"
+      classeComptable: "9"
+      natureCompte: "ANALYTIQUE"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "906"
+      libelle: "Engagements de garantie accordés"
+      classeComptable: "9"
+      natureCompte: "ANALYTIQUE"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "907"
+      libelle: "Engagements reciproques"
+      classeComptable: "9"
+      natureCompte: "ANALYTIQUE"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    - code: "908"
+      libelle: "Autres engagements accordés"
+      classeComptable: "9"
+      natureCompte: "ANALYTIQUE"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false

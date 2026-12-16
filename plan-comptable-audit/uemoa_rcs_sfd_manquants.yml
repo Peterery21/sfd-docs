@@ -1,0 +1,164 @@
+# Comptes officiels RCS-SFD UMOA absents de plan-comptable.yml (audit 2026-10-09)
+# Source: Référentiel comptable spécifique des SFD de l'UMOA, version allégée, 1re éd. Pages = numéros imprimés.
+# Format identique à plan-comptable.yml. Statut dans le commentaire ; sensCompte déduit du texte de fonctionnement officiel (débité/crédité).
+# NON chargé par l'application : fichier d'audit uniquement.
+accounting-norm:
+  code: "RCS_SFD_MANQUANTS"
+  libelle: "Comptes officiels RCSFD absents du plan en base"
+  version: "audit-2026-10-09"
+  organisation: "UEMOA"
+  devise: "XOF"
+
+  comptes:
+    # OFFICIEL p.36 (plan) et p.93
+    - code: "602511"
+      libelle: "Intérêts sur comptes ordinaires créditeurs"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.36 (plan) et p.93
+    - code: "602512"
+      libelle: "Intérêts sur comptes ordinaires sur livrets créditeurs"
+      classeComptable: "6"
+      natureCompte: "GESTION"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.40 (plan)
+    - code: "766"
+      libelle: "Reprises de provisions pour dépréciation des autres éléments d'actif"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.40 (plan)
+    - code: "767"
+      libelle: "Reprises de provisions pour risques et charges"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.40 (plan)
+    - code: "768"
+      libelle: "Reprises de provisions réglementées"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.40 (plan)
+    - code: "769"
+      libelle: "Récupération sur créances amorties"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.40 (plan)
+    - code: "77"
+      libelle: "PRODUITS EXCEPTIONNELS ET PROFITS SUR EXERCICES ANTERIEURS"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.40 (plan)
+    - code: "771"
+      libelle: "Produits exceptionnels"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.40 (plan)
+    - code: "772"
+      libelle: "Profits sur exercices antérieurs"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.45 (contenu et fonctionnement) ; absent de la liste du plan p.29
+    - code: "115"
+      libelle: "Etablissements financiers"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.45 ; absent de la liste du plan p.29
+    - code: "1151"
+      libelle: "Etablissements financiers"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.45-46 (crédité des intérêts courus) ; absent de la liste du plan
+    - code: "1156"
+      libelle: "Dettes rattachées"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.45-46 (débité des intérêts courus) ; absent de la liste du plan
+    - code: "1157"
+      libelle: "Créances rattachées"
+      classeComptable: "1"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.58 (fonctionnement, rattaché à 2023 Découverts) ; absent de la liste du plan p.31
+    - code: "20237"
+      libelle: "Créances rattachées"
+      classeComptable: "2"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.76 (fonctionnement) ; sens A CONFIRMER ; absent de la liste du plan p.34
+    - code: "4128"
+      libelle: "Ecarts de conversion"
+      classeComptable: "4"
+      natureCompte: "BILAN"
+      sensCompte: "DEBITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.84 (fonctionnement) ; absent de la liste du plan p.35
+    - code: "512"
+      libelle: "Provisions couvrant les risques d'exécution d'engagements par signature"
+      classeComptable: "5"
+      natureCompte: "BILAN"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false
+
+    # OFFICIEL p.108 (fonctionnement) ; absent de la liste du plan p.39
+    - code: "7041"
+      libelle: "Produits sur les immobilisations financières"
+      classeComptable: "7"
+      natureCompte: "GESTION"
+      sensCompte: "CREDITEUR"
+      mandataire: false
+      analytique: false

@@ -6,7 +6,7 @@ set -euo pipefail
 [[ "${CONFIRM_RESET:-}" == "yes" ]] || { echo "Refus : exporter CONFIRM_RESET=yes"; exit 1; }
 BASE_DIR="/Users/pierreadopre/Projects/erp-sfd"
 SQL_CONTAINER="${SQL_CONTAINER:-sql-server-dev}"
-SA_PWD="${SA_PWD:-Motdepasse@2024}"
+SA_PWD="${SA_PWD:?exporter SA_PWD (mot de passe SA du SQL Server de démo, jamais dans le dépôt)}"
 RMQ_CONTAINER="${RMQ_CONTAINER:-rabbitmq-local}"
 TS=$(date +%Y%m%d_%H%M%S)
 sql() { docker exec -i "$SQL_CONTAINER" /opt/mssql-tools18/bin/sqlcmd -C -S localhost -U sa -P "$SA_PWD" -I -b "$@"; }
