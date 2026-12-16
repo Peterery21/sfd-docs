@@ -15590,11 +15590,11 @@
   "abrogee_par": ""
  },
  {
-  "id": "UEMOA-LBC-016",
+  "id": "UEMOA-LBC-017",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
   "ligne": 28,
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "type": "regle",
   "theme": "lbc-ft",
   "regle": "Personne physique : collecter nom, prénoms, date et lieu de naissance, nationalité, adresse, numéro de pièce ; vérifier sur l'original d'un document officiel en cours de validité avec photographie ; justificatif d'adresse de moins de trois mois (sauf contrat de bail). S'applique aux institutions de microfinance (art. 3) ; en vigueur à la signature (art. 31).",
@@ -15608,11 +15608,11 @@
   "abrogee_par": ""
  },
  {
-  "id": "UEMOA-LBC-017",
+  "id": "UEMOA-LBC-018",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
   "ligne": 29,
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "type": "regle",
   "theme": "lbc-ft",
   "regle": "Bénéficiaires effectifs : fichier interne par client (nom, part du capital, droits de vote, pourcentage de contrôle), vérifié au registre des bénéficiaires effectifs ; divergence signalée à l'autorité tenant le registre. Personne morale : raison sociale, forme, dirigeants et actionnaires, bénéficiaires effectifs, RCCM ou identifiant fiscal, extrait de registre de moins de trois mois.",
@@ -15626,11 +15626,11 @@
   "abrogee_par": ""
  },
  {
-  "id": "UEMOA-LBC-018",
+  "id": "UEMOA-LBC-019",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
   "ligne": 30,
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "type": "regle",
   "theme": "lbc-ft",
   "regle": "Entrée en relation à distance permise sous la responsabilité de l'institution, par moyens d'identification électroniques fiables : comparaison des caractéristiques physiques du client avec ses documents, données biométriques associées sans équivoque au client, renvoi en présentiel en cas de doute, première opération seulement après vérification de l'identité.",
@@ -15644,11 +15644,11 @@
   "abrogee_par": ""
  },
  {
-  "id": "UEMOA-LBC-019",
+  "id": "UEMOA-LBC-020",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
   "ligne": 31,
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "type": "regle",
   "theme": "lbc-ft",
   "regle": "Connaissance du client avant l'entrée en relation (emploi ou activité, situation financière et patrimoine, liens avec les tiers intervenants) ; mise à jour systématique sur événement significatif (changement de bénéficiaire effectif, nouveau produit, élément nouveau sur le profil) ; classification documentée des risques par facteurs (produit, pays dont listes GAFI et sanctions ONU, client dont PPE et client à distance, canal) dont la pondération n'empêche jamais le classement « élevé » ; vigilance allégée si risque faible, renforcée si élevé.",
@@ -16965,11 +16965,11 @@
   "lecture": "lu en partie (art. 1)"
  },
  {
-  "id": "TXT-UEMOA-004",
+  "id": "TXT-UEMOA-005",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/textes.md",
   "ligne": 12,
-  "date": "2026-12-13",
+  "date": "2026-12-15",
   "type": "texte",
   "theme": "textes",
   "titre": "Instruction relative à l'identification, la vérification de l'identité et la connaissance de la clientèle par les institutions financières",
@@ -16981,11 +16981,11 @@
   "lecture": "lu (art. 1 à 31, annexes 1 et 2 ; date de signature manuscrite peu lisible, titre : 18 mars 2025)"
  },
  {
-  "id": "TXT-UEMOA-005",
+  "id": "TXT-UEMOA-006",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/textes.md",
   "ligne": 13,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "type": "texte",
   "theme": "textes",
   "titre": "Burkina Faso — Facture électronique certifiée (FEC) par système homologué (SECeF) pour les contribuables DGE et DME, remplaçant la facture normalisée papier de 2017",
@@ -16997,7 +16997,7 @@
   "lecture": "non lu (2 sources secondaires concordantes sur la FEC et son lancement : lookuptax, cfinance.news ; calendrier d'obligation en désaccord : 01/07/2026 vs vagues de dispositifs)"
  },
  {
-  "id": "TXT-UEMOA-006",
+  "id": "TXT-UEMOA-007",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/textes.md",
   "ligne": 14,
