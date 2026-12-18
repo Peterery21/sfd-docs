@@ -16135,6 +16135,7 @@
   "abrogee_par": "",
   "decisions": [
    "DEC-UEMOA-LBC-017",
+   "DEC-UEMOA-LBC-018",
    "DEC-UEMOA-LBC-015",
    "DEC-UEMOA-LBC-016"
   ],
@@ -16152,6 +16153,11 @@
    {
     "ticket": "EDIP-881",
     "code": "sfd-client-service : ClientRevisionKycService (#prochaineRevue sur niveau effectif, #file bornée à l'agence, #revueFaite, #surBeneficiaireEffectif, #signalerParNumero, job revues-kyc-echues), ClientRevueKycController, ClientRevueKycIntegrationController ; sfd-conformite-service : ScoreParametres (REVUE_DELAI_<NIVEAU>), ConformiteScoreService#delaiRevision ; sfd-integration-api : ScoreRisqueReponse#delaiRevisionKycJours ; sfd-angular : features/client/view/revues-kyc (RevuesKycComponent) ; tests ClientRevisionKycServiceTest, ClientServiceImplRevisionKycTest, ConformiteScoreDelaiRevisionTest",
+    "date": "2026-12-16"
+   },
+   {
+    "ticket": "EDIP-882",
+    "code": "sfd-client-service : ClientRecalculScoreService (aperçu, lancement par paquets, étalement des revues), ClientFinRelationService (décision, tâches par module), contrôleurs ClientScoreRecalculController et ClientFinRelationController ; sfd-conformite-service : ConformiteVigilanceService (mesures paramétrables, cochage daté, coefficient des scénarios), ConformiteScoreService#calculerLot (aperçu sans écriture) ; sfd-integration-api : ScoreRisqueLotRequest, ConformiteScoreClient#calculerLot ; sfd-angular : fiche client (cartes vigilance renforcée et fin de relation), écran de recalcul ; tests ClientRecalculScoreServiceTest, ClientFinRelationServiceTest, ConformiteVigilanceServiceTest",
     "date": "2026-12-16"
    }
   ]
@@ -16502,6 +16508,9 @@
   "ticket": "EDIP-881",
   "date_decision": "2026-12-16",
   "statut_decision": "en vigueur",
+  "decisions": [
+   "DEC-UEMOA-LBC-018"
+  ],
   "implemente_par": [
    {
     "ticket": "EDIP-881",
@@ -16511,10 +16520,35 @@
   ]
  },
  {
+  "id": "DEC-UEMOA-LBC-018",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/lbc-ft.md",
+  "ligne": 59,
+  "date": "2026-12-17",
+  "type": "decision",
+  "theme": "lbc-ft",
+  "texte": "Vigilance renforcée, fin de relation et recalcul de la base : (1) un client dont le niveau effectif est « élevé » ou « très élevé » est en vigilance renforcée ; la Conformité tient une liste de mesures paramétrable (valeurs de départ proposées, à valider à quatre yeux) que l'agent coche et date sur la fiche du client, et ses scénarios de détection sont plus stricts pour ces clients (seuils de vigilance, de cumul et de fréquence abaissés d'un pourcentage paramétré, jamais le seuil de déclaration). (2) Une fin de relation est une décision motivée, prise avec une permission dédiée (ROLE_CLIENT_FIN_RELATION), tracée (auteur, date, motif) ; la relation passe « en cours de clôture » et une tâche est ouverte pour chaque module qui tient des comptes du client ; chaque module ferme ses comptes lui-même, la clôture n'est jamais automatique et la décision peut être annulée tant que rien n'est clos. (3) Le recalcul du score de toute la base existante est lancé à la main par le responsable (permission dédiée ROLE_CLIENT_SCORE_RECALCULER) après un aperçu qui n'écrit rien ; il traite par paquets, se rejoue sans effet (un second passage ne change rien), ne modifie ni n'abaisse jamais un niveau saisi (niveau effectif = le plus élevé entre le saisi et le calculé) et étale les revues KYC avancées sur une période paramétrable, sans jamais repousser une date existante. Décisions de Pierre (points N4, N6, N7, N8, 16/12/2026).",
+  "regles": [
+   "UEMOA-LBC-020",
+   "DEC-UEMOA-LBC-016",
+   "DEC-UEMOA-LBC-017"
+  ],
+  "ticket": "EDIP-882",
+  "date_decision": "2026-12-16",
+  "statut_decision": "en vigueur",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-882",
+    "code": "sfd-client-service : ClientRecalculScoreService (aperçu, lancement par paquets, étalement des revues), ClientFinRelationService (décision, tâches par module), contrôleurs ClientScoreRecalculController et ClientFinRelationController ; sfd-conformite-service : ConformiteVigilanceService (mesures paramétrables, cochage daté, coefficient des scénarios), ConformiteScoreService#calculerLot (aperçu sans écriture) ; sfd-integration-api : ScoreRisqueLotRequest, ConformiteScoreClient#calculerLot ; sfd-angular : fiche client (cartes vigilance renforcée et fin de relation), écran de recalcul ; tests ClientRecalculScoreServiceTest, ClientFinRelationServiceTest, ConformiteVigilanceServiceTest",
+    "date": "2026-12-16"
+   }
+  ]
+ },
+ {
   "id": "Q-UEMOA-LBC-001",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 64,
+  "ligne": 65,
   "date": "2026-12-12",
   "type": "question",
   "theme": "lbc-ft",
@@ -16537,7 +16571,7 @@
   "id": "Q-UEMOA-LBC-002",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 65,
+  "ligne": 66,
   "date": "2026-12-12",
   "type": "question",
   "theme": "lbc-ft",
@@ -16553,7 +16587,7 @@
   "id": "Q-UEMOA-LBC-003",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 66,
+  "ligne": 67,
   "date": "2026-12-12",
   "type": "question",
   "theme": "lbc-ft",
@@ -16569,7 +16603,7 @@
   "id": "Q-UEMOA-LBC-004",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 67,
+  "ligne": 68,
   "date": "2026-12-12",
   "type": "question",
   "theme": "lbc-ft",
@@ -16585,7 +16619,7 @@
   "id": "Q-UEMOA-LBC-005",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 68,
+  "ligne": 69,
   "date": "2026-12-12",
   "type": "question",
   "theme": "lbc-ft",
@@ -16598,12 +16632,12 @@
   "date_question": "2026-12-12"
  },
  {
-  "id": "IMP-UEMOA-1009",
+  "id": "IMP-UEMOA-1010",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 74,
+  "ligne": 75,
   "regles": [
    "UEMOA-LBC-016",
    "DEC-UEMOA-LBC-001",
@@ -16616,12 +16650,12 @@
   "note": "Rapport annuel (JSON, PDF, CSV) ; l'échéance et les rubriques « à compléter hors EDIP » sont testées"
  },
  {
-  "id": "IMP-UEMOA-1010",
+  "id": "IMP-UEMOA-1011",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 75,
+  "ligne": 76,
   "regles": [
    "UEMOA-LBC-016",
    "DEC-UEMOA-LBC-004"
@@ -16632,12 +16666,12 @@
   "note": "Les listes du lot sanctions se brancheront sur le port"
  },
  {
-  "id": "IMP-UEMOA-1011",
+  "id": "IMP-UEMOA-1012",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 76,
+  "ligne": 77,
   "regles": [
    "DEC-UEMOA-LBC-005",
    "UEMOA-LBC-016"
@@ -16648,12 +16682,12 @@
   "note": "Lignes CI-C01 à CI-C06 ; échec du module = ligne non renseignée"
  },
  {
-  "id": "IMP-UEMOA-1012",
+  "id": "IMP-UEMOA-1013",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 77,
+  "ligne": 78,
   "regles": [
    "DEC-UEMOA-LBC-006",
    "UEMOA-LBC-006"
@@ -16664,12 +16698,12 @@
   "note": "Aucun écran ni champ de conformité dans le module Client"
  },
  {
-  "id": "IMP-UEMOA-1013",
+  "id": "IMP-UEMOA-1014",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 78,
+  "ligne": 79,
   "regles": [
    "UEMOA-LBC-016",
    "Q-UEMOA-LBC-001"
@@ -16680,12 +16714,12 @@
   "note": "Écrans /conformite/rapports et /conformite/indicateurs ; bloc « Points à confirmer » reprenant Q-UEMOA-LBC-001 à 005"
  },
  {
-  "id": "IMP-UEMOA-1014",
+  "id": "IMP-UEMOA-1015",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 79,
+  "ligne": 80,
   "regles": [
    "UEMOA-LBC-016",
    "DEC-UEMOA-LBC-002"
@@ -16696,12 +16730,12 @@
   "note": "Périmètre : agence de l'employé auteur ou assigné ; inerte tant que les habilitations de rapport du module ne sont pas créées"
  },
  {
-  "id": "IMP-UEMOA-1015",
+  "id": "IMP-UEMOA-1016",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 80,
+  "ligne": 81,
   "regles": [
    "DEC-UEMOA-LBC-007",
    "DEC-UEMOA-LBC-008"
@@ -16715,7 +16749,7 @@
   "id": "DEC-UEMOA-LBC-014",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 81,
+  "ligne": 82,
   "date": "2026-12-16",
   "type": "decision",
   "theme": "lbc-ft",
@@ -16739,7 +16773,7 @@
   "id": "DEC-UEMOA-LBC-015",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 82,
+  "ligne": 83,
   "date": "2026-12-16",
   "type": "decision",
   "theme": "lbc-ft",
@@ -16763,7 +16797,7 @@
   "id": "DEC-UEMOA-LBC-016",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 83,
+  "ligne": 84,
   "date": "2026-12-16",
   "type": "decision",
   "theme": "lbc-ft",
@@ -16775,7 +16809,8 @@
   "date_decision": "2026-12-16",
   "statut_decision": "en vigueur",
   "decisions": [
-   "DEC-UEMOA-LBC-017"
+   "DEC-UEMOA-LBC-017",
+   "DEC-UEMOA-LBC-018"
   ],
   "implemente_par": [
    {
@@ -16786,12 +16821,12 @@
   ]
  },
  {
-  "id": "IMP-UEMOA-1019",
+  "id": "IMP-UEMOA-1020",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 84,
+  "ligne": 85,
   "regles": [
    "UEMOA-LBC-006",
    "DEC-UEMOA-LBC-009"
@@ -16802,12 +16837,12 @@
   "note": "Une permission pour rédiger et transmettre ; circuit ConformiteDeclarationValidationProcess optionnel"
  },
  {
-  "id": "IMP-UEMOA-1020",
+  "id": "IMP-UEMOA-1021",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 85,
+  "ligne": 86,
   "regles": [
    "UEMOA-LBC-009",
    "DEC-UEMOA-LBC-010"
@@ -16818,12 +16853,12 @@
   "note": "INTERNE filtrée des listes et 403 pour l'administrateur sans rôle de liste"
  },
  {
-  "id": "IMP-UEMOA-1021",
+  "id": "IMP-UEMOA-1022",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 86,
+  "ligne": 87,
   "regles": [
    "UEMOA-LBC-009",
    "DEC-UEMOA-LBC-011"
@@ -16834,12 +16869,12 @@
   "note": "Le proposeur ne valide pas sa proposition"
  },
  {
-  "id": "IMP-UEMOA-1022",
+  "id": "IMP-UEMOA-1023",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 87,
+  "ligne": 88,
   "regles": [
    "UEMOA-LBC-009",
    "DEC-UEMOA-LBC-012"
@@ -16850,12 +16885,12 @@
   "note": "CONFORMITE_DECLARATION_VALIDATION et CONFORMITE_DOSSIER_INSTRUCTION créés inactifs"
  },
  {
-  "id": "IMP-UEMOA-1023",
+  "id": "IMP-UEMOA-1024",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 88,
+  "ligne": 89,
   "regles": [
    "UEMOA-LBC-012",
    "DEC-UEMOA-LBC-013"
@@ -16866,12 +16901,12 @@
   "note": "Transfert : alertes et seuils de conformité, rapport REP_TRF_005 et compteur du tableau de bord retirés (EDIP-875) ; écrans Angular retirés (EDIP-876)"
  },
  {
-  "id": "IMP-UEMOA-1024",
+  "id": "IMP-UEMOA-1025",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 89,
+  "ligne": 90,
   "regles": [
    "UEMOA-LBC-003",
    "UEMOA-LBC-018",
@@ -16883,12 +16918,12 @@
   "note": "Aucun seuil en pourcentage ; la vérification au registre officiel (UEMOA-LBC-018) reste à la charge de l'agent : EDIP en garde le statut et la date"
  },
  {
-  "id": "IMP-UEMOA-1025",
+  "id": "IMP-UEMOA-1026",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 90,
+  "ligne": 91,
   "regles": [
    "UEMOA-LBC-017",
    "UEMOA-LBC-020",
@@ -16900,12 +16935,12 @@
   "note": "Circuit Workflow d'acceptation non créé (chemin direct seul)"
  },
  {
-  "id": "IMP-UEMOA-1026",
+  "id": "IMP-UEMOA-1027",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 91,
+  "ligne": 92,
   "regles": [
    "UEMOA-LBC-020",
    "DEC-UEMOA-LBC-016"
@@ -16916,12 +16951,12 @@
   "note": "Valeurs de la grille et liste des pays à haut risque (KP, IR, MM) proposées, à valider par la Conformité. Le niveau calculé n'alimente pas encore la date de revue KYC (EDIP-881) ni le recalcul sur événement (EDIP-882)"
  },
  {
-  "id": "IMP-UEMOA-1027",
+  "id": "IMP-UEMOA-1028",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 92,
+  "ligne": 93,
   "regles": [
    "UEMOA-LBC-020",
    "DEC-UEMOA-LBC-017"
@@ -16932,10 +16967,26 @@
   "note": "Les appelants Épargne et Crédit du signal « nouveau produit » restent à brancher (point d'entrée POST /integration/clients/revue-kyc/evenement livré)"
  },
  {
+  "id": "IMP-UEMOA-1029",
+  "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 96,
+  "ligne": 94,
+  "regles": [
+   "UEMOA-LBC-020",
+   "DEC-UEMOA-LBC-018"
+  ],
+  "ticket": "EDIP-882",
+  "code": "sfd-client-service : ClientRecalculScoreService (aperçu, lancement par paquets, étalement des revues), ClientFinRelationService (décision, tâches par module), contrôleurs ClientScoreRecalculController et ClientFinRelationController ; sfd-conformite-service : ConformiteVigilanceService (mesures paramétrables, cochage daté, coefficient des scénarios), ConformiteScoreService#calculerLot (aperçu sans écriture) ; sfd-integration-api : ScoreRisqueLotRequest, ConformiteScoreClient#calculerLot ; sfd-angular : fiche client (cartes vigilance renforcée et fin de relation), écran de recalcul ; tests ClientRecalculScoreServiceTest, ClientFinRelationServiceTest, ConformiteVigilanceServiceTest",
+  "date": "2026-12-16",
+  "note": "Aucun blocage automatique des opérations d'un client « en cours de clôture » : décision à confirmer par métier"
+ },
+ {
+  "zone": "UEMOA-BCEAO",
+  "theme": "lbc-ft",
+  "fichier": "uemoa-bceao/lbc-ft.md",
+  "ligne": 98,
   "date": "2026-12-11",
   "texte": "Seuils en FCFA (déclaration des transactions en espèces, interdiction de paiement en espèces) : trouvés le 2026-12-11 (veille Caisse) → UEMOA-LBC-012 à 015. Texte de la loi uniforme LBC/FT/FP de 2023 (art. 72) non relu.",
   "id": "LAC-UEMOA-LBC-01",
@@ -16945,7 +16996,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 97,
+  "ligne": 99,
   "date": "2026-10-13",
   "texte": "Directive n°02/2015/CM/UEMOA et loi uniforme définitive (dates de signature des lois nationales) non lues ; le texte lu est le PROJET annexé à la Décision n°26.",
   "id": "LAC-UEMOA-LBC-02",
@@ -16955,7 +17006,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 98,
+  "ligne": 100,
   "date": "2026-10-13",
   "texte": "Articles 19-25, 28-34, 40-58 (vigilance renforcée, PPE, tiers) non résumés ici ; peuvent imposer des contraintes de produit (comptes anonymes, virements) à extraire dans un second passage.",
   "id": "LAC-UEMOA-LBC-03",
@@ -16965,7 +17016,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 99,
+  "ligne": 101,
   "date": "2026-10-13",
   "texte": "Évolution récente (nouvelle loi LBC/FT, listes de pays) NON VÉRIFIÉE.",
   "id": "LAC-UEMOA-LBC-04",
@@ -17878,7 +17929,7 @@
   "date_question": "2026-12-15"
  },
  {
-  "id": "IMP-UEMOA-1088",
+  "id": "IMP-UEMOA-1090",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -17894,7 +17945,7 @@
   "note": "lignes I11_GRP_BENEF, I11_RECOUV_REALISES, I11_RECOUV_ATTENDUS = REPLI(calcul Crédit, saisie)"
  },
  {
-  "id": "IMP-UEMOA-1089",
+  "id": "IMP-UEMOA-1091",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -17910,7 +17961,7 @@
   "note": "garanties données en saisie complémentaire"
  },
  {
-  "id": "IMP-UEMOA-1090",
+  "id": "IMP-UEMOA-1092",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -18239,7 +18290,7 @@
   "date_question": "2026-12-14"
  },
  {
-  "id": "IMP-UEMOA-1106",
+  "id": "IMP-UEMOA-1108",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18255,7 +18306,7 @@
   "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
  },
  {
-  "id": "IMP-UEMOA-1107",
+  "id": "IMP-UEMOA-1109",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18271,7 +18322,7 @@
   "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
  },
  {
-  "id": "IMP-UEMOA-1108",
+  "id": "IMP-UEMOA-1110",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18286,7 +18337,7 @@
   "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
  },
  {
-  "id": "IMP-UEMOA-1109",
+  "id": "IMP-UEMOA-1111",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18301,7 +18352,7 @@
   "note": "Écran de saisie des seuils et bandeau d'alerte (simulateur, demande, produit, restructuration, consolidation)"
  },
  {
-  "id": "IMP-UEMOA-1110",
+  "id": "IMP-UEMOA-1112",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
