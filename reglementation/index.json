@@ -7353,6 +7353,200 @@
   "type": "lacune"
  },
  {
+  "id": "RDC-PAI-001",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 9,
+  "date": "2026-12-18",
+  "type": "regle",
+  "theme": "paie",
+  "regle": "Le Code du travail ne prévoit aucun « treizième mois » obligatoire : le texte consolidé relu ne contient aucune occurrence de « treizième » ; le mot « gratification » n'apparaît qu'aux art. 7 (définition de la rémunération) et 66 (préavis). Un 13ᵉ mois existe donc par contrat, convention, accord ou usage, pas par la loi.",
+  "source": "Loi n° 015/2002 du 16/10/2002 portant Code du travail, modifiée par la loi n° 16/010 du 15/07/2016 (texte consolidé relu : recherche des termes « treizi… » et « gratification »)",
+  "url": "https://faolex.fao.org/docs/pdf/cng207533.pdf",
+  "confiance": "MOYENNE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [],
+  "abrogee_par": "",
+  "questions": [
+   "Q-RDC-PAI-001"
+  ]
+ },
+ {
+  "id": "RDC-PAI-002",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 10,
+  "date": "2026-12-18",
+  "type": "regle",
+  "theme": "paie",
+  "regle": "La rémunération comprend notamment « les sommes versées à titre de gratification ou de mois complémentaires » ; ces sommes sont donc de la rémunération (et non une libéralité hors salaire) dès qu'elles sont dues par accord, contrat ou usage.",
+  "source": "Loi n° 015/2002 du 16/10/2002 (Code du travail), art. 7 point 8 (rémunération)",
+  "url": "https://legalrdc.com/wp-content/uploads/2019/12/Code_du_travail_LegalRDC-1.pdf",
+  "confiance": "HAUTE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [],
+  "abrogee_par": "",
+  "questions": [
+   "Q-RDC-PAI-001"
+  ]
+ },
+ {
+  "id": "RDC-PAI-003",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 11,
+  "date": "2026-12-18",
+  "type": "regle",
+  "theme": "paie",
+  "regle": "Pour le préavis, les montants des commissions, primes, gratifications et participations aux bénéfices entrent dans la rémunération et sont calculés sur la moyenne des éléments payés pendant les douze mois précédents.",
+  "source": "Loi n° 015/2002 (Code du travail), art. 66",
+  "url": "https://faolex.fao.org/docs/pdf/cng207533.pdf",
+  "confiance": "HAUTE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [],
+  "abrogee_par": ""
+ },
+ {
+  "id": "RDC-PAI-004",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 12,
+  "date": "2026-12-18",
+  "type": "regle",
+  "theme": "paie",
+  "regle": "Les cotisations de sécurité sociale sont assises sur l'ensemble de la rémunération au sens de l'art. 7 du Code du travail, sans être inférieures au salaire minimum légal : un 13ᵉ mois dû (gratification ou « mois complémentaire ») entre donc dans l'assiette CNSS. Le texte relu ne fixe pas de plafond d'assiette.",
+  "source": "Loi n° 16/009 du 15/07/2016 fixant les règles relatives au régime général de sécurité sociale, art. 13",
+  "url": "https://faolex.fao.org/docs/pdf/cng207540.pdf",
+  "confiance": "HAUTE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [],
+  "abrogee_par": ""
+ },
+ {
+  "id": "RDC-PAI-005",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 13,
+  "date": "2026-12-18",
+  "type": "regle",
+  "theme": "paie",
+  "regle": "L'IPR est assis sur les traitements, salaires, indemnités (hors remboursement de frais réels), « gratifications, primes » et autres rétributions fixes ou variables, quelle qu'en soit la qualification : le 13ᵉ mois est imposable à l'IPR.",
+  "source": "DGI RDC, fiche « IPR et IERE » (août 2025), rubrique « assis sur »",
+  "url": "https://dgi.gouv.cd/wp-content/uploads/2025/10/IPR.pdf",
+  "confiance": "HAUTE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [],
+  "abrogee_par": "",
+  "questions": [
+   "Q-RDC-PAI-002"
+  ]
+ },
+ {
+  "id": "RDC-PAI-006",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 14,
+  "date": "2026-12-18",
+  "type": "regle",
+  "theme": "paie",
+  "regle": "Barème annuel IPR : 3 % de 0 à 1 944 000 FC, 15 % jusqu'à 21 600 000, 30 % jusqu'à 43 200 000, 40 % au-delà ; l'IPR ne peut excéder 30 % du revenu imposable ni, après charges de famille, être inférieur à 2 500 FC par mois.",
+  "source": "DGI RDC, fiche « IPR et IERE » (août 2025)",
+  "url": "https://dgi.gouv.cd/wp-content/uploads/2025/10/IPR.pdf",
+  "confiance": "HAUTE",
+  "statut": "?",
+  "note_verif": "",
+  "corrige_apres_verif": false,
+  "remplace": [],
+  "abrogee_par": "",
+  "questions": [
+   "Q-RDC-PAI-002"
+  ]
+ },
+ {
+  "id": "Q-RDC-PAI-001",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 25,
+  "date": "2026-12-18",
+  "type": "question",
+  "theme": "paie",
+  "texte": "Le 13ᵉ mois d'IFOD est-il contractuel, conventionnel ou d'usage ? Quelle base (salaire de base du mois de décembre, moyenne de l'année, éléments inclus), quel prorata (entrée, sortie, absences, congés sans solde), quelle date de paiement ? Aucun texte du Code du travail ne l'impose.",
+  "regles": [
+   "RDC-PAI-001",
+   "RDC-PAI-002"
+  ],
+  "qui_tranche": "client (IFOD)",
+  "statut_question": "ouverte",
+  "date_question": "2026-12-18"
+ },
+ {
+  "id": "Q-RDC-PAI-002",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 26,
+  "date": "2026-12-18",
+  "type": "question",
+  "theme": "paie",
+  "texte": "Mode de calcul de l'IPR sur le mois où est payé le 13ᵉ mois : cumul avec le salaire du mois dans le barème (effet de tranche, plafond de 30 %) ou traitement séparé ? Les pages DGI relues décrivent l'assiette et le barème annuel, pas le traitement d'une prime exceptionnelle versée en un mois.",
+  "regles": [
+   "RDC-PAI-005",
+   "RDC-PAI-006"
+  ],
+  "qui_tranche": "autorité (DGI RDC)",
+  "statut_question": "ouverte",
+  "date_question": "2026-12-18"
+ },
+ {
+  "zone": "RDC-BCC",
+  "theme": "paie",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 35,
+  "date": "2026-12-18",
+  "texte": "Aucun choix arrêté : l'analyse EDIP-1011 propose des options (paramétrage, période spéciale, bulletin dédié), à trancher par Pierre.",
+  "id": "CHX-RDC-PAI-01",
+  "type": "choix"
+ },
+ {
+  "zone": "RDC-BCC",
+  "theme": "paie",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 39,
+  "date": "2026-12-18",
+  "texte": "NON TROUVÉ : convention collective applicable au secteur des institutions de microfinance en RDC prévoyant un 13ᵉ mois (une page sur « banques, assurances » trouvée concerne le Congo-Brazzaville, pas la RDC : écartée).",
+  "id": "LAC-RDC-PAI-01",
+  "type": "lacune"
+ },
+ {
+  "zone": "RDC-BCC",
+  "theme": "paie",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 40,
+  "date": "2026-12-18",
+  "texte": "NON TROUVÉ : traitement fiscal IPR d'une prime unique versée en un mois (voir Q-RDC-PAI-002).",
+  "id": "LAC-RDC-PAI-02",
+  "type": "lacune"
+ },
+ {
+  "zone": "RDC-BCC",
+  "theme": "paie",
+  "fichier": "rdc-bcc/paie.md",
+  "ligne": 41,
+  "date": "2026-12-18",
+  "texte": "Plafond éventuel d'assiette CNSS : l'article 13 relu n'en fixe pas ; le décret n° 18/041 du 24/11/2018 (taux, art. 8 sur le salaire minimum) n'a pas été relu à la source.",
+  "id": "LAC-RDC-PAI-03",
+  "type": "lacune"
+ },
+ {
   "id": "RDC-PSO-001",
   "zone": "RDC-BCC",
   "fichier": "rdc-bcc/parts-sociales.md",
@@ -8895,7 +9089,7 @@
   "type": "choix"
  },
  {
-  "id": "IMP-RDC-551",
+  "id": "IMP-RDC-563",
   "type": "implementation",
   "zone": "RDC-BCC",
   "theme": "taux-usure",
@@ -8910,7 +9104,7 @@
   "note": "RDC : aucun plafond légal trouvé, donc aucun seuil pré-rempli ni blocage ; TEG seulement restitué"
  },
  {
-  "id": "IMP-RDC-552",
+  "id": "IMP-RDC-564",
   "type": "implementation",
   "zone": "RDC-BCC",
   "theme": "taux-usure",
@@ -9001,6 +9195,54 @@
   "statut_texte": "en vigueur (rappel de la réglementation des changes)",
   "url": "https://bankable.africa/en/climat-des-affaires/2212-2167-transfert-d-argent-la-bcc-pousse-pour-l-usage-du-franc-congolais",
   "lecture": "non lu (2 sources secondaires concordantes : bankable.africa, politique.cd)"
+ },
+ {
+  "id": "TXT-RDC-004",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/textes.md",
+  "ligne": 12,
+  "date": "2026-12-18",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Code du travail de la RDC (consolidé avec la loi n° 16/010) : art. 7 (rémunération, « gratification ou mois complémentaires »), art. 66",
+  "numero": "loi n° 015/2002, modifiée par loi n° 16/010",
+  "date_texte": "2002-10-16 / 2016-07-15",
+  "autorite": "Parlement RDC",
+  "statut_texte": "en vigueur",
+  "url": "https://faolex.fao.org/docs/pdf/cng207533.pdf",
+  "lecture": "lu en partie (art. 7, 66)"
+ },
+ {
+  "id": "TXT-RDC-005",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/textes.md",
+  "ligne": 13,
+  "date": "2026-12-18",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Régime général de sécurité sociale : art. 13 (assiette des cotisations = rémunération au sens de l'art. 7 du Code du travail)",
+  "numero": "loi n° 16/009",
+  "date_texte": "2016-07-15",
+  "autorite": "Parlement RDC",
+  "statut_texte": "en vigueur",
+  "url": "https://faolex.fao.org/docs/pdf/cng207540.pdf",
+  "lecture": "lu en partie (art. 13)"
+ },
+ {
+  "id": "TXT-RDC-006",
+  "zone": "RDC-BCC",
+  "fichier": "rdc-bcc/textes.md",
+  "ligne": 14,
+  "date": "2026-12-18",
+  "type": "texte",
+  "theme": "textes",
+  "titre": "Fiche DGI « IPR et IERE » : assiette (gratifications, primes), barème annuel, plafond 30 %, minimum 2 500 FC",
+  "numero": "fiche DGI, août 2025",
+  "date_texte": "2025-08",
+  "autorite": "Direction générale des impôts RDC",
+  "statut_texte": "en vigueur",
+  "url": "https://dgi.gouv.cd/wp-content/uploads/2025/10/IPR.pdf",
+  "lecture": "lu"
  },
  {
   "id": "OHADA-GEN-001",
@@ -14752,7 +14994,7 @@
   "date_question": "2026-12-11"
  },
  {
-  "id": "IMP-UEMOA-908",
+  "id": "IMP-UEMOA-923",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14770,7 +15012,7 @@
   "note": "Une garantie du dossier par membre (type de la ligne « caution solidaire », catégorie personnelle, du produit), valeur = montant du crédit moins la quote-part, au premier décaissement d'un dossier réparti ; levée avec les autres garanties quand le crédit est soldé."
  },
  {
-  "id": "IMP-UEMOA-909",
+  "id": "IMP-UEMOA-924",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14786,7 +15028,7 @@
   "note": "Compte de la garantie = compte comptable du type de garantie, contrepartie = « compte de contrepartie hors bilan » du type ; écriture seulement si les deux comptes existent dans le plan de l'institution ; journal du type d'opération GARANTIE_HORS_BILAN (défaut OD). Aucun compte en dur."
  },
  {
-  "id": "IMP-UEMOA-910",
+  "id": "IMP-UEMOA-925",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14803,7 +15045,7 @@
   "note": "Épargne obligatoire = taux de la ligne de caution en épargne × quote-part, virée du DAV du membre vers son compte du produit d'épargne caution (bloqué) ; garantie financière du dossier sans décote, seule déduite de la base de provision selon la catégorie réglementaire de la ligne."
  },
  {
-  "id": "IMP-UEMOA-911",
+  "id": "IMP-UEMOA-926",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -14819,7 +15061,7 @@
   "note": "Ligne obligatoire satisfaite par les garanties des membres pour un dossier réparti ; garde son sens habituel sinon."
  },
  {
-  "id": "IMP-UEMOA-912",
+  "id": "IMP-UEMOA-927",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "credit",
@@ -16632,7 +16874,7 @@
   "date_question": "2026-12-12"
  },
  {
-  "id": "IMP-UEMOA-1010",
+  "id": "IMP-UEMOA-1025",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16650,7 +16892,7 @@
   "note": "Rapport annuel (JSON, PDF, CSV) ; l'échéance et les rubriques « à compléter hors EDIP » sont testées"
  },
  {
-  "id": "IMP-UEMOA-1011",
+  "id": "IMP-UEMOA-1026",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16666,7 +16908,7 @@
   "note": "Les listes du lot sanctions se brancheront sur le port"
  },
  {
-  "id": "IMP-UEMOA-1012",
+  "id": "IMP-UEMOA-1027",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16682,7 +16924,7 @@
   "note": "Lignes CI-C01 à CI-C06 ; échec du module = ligne non renseignée"
  },
  {
-  "id": "IMP-UEMOA-1013",
+  "id": "IMP-UEMOA-1028",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16698,7 +16940,7 @@
   "note": "Aucun écran ni champ de conformité dans le module Client"
  },
  {
-  "id": "IMP-UEMOA-1014",
+  "id": "IMP-UEMOA-1029",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16714,7 +16956,7 @@
   "note": "Écrans /conformite/rapports et /conformite/indicateurs ; bloc « Points à confirmer » reprenant Q-UEMOA-LBC-001 à 005"
  },
  {
-  "id": "IMP-UEMOA-1015",
+  "id": "IMP-UEMOA-1030",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16730,7 +16972,7 @@
   "note": "Périmètre : agence de l'employé auteur ou assigné ; inerte tant que les habilitations de rapport du module ne sont pas créées"
  },
  {
-  "id": "IMP-UEMOA-1016",
+  "id": "IMP-UEMOA-1031",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16821,7 +17063,7 @@
   ]
  },
  {
-  "id": "IMP-UEMOA-1020",
+  "id": "IMP-UEMOA-1035",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16837,7 +17079,7 @@
   "note": "Une permission pour rédiger et transmettre ; circuit ConformiteDeclarationValidationProcess optionnel"
  },
  {
-  "id": "IMP-UEMOA-1021",
+  "id": "IMP-UEMOA-1036",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16853,7 +17095,7 @@
   "note": "INTERNE filtrée des listes et 403 pour l'administrateur sans rôle de liste"
  },
  {
-  "id": "IMP-UEMOA-1022",
+  "id": "IMP-UEMOA-1037",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16869,7 +17111,7 @@
   "note": "Le proposeur ne valide pas sa proposition"
  },
  {
-  "id": "IMP-UEMOA-1023",
+  "id": "IMP-UEMOA-1038",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16885,7 +17127,7 @@
   "note": "CONFORMITE_DECLARATION_VALIDATION et CONFORMITE_DOSSIER_INSTRUCTION créés inactifs"
  },
  {
-  "id": "IMP-UEMOA-1024",
+  "id": "IMP-UEMOA-1039",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16901,7 +17143,7 @@
   "note": "Transfert : alertes et seuils de conformité, rapport REP_TRF_005 et compteur du tableau de bord retirés (EDIP-875) ; écrans Angular retirés (EDIP-876)"
  },
  {
-  "id": "IMP-UEMOA-1025",
+  "id": "IMP-UEMOA-1040",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16918,7 +17160,7 @@
   "note": "Aucun seuil en pourcentage ; la vérification au registre officiel (UEMOA-LBC-018) reste à la charge de l'agent : EDIP en garde le statut et la date"
  },
  {
-  "id": "IMP-UEMOA-1026",
+  "id": "IMP-UEMOA-1041",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16935,7 +17177,7 @@
   "note": "Circuit Workflow d'acceptation non créé (chemin direct seul)"
  },
  {
-  "id": "IMP-UEMOA-1027",
+  "id": "IMP-UEMOA-1042",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16951,7 +17193,7 @@
   "note": "Valeurs de la grille et liste des pays à haut risque (KP, IR, MM) proposées, à valider par la Conformité. Le niveau calculé n'alimente pas encore la date de revue KYC (EDIP-881) ni le recalcul sur événement (EDIP-882)"
  },
  {
-  "id": "IMP-UEMOA-1028",
+  "id": "IMP-UEMOA-1043",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -16967,7 +17209,7 @@
   "note": "Les appelants Épargne et Crédit du signal « nouveau produit » restent à brancher (point d'entrée POST /integration/clients/revue-kyc/evenement livré)"
  },
  {
-  "id": "IMP-UEMOA-1029",
+  "id": "IMP-UEMOA-1044",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17929,7 +18171,7 @@
   "date_question": "2026-12-15"
  },
  {
-  "id": "IMP-UEMOA-1090",
+  "id": "IMP-UEMOA-1105",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -17945,7 +18187,7 @@
   "note": "lignes I11_GRP_BENEF, I11_RECOUV_REALISES, I11_RECOUV_ATTENDUS = REPLI(calcul Crédit, saisie)"
  },
  {
-  "id": "IMP-UEMOA-1091",
+  "id": "IMP-UEMOA-1106",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -17961,7 +18203,7 @@
   "note": "garanties données en saisie complémentaire"
  },
  {
-  "id": "IMP-UEMOA-1092",
+  "id": "IMP-UEMOA-1107",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -18290,7 +18532,7 @@
   "date_question": "2026-12-14"
  },
  {
-  "id": "IMP-UEMOA-1108",
+  "id": "IMP-UEMOA-1123",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18306,7 +18548,7 @@
   "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
  },
  {
-  "id": "IMP-UEMOA-1109",
+  "id": "IMP-UEMOA-1124",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18322,7 +18564,7 @@
   "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
  },
  {
-  "id": "IMP-UEMOA-1110",
+  "id": "IMP-UEMOA-1125",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18337,7 +18579,7 @@
   "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
  },
  {
-  "id": "IMP-UEMOA-1111",
+  "id": "IMP-UEMOA-1126",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18352,7 +18594,7 @@
   "note": "Écran de saisie des seuils et bandeau d'alerte (simulateur, demande, produit, restructuration, consolidation)"
  },
  {
-  "id": "IMP-UEMOA-1112",
+  "id": "IMP-UEMOA-1127",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
