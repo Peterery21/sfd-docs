@@ -16402,6 +16402,11 @@
     "ticket": "EDIP-882",
     "code": "sfd-client-service : ClientRecalculScoreService (aperçu, lancement par paquets, étalement des revues), ClientFinRelationService (décision, tâches par module), contrôleurs ClientScoreRecalculController et ClientFinRelationController ; sfd-conformite-service : ConformiteVigilanceService (mesures paramétrables, cochage daté, coefficient des scénarios), ConformiteScoreService#calculerLot (aperçu sans écriture) ; sfd-integration-api : ScoreRisqueLotRequest, ConformiteScoreClient#calculerLot ; sfd-angular : fiche client (cartes vigilance renforcée et fin de relation), écran de recalcul ; tests ClientRecalculScoreServiceTest, ClientFinRelationServiceTest, ConformiteVigilanceServiceTest",
     "date": "2026-12-16"
+   },
+   {
+    "ticket": "EDIP-947",
+    "code": "sfd-integration-api : ClientService#signalerNouveauProduit, ClientRevueKycRestClient (jeton de service, délais 2 s / 4 s, erreurs journalisées sans échec) ; sfd-epargne-service : CompteEpargneService#ouvrirCompte, CompteTontineServiceImpl#creer (après commit, client principal) ; sfd-credit-service : DossierCreditServiceImpl#decaisserCredit (premier décaissement seulement) ; tests ClientRevueKycRestClientTest, ClientServiceTest, CompteEpargneServiceTest#ouvrirCompte_signalRevueKycApresCommit, CompteTontineServiceImplTest#creer_nominal_individuel_retourneDto, DossierCreditServiceImplTest#decaisserCredit_signalRevueKycApresCommit, e2e client-revue-kyc-nouveau-produit.spec.ts",
+    "date": "2026-12-19"
    }
   ]
  },
@@ -16759,6 +16764,11 @@
     "ticket": "EDIP-881",
     "code": "sfd-client-service : ClientRevisionKycService (#prochaineRevue sur niveau effectif, #file bornée à l'agence, #revueFaite, #surBeneficiaireEffectif, #signalerParNumero, job revues-kyc-echues), ClientRevueKycController, ClientRevueKycIntegrationController ; sfd-conformite-service : ScoreParametres (REVUE_DELAI_<NIVEAU>), ConformiteScoreService#delaiRevision ; sfd-integration-api : ScoreRisqueReponse#delaiRevisionKycJours ; sfd-angular : features/client/view/revues-kyc (RevuesKycComponent) ; tests ClientRevisionKycServiceTest, ClientServiceImplRevisionKycTest, ConformiteScoreDelaiRevisionTest",
     "date": "2026-12-16"
+   },
+   {
+    "ticket": "EDIP-947",
+    "code": "sfd-integration-api : ClientService#signalerNouveauProduit, ClientRevueKycRestClient (jeton de service, délais 2 s / 4 s, erreurs journalisées sans échec) ; sfd-epargne-service : CompteEpargneService#ouvrirCompte, CompteTontineServiceImpl#creer (après commit, client principal) ; sfd-credit-service : DossierCreditServiceImpl#decaisserCredit (premier décaissement seulement) ; tests ClientRevueKycRestClientTest, ClientServiceTest, CompteEpargneServiceTest#ouvrirCompte_signalRevueKycApresCommit, CompteTontineServiceImplTest#creer_nominal_individuel_retourneDto, DossierCreditServiceImplTest#decaisserCredit_signalRevueKycApresCommit, e2e client-revue-kyc-nouveau-produit.spec.ts",
+    "date": "2026-12-19"
    }
   ]
  },
@@ -17225,7 +17235,7 @@
   "ticket": "EDIP-881",
   "code": "sfd-client-service : ClientRevisionKycService (#prochaineRevue sur niveau effectif, #file bornée à l'agence, #revueFaite, #surBeneficiaireEffectif, #signalerParNumero, job revues-kyc-echues), ClientRevueKycController, ClientRevueKycIntegrationController ; sfd-conformite-service : ScoreParametres (REVUE_DELAI_<NIVEAU>), ConformiteScoreService#delaiRevision ; sfd-integration-api : ScoreRisqueReponse#delaiRevisionKycJours ; sfd-angular : features/client/view/revues-kyc (RevuesKycComponent) ; tests ClientRevisionKycServiceTest, ClientServiceImplRevisionKycTest, ConformiteScoreDelaiRevisionTest",
   "date": "2026-12-16",
-  "note": "Les appelants Épargne et Crédit du signal « nouveau produit » restent à brancher (point d'entrée POST /integration/clients/revue-kyc/evenement livré)"
+  "note": "Les appelants du signal « nouveau produit » (Épargne, Crédit) sont branchés par EDIP-947 (ligne ci-dessous) ; point d'entrée POST /integration/clients/revue-kyc/evenement"
  },
  {
   "id": "IMP-UEMOA-1045",
@@ -17244,10 +17254,26 @@
   "note": "Aucun blocage automatique des opérations d'un client « en cours de clôture » : décision à confirmer par métier"
  },
  {
+  "id": "IMP-UEMOA-1046",
+  "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 100,
+  "ligne": 96,
+  "regles": [
+   "UEMOA-LBC-020",
+   "DEC-UEMOA-LBC-017"
+  ],
+  "ticket": "EDIP-947",
+  "code": "sfd-integration-api : ClientService#signalerNouveauProduit, ClientRevueKycRestClient (jeton de service, délais 2 s / 4 s, erreurs journalisées sans échec) ; sfd-epargne-service : CompteEpargneService#ouvrirCompte, CompteTontineServiceImpl#creer (après commit, client principal) ; sfd-credit-service : DossierCreditServiceImpl#decaisserCredit (premier décaissement seulement) ; tests ClientRevueKycRestClientTest, ClientServiceTest, CompteEpargneServiceTest#ouvrirCompte_signalRevueKycApresCommit, CompteTontineServiceImplTest#creer_nominal_individuel_retourneDto, DossierCreditServiceImplTest#decaisserCredit_signalRevueKycApresCommit, e2e client-revue-kyc-nouveau-produit.spec.ts",
+  "date": "2026-12-19",
+  "note": "Le signal ne bloque jamais l'ouverture du compte ou l'octroi du crédit (module Client absent, sans licence ou lent : opération réussie, avertissement au journal) ; le crédit signale au premier décaissement seulement (décision à ne pas changer sans Pierre)"
+ },
+ {
+  "zone": "UEMOA-BCEAO",
+  "theme": "lbc-ft",
+  "fichier": "uemoa-bceao/lbc-ft.md",
+  "ligne": 101,
   "date": "",
   "texte": "Seuils en FCFA (déclaration des transactions en espèces, interdiction de paiement en espèces) : trouvés le 2026-12-11 (veille Caisse) → UEMOA-LBC-012 à 015. Texte de la loi uniforme LBC/FT/FP de 2023 (art. 72) non relu.",
   "id": "LAC-UEMOA-LBC-01",
@@ -17257,7 +17283,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 101,
+  "ligne": 102,
   "date": "",
   "texte": "Directive n°02/2015/CM/UEMOA et loi uniforme définitive (dates de signature des lois nationales) non lues ; le texte lu est le PROJET annexé à la Décision n°26.",
   "id": "LAC-UEMOA-LBC-02",
@@ -17267,7 +17293,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 102,
+  "ligne": 103,
   "date": "",
   "texte": "Articles 19-25, 28-34, 40-58 (vigilance renforcée, PPE, tiers) non résumés ici ; peuvent imposer des contraintes de produit (comptes anonymes, virements) à extraire dans un second passage.",
   "id": "LAC-UEMOA-LBC-03",
@@ -17277,7 +17303,7 @@
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
   "fichier": "uemoa-bceao/lbc-ft.md",
-  "ligne": 103,
+  "ligne": 104,
   "date": "",
   "texte": "Évolution récente (nouvelle loi LBC/FT, listes de pays) NON VÉRIFIÉE.",
   "id": "LAC-UEMOA-LBC-04",
@@ -18190,7 +18216,7 @@
   "date_question": "2026-12-15"
  },
  {
-  "id": "IMP-UEMOA-1106",
+  "id": "IMP-UEMOA-1107",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -18206,7 +18232,7 @@
   "note": "lignes I11_GRP_BENEF, I11_RECOUV_REALISES, I11_RECOUV_ATTENDUS = REPLI(calcul Crédit, saisie)"
  },
  {
-  "id": "IMP-UEMOA-1107",
+  "id": "IMP-UEMOA-1108",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -18222,7 +18248,7 @@
   "note": "garanties données en saisie complémentaire"
  },
  {
-  "id": "IMP-UEMOA-1108",
+  "id": "IMP-UEMOA-1109",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -18551,7 +18577,7 @@
   "date_question": "2026-12-14"
  },
  {
-  "id": "IMP-UEMOA-1124",
+  "id": "IMP-UEMOA-1125",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18567,7 +18593,7 @@
   "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
  },
  {
-  "id": "IMP-UEMOA-1125",
+  "id": "IMP-UEMOA-1126",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18583,7 +18609,7 @@
   "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
  },
  {
-  "id": "IMP-UEMOA-1126",
+  "id": "IMP-UEMOA-1127",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18598,7 +18624,7 @@
   "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
  },
  {
-  "id": "IMP-UEMOA-1127",
+  "id": "IMP-UEMOA-1128",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -18613,7 +18639,7 @@
   "note": "Écran de saisie des seuils et bandeau d'alerte (simulateur, demande, produit, restructuration, consolidation)"
  },
  {
-  "id": "IMP-UEMOA-1128",
+  "id": "IMP-UEMOA-1129",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
