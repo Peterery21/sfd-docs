@@ -32,6 +32,12 @@ Bilan confiance : HAUTE=10, MOYENNE=2, BASSE=1.
 - Moyen de contact préalable (SMS, appel) : le texte exige courrier recommandé avec accusé de réception et publication de la liste.
 - Statut du compte entre 8 et 10 ans (libellé produit) : non défini par les textes au-delà de « compte inactif » (Instr. 005-06-2014).
 
+## Décisions produit (instructions EDIP)
+
+| id | décision | règles liées | ticket | date | statut |
+|----|----|----|----|----|----|
+| DEC-UEMOA-DOR-001 | Module Épargne : un compte marqué dormant ou désactivé par la dormance paramétrée, ou clôturé, ne supporte aucun frais de gestion : le job de tenue de compte ne le prélève plus et ne constate plus de créance « frais dus » ; le constat d'un frais de notification (SMS, e-mail) demandé par le module Client est refusé. Les frais dus constatés avant la dormance restent dus et sont prélevés à la reprise d'activité, seuls ceux-là. Choix plus protecteur que la loi (dormance légale à 10 ans) : l'arrêt vaut dès la dormance paramétrée. | UEMOA-DOR-005 | EDIP-27 | 2026-12-20 | en vigueur |
+
 ## Lacunes / à confirmer
 
 - Écart de durée à bien interpréter : le texte distingue 8 ans (recherche, « comptes inactifs ») + 2 ans de recherche continue, puis clôture à la 10e année ; la définition légale du « compte dormant » parle de 10 ans.
@@ -39,3 +45,9 @@ Bilan confiance : HAUTE=10, MOYENNE=2, BASSE=1.
 - Transposition nationale de la loi uniforme (date limite fixée par le Conseil des Ministres, lois nationales) NON VÉRIFIÉE ; applicabilité effective SFD par SFD à confirmer.
 - Compte comptable de contrepartie du transfert à la BCEAO des avoirs dormants : NON TROUVÉ dans le RCSFD allégé.
 - Loi uniforme de 2012 lue par OCR (scan) : durées (8, 10, 20, 30 ans, 30 jours, 3 mois) à re-contrôler visuellement.
+
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| UEMOA-DOR-005, DEC-UEMOA-DOR-001 | EDIP-27 | sfd-epargne-service `CompteEpargne#fraisGestionSuspendus`, `FraisTenueCompteService#preleverFraisTenueCompte`, `FraisDuNotificationService#constater` ; tests `CompteEpargneFraisGestionTest`, `FraisTenueCompteServiceTest#prelever_compteDormant_neConstatePas`, `FraisDuNotificationServiceTest#constatCompteDormantOuCloture` | 2026-12-20 | Ni prélèvement, ni créance de frais dus, ni constat SMS sur un compte dormant, désactivé ou clôturé. |
