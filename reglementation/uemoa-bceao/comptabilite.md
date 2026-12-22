@@ -65,3 +65,15 @@ Plan complet, nomenclature des postes (développée et allégée) et modèles DI
 - Statut actuel des opérations en devises par les SFD (note de 2009) : à confirmer auprès de la BCEAO (nouvelle loi microfinance adoptée en CM le 21/12/2023, texte non lu).
 - Instruction n°001-02-2018 (états financiers et publication) : lue le 2026-10-25 (UEMOA-CPT-030) ; elle ne modifie pas les modèles DIMF ; mois de signature illisible (UR19).
 - 6691/6692 : présents dans le plan de la version développée (UEMOA-CPT-029), absents du plan allégé.
+
+## Décisions produit (instructions EDIP)
+
+| id | décision | règles liées | ticket | date | statut |
+|----|----|----|----|----|----|
+| DEC-UEMOA-CPT-001 | Chaque nouvelle ligne d'écriture porte devise, taux et montant en devise ; sans devise, la devise principale de l'institution avec taux 1 (jamais un XOF supposé). Une devise étrangère exige un taux et un montant cohérent, et elle est refusée quand la norme active est RCS_SFD. Aucune écriture de gain ou perte de change n'est créée ; les lignes antérieures ne sont pas réécrites, elles sont lues en devise principale. Toutes zones pour la tenue par devise (CEMAC-CPT-012, RDC-CPT-009). | UEMOA-CPT-009, UEMOA-CPT-010, CEMAC-CPT-012, RDC-CPT-009 | EDIP-1086 | 2026-12-21 | en vigueur |
+
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| DEC-UEMOA-CPT-001, UEMOA-CPT-009, UEMOA-CPT-010 | EDIP-1086, EDIP-1087, EDIP-1088, EDIP-1089 | sfd-comptabilite-service `DeviseLigneResolver`, `DeversementServiceImpl#reporterDevise`, `EcartChangeServiceImpl`, `GrandLivreServiceImpl`, `LignesEcritureSource` ; tests `DeviseLigneResolverTest`, `DeversementDeviseTest` | 2026-12-21 | Publieurs sans devise laissés en devise principale (contrepartie de trésorerie, décaissement de projet). |
