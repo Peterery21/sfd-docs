@@ -55,3 +55,4 @@ NON TROUVÉ (voir Q1). Statut : SILENCE DU TEXTE ; CHOIX DE PRODUIT sous réserv
 3. Base du plafond « un seul membre » (10 % des FPP vs 10 % des dépôts) : RDC-PRU-006.
 4. Applicabilité de l'Instruction 13 (mise à l'index) aux COOPEC / IMF.
 5. Version en vigueur des Instructions 15 / 15 bis (LBC/FT) et seuils de la loi 22/068.
+6. Bascule d'une créance en retard de moins de 90 jours vers 3900 (1 à 30 j), 3901 (31 à 60 j) et 3902 (61 à 90 j) : le plan prévoit les comptes, aucun texte lu ne prescrit la bascule comptable (RDC-CRE-014). Le produit bascule à partir du seuil de souffrance (90 j, 3903 / 3904) ; les lignes RET_1_30, RET_31_60 et RET_61_90 de RDC-REP-011 restent donc à 0 en démo. Décision produit à prendre (EDIP-907) : bascule dès le 1er jour de retard, ou lecture de ces lignes sur les échéances impayées plutôt que sur les comptes.

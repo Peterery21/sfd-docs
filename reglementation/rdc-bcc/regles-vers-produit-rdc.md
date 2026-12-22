@@ -22,10 +22,10 @@ Règles : (1) comptes et libellés copiés tels quels du plan PCCI (ouvrage Nzoi
 | CREDIT_MOYEN_TERME | 31 (310 à 316) | Crédits à moyen terme (313 Crédits rééchelonnés ou moratoires) | RDC-CRE-014 | plan |
 | CREDIT_LONG_TERME | 30 (300 à 306) | Crédits à long terme | RDC-CRE-014 | plan |
 | CREANCE_SOUFFRANCE | 390 (3900 à 3904) | Crédits en retard (De 1 à 30 jours ... De 181 jours et plus) ; 391 Créances consolidées (immobilisées) | RDC-CRE-013, RDC-CRE-014, RDC-CRE-005 à RDC-CRE-008 | plan ; tranches alignées sur Instr. 003 art. 12 |
-| PROVISION_CREANCE | 380 (3800 à 3804) | Provisions sur créances en retard | RDC-CRE-010, RDC-CRE-013 | taux imposés par texte (HAUTE), compte = plan (MOYENNE) |
+| PROVISION_CREANCE | 380 (3800 à 3804) | Provisions sur créances en retard | RDC-CRE-010, RDC-CRE-013 | taux imposés par texte (HAUTE), compte = plan (MOYENNE) | Code : `ProvisionServiceImpl.calculerProvisionsMensuelles` (arrêté du mois écoulé) et `calculerProvisionsAu` (arrêté du jour, démo : `CreditDemoProvisions`) |
 | DOTATION_PROVISION | AMBIGU (6900 / 6902 ...) | 6902 « Dotations aux provisions pour dépréciation des autres comptes de la clientèle » est le plus proche du crédit, mais le libellé dit « autres comptes » | RDC-CPT-015 | silence : à trancher avec l'annexe officielle |
 | REPRISE_PROVISION | 7902 | Reprises sur prov. pour dépr. des comptes de la clientèle | RDC-CPT-015 | plan |
-| PERTE_CREANCE | 6910 / 6911 | Pertes sur crédits irrécouvrables couvertes par des provisions / non couvert par de provisions | RDC-CRE-008, RDC-CPT-015 | plan ; passation en perte au 31/12 imposée |
+| PERTE_CREANCE | 6910 / 6911 | Pertes sur crédits irrécouvrables couvertes par des provisions / non couvert par de provisions | RDC-CRE-008, RDC-CPT-015 | plan ; passation en perte au 31/12 imposée; code : `DossierCreditService.passerEnPerteIrrecouvrable` (démo : `CreditDemoPerte`) |
 | PRODUIT_INTERET_CREDIT | 712 / 711 / 710 | Intérêts sur crédits à court terme / à moyen terme / à long terme (7120 trésorerie, 7121 campagne, 7122 consommation, 7124 AGR) | RDC-CPT-012, RDC-CRE-018 | plan |
 | PRODUIT_COMMISSION | 715 (7152 court terme) ; 720 ; 727 | Commissions sur opérations avec la clientèle ou les membres ; Commissions de tenue des comptes ; Autres Commissions | RDC-CPT-012, RDC-CPT-013 | plan ; frais de dossier : compte NON DÉFINI PAR LE TEXTE |
 | PRODUIT_PENALITE | NON DÉFINI PAR LE TEXTE | — (717 « Intérêts et commission sur crédits en retard » = rapprochement de libellé non prescrit) | RDC-CRE-009, RDC-CRE-017 | silence |
