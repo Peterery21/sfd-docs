@@ -77,3 +77,4 @@ Plan complet, nomenclature des postes (développée et allégée) et modèles DI
 | règles | ticket | code | date | note |
 |----|----|----|----|----|
 | DEC-UEMOA-CPT-001, UEMOA-CPT-009, UEMOA-CPT-010 | EDIP-1086, EDIP-1087, EDIP-1088, EDIP-1089 | sfd-comptabilite-service `DeviseLigneResolver`, `DeversementServiceImpl#reporterDevise`, `EcartChangeServiceImpl`, `GrandLivreServiceImpl`, `LignesEcritureSource` ; tests `DeviseLigneResolverTest`, `DeversementDeviseTest` | 2026-12-21 | Publieurs sans devise laissés en devise principale (contrepartie de trésorerie, décaissement de projet). |
+| UEMOA-CPT-008, DEC-UEMOA-PAR-001 | EDIP-1161 | sfd-client-service : ClientFusionExecutionService#executer, ClientFusionServiceImpl#demarrer, ClientFusionEtape (journal) ; tests ClientFusionExecutionTest#panneParModulePuisReprise, #journalConserve | 2026-12-24 | Fusion de fiches : ancien code résoluble, une ligne de journal par module et par passage, aucune écriture |

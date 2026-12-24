@@ -41,3 +41,15 @@ Bilan confiance : HAUTE=11, MOYENNE=3, BASSE=0.
 - Taux maximum de rémunération des parts : renvoyé à une limite « fixée par l'AG » ou « la réglementation » ; aucune instruction chiffrée trouvée.
 - Décret d'application et loi : textes MODÈLES (blancs pour l'État) ; versions nationales transposées non lues (ex. Côte d'Ivoire ordonnance n°2011-367 du 03/11/2011, source secondaire seulement).
 - Écritures de souscription/démission du capital : ambiguïté de lecture (OCR) à lever par lecture visuelle p.88 du RCSFD.
+
+## Décisions produit (instructions EDIP)
+
+| id | décision | règles liées | ticket | date | statut |
+|----|----|----|----|----|----|
+| DEC-UEMOA-PAR-001 | Fusion de deux fiches client en double : les parts des deux comptes s'additionnent sur la fiche gardée ; chaque souscription garde sa référence, sa date, son montant et sa pièce, aucun mouvement n'est créé. Refus si les deux comptes détiennent des parts de valeurs nominales différentes ou non payées. Cumul approuvé par Pierre le 02/12/2026 (plan EDIP-416). | UEMOA-PAR-002 | EDIP-1161 | 2026-12-24 | en vigueur |
+
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| UEMOA-PAR-002, DEC-UEMOA-PAR-001 | EDIP-1161 | sfd-client-service : ClientFusionReunionService#partsCumulables, #reunir ; tests ClientFusionReunionTest#partsCumulees, #compteRepris, #partsNonCumulables | 2026-12-24 | Le compte vidé reste sur la fiche absorbée et cite le compte qui a repris ses parts |
