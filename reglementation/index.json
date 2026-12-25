@@ -12610,7 +12610,7 @@
   "zone": "OHADA",
   "fichier": "syscohada-sycebnl/sycebnl.md",
   "ligne": 33,
-  "date": "2026-12-29",
+  "date": "2026-12-26",
   "type": "question",
   "theme": "sycebnl",
   "texte": "Tableau des flux de trésorerie des associations (EBNL-A-TFT) : sur quelle ligne porter les fonds affectés reçus (compte 16) et la variation des fournisseurs d'investissement (compte 481) ? Le modèle ne les cite pas ; la trésorerie calculée (ZG) diffère alors du bilan (5 000 000 sur la démonstration : 4 000 000 de fonds affectés, 1 000 000 de dette sur immobilisation).",
@@ -12626,7 +12626,7 @@
   "zone": "OHADA",
   "fichier": "syscohada-sycebnl/sycebnl.md",
   "ligne": 34,
-  "date": "2026-12-29",
+  "date": "2026-12-26",
   "type": "question",
   "theme": "sycebnl",
   "texte": "Association qui administre aussi un projet de développement : la quote-part de fonds d'administration (702) n'a pas de ligne au compte de résultat des associations (EBNL-A-RESULTAT). Les états consolidés doivent-ils la reprendre ? EDIP tient le projet dans sa propre agence, avec ses états EBNL-P.",
@@ -12642,7 +12642,7 @@
   "zone": "OHADA",
   "fichier": "syscohada-sycebnl/sycebnl.md",
   "ligne": 35,
-  "date": "2026-12-29",
+  "date": "2026-12-26",
   "type": "question",
   "theme": "sycebnl",
   "texte": "Bilan actif des projets (EBNL-P-BILAN-ACTIF) : les amortissements 281 à 283 sont déduits, pas ceux du matériel (284). Un projet amortit-il ses immobilisations ? Au bilan des associations, les dépréciations 2919, 2939 et 2949 sont déduites sur deux lignes à la fois.",
@@ -13826,7 +13826,17 @@
   "note_verif": "Instr. 026-02-2009 art. 2-3 exacts [REC p.69].",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "decisions": [
+   "DEC-UEMOA-EPA-001"
+  ],
+  "implemente_par": [
+   {
+    "ticket": "EDIP-365",
+    "code": "sfd-epargne-service `SchemasComptablesSysteme#completerInteretsProduit`, `SchemaRolesMigrateur#migrer` ; tests `SchemasComptablesSystemeRoleSeedTest#nouveauProduitPrendLaChargeDeSonType_UEMOA_EPA_004`, `SchemaRolesMigrateurJpaTest#conversionSelonLeProduit_UEMOA_EPA_004`",
+    "date": "2026-12-25"
+   }
+  ]
  },
  {
   "id": "UEMOA-CPT-003",
@@ -14259,7 +14269,25 @@
   "note_verif": "Plan p.36 + contenu p.93 : 6025, 60251 (602511/602512), 60252 à 60255, 6029 ; 6025 débité par dettes rattachées 251-255.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "decisions": [
+   "DEC-UEMOA-EPA-001"
+  ],
+  "questions": [
+   "Q-UEMOA-EPA-001"
+  ],
+  "implemente_par": [
+   {
+    "ticket": "EDIP-365",
+    "code": "sfd-epargne-service `SchemasComptablesSysteme#completerInteretsProduit`, `SchemaRolesMigrateur#migrer` ; tests `SchemasComptablesSystemeRoleSeedTest#nouveauProduitPrendLaChargeDeSonType_UEMOA_EPA_004`, `SchemaRolesMigrateurJpaTest#conversionSelonLeProduit_UEMOA_EPA_004`",
+    "date": "2026-12-25"
+   },
+   {
+    "ticket": "EDIP-365",
+    "code": "sfd-epargne-service `SchemasComptablesSysteme#resoudreCompte` ; tests `SchemasComptablesSystemeRoleSeedTest#seedInteretsDat_UEMOA_EPA_007`, `EpargneDemoDataLoaderPaysTest#comptesDatDemoSelonLaDuree_UEMOA_EPA_007`",
+    "date": "2026-12-25"
+   }
+  ]
  },
  {
   "id": "UEMOA-CPT-025",
@@ -16142,7 +16170,20 @@
   "note_verif": "Plan p.31 + contenu p.59-62 : 251, 2511, 2512, 252/2521, 253/2531, 254/2545, 255/2551 et dettes rattachées (…6).",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "decisions": [
+   "DEC-UEMOA-EPA-001"
+  ],
+  "questions": [
+   "Q-UEMOA-EPA-001"
+  ],
+  "implemente_par": [
+   {
+    "ticket": "EDIP-365",
+    "code": "sfd-epargne-service `SchemasComptablesSysteme#completerInteretsProduit`, `SchemaRolesMigrateur#migrer` ; tests `SchemasComptablesSystemeRoleSeedTest#nouveauProduitPrendLaChargeDeSonType_UEMOA_EPA_004`, `SchemaRolesMigrateurJpaTest#conversionSelonLeProduit_UEMOA_EPA_004`",
+    "date": "2026-12-25"
+   }
+  ]
  },
  {
   "id": "UEMOA-EPA-005",
@@ -16196,7 +16237,17 @@
   "note_verif": "p.60 : DAT bloqués durée contractuelle ; DAT non renouvelés transférés aux ordinaires : exact. CORRIGER : pas de compensation « lorsque le DAT n'est pas affecté en garantie » ; lettre de fusion = avance assimilée à remboursement.",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "decisions": [
+   "DEC-UEMOA-EPA-001"
+  ],
+  "implemente_par": [
+   {
+    "ticket": "EDIP-365",
+    "code": "sfd-epargne-service `SchemasComptablesSysteme#resoudreCompte` ; tests `SchemasComptablesSystemeRoleSeedTest#seedInteretsDat_UEMOA_EPA_007`, `EpargneDemoDataLoaderPaysTest#comptesDatDemoSelonLaDuree_UEMOA_EPA_007`",
+    "date": "2026-12-25"
+   }
+  ]
  },
  {
   "id": "UEMOA-EPA-008",
@@ -16480,6 +16531,89 @@
   "texte": "Garantie des dépôts : modalités du système (fonds, cotisations) NON TROUVÉ.",
   "id": "LAC-UEMOA-EPA-05",
   "type": "lacune"
+ },
+ {
+  "id": "DEC-UEMOA-EPA-001",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 52,
+  "date": "2026-12-29",
+  "type": "decision",
+  "theme": "epargne",
+  "texte": "Décision de Pierre du 08/12/2026 : DAT et dépôt de garantie sur le sous-compte de la durée du dépôt (25211 à 25216, 25451 à 25456) ; charge d'intérêts selon le produit : 602511 compte ordinaire, 602512 livret ordinaire, 60252 DAT, 60253 épargne à régime spécial (dont épargne planifiée), 60254 dépôt de garantie. Le paramétrage déjà saisi et les écritures passées ne changent pas.",
+  "regles": [
+   "UEMOA-EPA-004",
+   "UEMOA-EPA-007",
+   "UEMOA-CPT-002",
+   "UEMOA-CPT-024"
+  ],
+  "ticket": "EDIP-365",
+  "date_decision": "2026-12-08",
+  "statut_decision": "en vigueur",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-365",
+    "code": "sfd-epargne-service `SchemasComptablesSysteme#completerInteretsProduit`, `SchemaRolesMigrateur#migrer` ; tests `SchemasComptablesSystemeRoleSeedTest#nouveauProduitPrendLaChargeDeSonType_UEMOA_EPA_004`, `SchemaRolesMigrateurJpaTest#conversionSelonLeProduit_UEMOA_EPA_004`",
+    "date": "2026-12-25"
+   },
+   {
+    "ticket": "EDIP-365",
+    "code": "sfd-epargne-service `SchemasComptablesSysteme#resoudreCompte` ; tests `SchemasComptablesSystemeRoleSeedTest#seedInteretsDat_UEMOA_EPA_007`, `EpargneDemoDataLoaderPaysTest#comptesDatDemoSelonLaDuree_UEMOA_EPA_007`",
+    "date": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "id": "Q-UEMOA-EPA-001",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 58,
+  "date": "2026-12-29",
+  "type": "question",
+  "theme": "epargne",
+  "texte": "Intérêts versés sur une tontine (dépôts en 2551) : charge 60255 « autres dépôts », ou compte ordinaire 602511 utilisé aujourd'hui faute de sous-compte prévu par la décision du 08/12/2026 ?",
+  "regles": [
+   "UEMOA-EPA-004",
+   "UEMOA-CPT-024"
+  ],
+  "qui_tranche": "utilisateur",
+  "statut_question": "ouverte",
+  "date_question": "2026-12-25"
+ },
+ {
+  "id": "IMP-UEMOA-1008",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "epargne",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 64,
+  "regles": [
+   "UEMOA-EPA-004",
+   "UEMOA-CPT-002",
+   "UEMOA-CPT-024",
+   "DEC-UEMOA-EPA-001"
+  ],
+  "ticket": "EDIP-365",
+  "code": "sfd-epargne-service `SchemasComptablesSysteme#completerInteretsProduit`, `SchemaRolesMigrateur#migrer` ; tests `SchemasComptablesSystemeRoleSeedTest#nouveauProduitPrendLaChargeDeSonType_UEMOA_EPA_004`, `SchemaRolesMigrateurJpaTest#conversionSelonLeProduit_UEMOA_EPA_004`",
+  "date": "2026-12-25",
+  "note": "Nouveau produit : charge d'intérêts de son type ; compte donné par la norme, aucun repli"
+ },
+ {
+  "id": "IMP-UEMOA-1009",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "epargne",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 65,
+  "regles": [
+   "UEMOA-EPA-007",
+   "UEMOA-CPT-024",
+   "DEC-UEMOA-EPA-001"
+  ],
+  "ticket": "EDIP-365",
+  "code": "sfd-epargne-service `SchemasComptablesSysteme#resoudreCompte` ; tests `SchemasComptablesSystemeRoleSeedTest#seedInteretsDat_UEMOA_EPA_007`, `EpargneDemoDataLoaderPaysTest#comptesDatDemoSelonLaDuree_UEMOA_EPA_007`",
+  "date": "2026-12-25",
+  "note": "Intérêts de DAT en charge des dépôts à terme ; DAT de démo sur le sous-compte de leur durée"
  },
  {
   "id": "UEMOA-LBC-001",
@@ -17557,7 +17691,7 @@
   "date_question": "2026-12-12"
  },
  {
-  "id": "IMP-UEMOA-1050",
+  "id": "IMP-UEMOA-1054",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17575,7 +17709,7 @@
   "note": "Rapport annuel (JSON, PDF, CSV) ; l'échéance et les rubriques « à compléter hors EDIP » sont testées"
  },
  {
-  "id": "IMP-UEMOA-1051",
+  "id": "IMP-UEMOA-1055",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17591,7 +17725,7 @@
   "note": "Les listes du lot sanctions se brancheront sur le port"
  },
  {
-  "id": "IMP-UEMOA-1052",
+  "id": "IMP-UEMOA-1056",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17607,7 +17741,7 @@
   "note": "Lignes CI-C01 à CI-C06 ; échec du module = ligne non renseignée"
  },
  {
-  "id": "IMP-UEMOA-1053",
+  "id": "IMP-UEMOA-1057",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17623,7 +17757,7 @@
   "note": "Aucun écran ni champ de conformité dans le module Client"
  },
  {
-  "id": "IMP-UEMOA-1054",
+  "id": "IMP-UEMOA-1058",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17639,7 +17773,7 @@
   "note": "Écrans /conformite/rapports et /conformite/indicateurs ; bloc « Points à confirmer » reprenant Q-UEMOA-LBC-001 à 005"
  },
  {
-  "id": "IMP-UEMOA-1055",
+  "id": "IMP-UEMOA-1059",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17655,7 +17789,7 @@
   "note": "Périmètre : agence de l'employé auteur ou assigné ; inerte tant que les habilitations de rapport du module ne sont pas créées"
  },
  {
-  "id": "IMP-UEMOA-1056",
+  "id": "IMP-UEMOA-1060",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17747,7 +17881,7 @@
   ]
  },
  {
-  "id": "IMP-UEMOA-1060",
+  "id": "IMP-UEMOA-1064",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17763,7 +17897,7 @@
   "note": "Une permission pour rédiger et transmettre ; circuit ConformiteDeclarationValidationProcess optionnel"
  },
  {
-  "id": "IMP-UEMOA-1061",
+  "id": "IMP-UEMOA-1065",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17779,7 +17913,7 @@
   "note": "INTERNE filtrée des listes et 403 pour l'administrateur sans rôle de liste"
  },
  {
-  "id": "IMP-UEMOA-1062",
+  "id": "IMP-UEMOA-1066",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17795,7 +17929,7 @@
   "note": "Le proposeur ne valide pas sa proposition"
  },
  {
-  "id": "IMP-UEMOA-1063",
+  "id": "IMP-UEMOA-1067",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17811,7 +17945,7 @@
   "note": "CONFORMITE_DECLARATION_VALIDATION et CONFORMITE_DOSSIER_INSTRUCTION créés inactifs"
  },
  {
-  "id": "IMP-UEMOA-1064",
+  "id": "IMP-UEMOA-1068",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17827,7 +17961,7 @@
   "note": "Transfert : alertes et seuils de conformité, rapport REP_TRF_005 et compteur du tableau de bord retirés (EDIP-875) ; écrans Angular retirés (EDIP-876)"
  },
  {
-  "id": "IMP-UEMOA-1065",
+  "id": "IMP-UEMOA-1069",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17844,7 +17978,7 @@
   "note": "Aucun seuil en pourcentage ; la vérification au registre officiel (UEMOA-LBC-018) reste à la charge de l'agent : EDIP en garde le statut et la date"
  },
  {
-  "id": "IMP-UEMOA-1066",
+  "id": "IMP-UEMOA-1070",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17861,7 +17995,7 @@
   "note": "Circuit Workflow d'acceptation non créé (chemin direct seul)"
  },
  {
-  "id": "IMP-UEMOA-1067",
+  "id": "IMP-UEMOA-1071",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17877,7 +18011,7 @@
   "note": "Valeurs de la grille et liste des pays à haut risque (KP, IR, MM) proposées, à valider par la Conformité. Le niveau calculé n'alimente pas encore la date de revue KYC (EDIP-881) ni le recalcul sur événement (EDIP-882)"
  },
  {
-  "id": "IMP-UEMOA-1068",
+  "id": "IMP-UEMOA-1072",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17893,7 +18027,7 @@
   "note": "Les appelants du signal « nouveau produit » (Épargne, Crédit) sont branchés par EDIP-947 (ligne ci-dessous) ; point d'entrée POST /integration/clients/revue-kyc/evenement"
  },
  {
-  "id": "IMP-UEMOA-1069",
+  "id": "IMP-UEMOA-1073",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17909,7 +18043,7 @@
   "note": "Aucun blocage automatique des opérations d'un client « en cours de clôture » : décision à confirmer par métier"
  },
  {
-  "id": "IMP-UEMOA-1070",
+  "id": "IMP-UEMOA-1074",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17925,7 +18059,7 @@
   "note": "Le signal ne bloque jamais l'ouverture du compte ou l'octroi du crédit (module Client absent, sans licence ou lent : opération réussie, avertissement au journal) ; le crédit signale au premier décaissement seulement (décision à ne pas changer sans Pierre)"
  },
  {
-  "id": "IMP-UEMOA-1071",
+  "id": "IMP-UEMOA-1075",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -18362,7 +18496,7 @@
   ]
  },
  {
-  "id": "IMP-UEMOA-1100",
+  "id": "IMP-UEMOA-1104",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "parts-sociales",
@@ -18942,7 +19076,7 @@
   "date_question": "2026-12-15"
  },
  {
-  "id": "IMP-UEMOA-1134",
+  "id": "IMP-UEMOA-1138",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -18958,7 +19092,7 @@
   "note": "lignes I11_GRP_BENEF, I11_RECOUV_REALISES, I11_RECOUV_ATTENDUS = REPLI(calcul Crédit, saisie)"
  },
  {
-  "id": "IMP-UEMOA-1135",
+  "id": "IMP-UEMOA-1139",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -18974,7 +19108,7 @@
   "note": "garanties données en saisie complémentaire"
  },
  {
-  "id": "IMP-UEMOA-1136",
+  "id": "IMP-UEMOA-1140",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -18990,7 +19124,7 @@
   "note": "I11_AUTRES_OPS = transferts/change calculés + REPLI(mobile money, saisie) + assurance saisie"
  },
  {
-  "id": "IMP-UEMOA-1137",
+  "id": "IMP-UEMOA-1141",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -19319,7 +19453,7 @@
   "date_question": "2026-12-14"
  },
  {
-  "id": "IMP-UEMOA-1153",
+  "id": "IMP-UEMOA-1157",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -19335,7 +19469,7 @@
   "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
  },
  {
-  "id": "IMP-UEMOA-1154",
+  "id": "IMP-UEMOA-1158",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -19351,7 +19485,7 @@
   "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
  },
  {
-  "id": "IMP-UEMOA-1155",
+  "id": "IMP-UEMOA-1159",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -19366,7 +19500,7 @@
   "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
  },
  {
-  "id": "IMP-UEMOA-1156",
+  "id": "IMP-UEMOA-1160",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -19381,7 +19515,7 @@
   "note": "Écran de saisie des seuils et bandeau d'alerte (simulateur, demande, produit, restructuration, consolidation)"
  },
  {
-  "id": "IMP-UEMOA-1157",
+  "id": "IMP-UEMOA-1161",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",

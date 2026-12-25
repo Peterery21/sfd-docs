@@ -44,3 +44,22 @@ Bilan confiance : HAUTE=16, MOYENNE=1, BASSE=0.
 - Retrait anticipé de DAT (pénalité, compte de produit) : NON TROUVÉ.
 - RCSFD version développée non lue (voir comptabilite.md).
 - Garantie des dépôts : modalités du système (fonds, cotisations) NON TROUVÉ.
+
+## Décisions produit (instructions EDIP)
+
+| id | décision | règles liées | ticket | date | statut |
+|----|----|----|----|----|----|
+| DEC-UEMOA-EPA-001 | Décision de Pierre du 08/12/2026 : DAT et dépôt de garantie sur le sous-compte de la durée du dépôt (25211 à 25216, 25451 à 25456) ; charge d'intérêts selon le produit : 602511 compte ordinaire, 602512 livret ordinaire, 60252 DAT, 60253 épargne à régime spécial (dont épargne planifiée), 60254 dépôt de garantie. Le paramétrage déjà saisi et les écritures passées ne changent pas. | UEMOA-EPA-004, UEMOA-EPA-007, UEMOA-CPT-002, UEMOA-CPT-024 | EDIP-365 | 2026-12-08 | en vigueur |
+
+## Questions ouvertes (suivi)
+
+| id | question | règles liées | qui tranche | statut | date |
+|----|----|----|----|----|----|
+| Q-UEMOA-EPA-001 | Intérêts versés sur une tontine (dépôts en 2551) : charge 60255 « autres dépôts », ou compte ordinaire 602511 utilisé aujourd'hui faute de sous-compte prévu par la décision du 08/12/2026 ? | UEMOA-EPA-004, UEMOA-CPT-024 | utilisateur | ouverte | 2026-12-25 |
+
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| UEMOA-EPA-004, UEMOA-CPT-002, UEMOA-CPT-024, DEC-UEMOA-EPA-001 | EDIP-365 | sfd-epargne-service `SchemasComptablesSysteme#completerInteretsProduit`, `SchemaRolesMigrateur#migrer` ; tests `SchemasComptablesSystemeRoleSeedTest#nouveauProduitPrendLaChargeDeSonType_UEMOA_EPA_004`, `SchemaRolesMigrateurJpaTest#conversionSelonLeProduit_UEMOA_EPA_004` | 2026-12-25 | Nouveau produit : charge d'intérêts de son type ; compte donné par la norme, aucun repli |
+| UEMOA-EPA-007, UEMOA-CPT-024, DEC-UEMOA-EPA-001 | EDIP-365 | sfd-epargne-service `SchemasComptablesSysteme#resoudreCompte` ; tests `SchemasComptablesSystemeRoleSeedTest#seedInteretsDat_UEMOA_EPA_007`, `EpargneDemoDataLoaderPaysTest#comptesDatDemoSelonLaDuree_UEMOA_EPA_007` | 2026-12-25 | Intérêts de DAT en charge des dépôts à terme ; DAT de démo sur le sous-compte de leur durée |
