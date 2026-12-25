@@ -19,6 +19,12 @@ Sources lues : communiqué OHADA 28/12/2022 ; Guide d'application SYCEBNL (ohada
 | OHADA-EBN-012 | La comptabilité d'une EBNL est tenue selon le droit comptable OHADA général pour les règles de tenue (partie double, livres, pièces) ; la conservation de 10 ans de l'AUDCIF art. 24 n'a pas été retrouvée dans le guide : à vérifier dans l'Acte SYCEBNL. | Guide SYCEBNL (silencieux) ; AUDCIF art. 24 | https://www.vie-publique.sn/documents/11026/acte-uniforme-droit-comptable-information-financiere-ohada-2017 | BASSE | ◐ |
 | OHADA-EBN-013 | Le SYCEBNL prévoit aussi un système minimal de trésorerie pour les petites entités (source secondaire de presse non relue). | Recherche web (synthèse), non vérifié | https://www.ohada.com/actualite/6569/acte-uniforme-relatif-au-systeme-comptable-des-entites-a-but-non-lucratif-sycebnl.html | BASSE | ✔ |
 
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| OHADA-EBN-001 (voir note) | EDIP-1198 | sfd-commun-service AccountingNormMatrix#resolveNorme ; sfd-comptabilite-service InitialisationSycebnlTest | 2026-12-25 | Installation d'une association en zones UEMOA et CEMAC : norme SYCEBNL, sans l'extension de microfinance ; zone RDC refusée |
+
 ## Choix de produit (hors réglementation)
 
 - Activer un jeu de comptes SYCEBNL séparé du jeu SYSCOHADA par type d'entité ; mapping par rôle (fonds affectés, dotations, cotisations) : conception produit.
