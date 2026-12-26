@@ -36,6 +36,18 @@ Bilan confiance : HAUTE=15, MOYENNE=1, BASSE=0.
 - Clôture annuelle : étapes (inventaires, régularisations, affectation) sont réglementaires dans le fond mais la séquence logicielle est un choix produit.
 - Périodicité des arrêtés intermédiaires internes (hors décadaire/mensuel/trimestriel requis) : décision du SFD.
 
+## Décisions produit (instructions EDIP)
+
+| id | décision | règles liées | ticket | date | statut |
+|----|----|----|----|----|----|
+| DEC-UEMOA-CLO-001 | Norme RCSFD (UEMOA) : à la clôture de l'exercice, les comptes de bilan repris en à-nouveaux sont ceux des classes 1 à 5 et les comptes de gestion soldés au résultat ceux des classes 6 (charges) et 7 (produits) ; les classes 0 et 9 (hors bilan) ne sont ni reprises ni soldées. Le partage est lu dans le `metadata.yml` de la norme, plus codé en dur ; résultat et à-nouveaux identiques à ceux d'avant. Un exercice déjà clôturé n'est pas réécrit. |  | EDIP-292 | 2026-12-26 | en vigueur |
+
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| (aucune règle, voir DEC-UEMOA-CLO-001) | EDIP-292 | sfd-comptabilite-service `ClassesComptablesNorme#partage`, `ClotureServiceImpl#calculerResultatExercice`, `#calculerANouveaux`, pièce RES (détermination du résultat), `LigneEcritureRepository#findResultatAnterieurAgence` ; clés `classesBilan`, `classesGestion`, `classesProduits`, `compteSoldeGestion` du `metadata.yml` de la norme ; tests `ClotureServiceTest#edip292_rcsfdInchange`, `#edip292_rcsfdPieceInchangee`, `ClassesComptablesNormeTest#rcsfd` | 2026-12-26 | Pas de texte lu qui impose le partage ; constat de ce que fait EDIP pour le RCSFD. |
+
 ## Lacunes / à confirmer
 
 - Instruction n°020-12-2010 (annexe des indicateurs), n°018-12-2010 (rapport annuel), n°001-02-2018 (états financiers) : contenu détaillé non lu.

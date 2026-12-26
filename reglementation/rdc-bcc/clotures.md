@@ -22,6 +22,18 @@ Zone : RDC (BCC) · Thème : exercice, clôtures, états à transmettre, résult
 - Ordre des écritures de clôture (régularisation d'intérêts courus, dotations, transfert au compte de résultat) : silence des textes lus.
 - Verrouillage des périodes, contrôles de pré-clôture : conception ERP.
 
+## Décisions produit (instructions EDIP)
+
+| id | décision | règles liées | ticket | date | statut |
+|----|----|----|----|----|----|
+| DEC-RDC-CLO-001 | Normes PCCI et GCEC (RDC) et norme personnalisée : le schéma de clôture des classes de gestion n'est pas trouvé dans les textes lus ; EDIP applique un défaut explicite : classes 1 à 5 reprises en à-nouveaux, classes 6 (charges) et 7 (produits) soldées au résultat, sans compte intermédiaire. Le SYSCOHADA appliqué en RDC suit DEC-OHADA-CLO-001. |  | EDIP-292 | 2026-12-26 | en vigueur |
+
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| (aucune règle, voir DEC-RDC-CLO-001) | EDIP-292 | sfd-comptabilite-service `ClassesComptablesNorme#partage`, `ClotureServiceImpl#calculerResultatExercice`, `#calculerANouveaux`, pièce RES (détermination du résultat), `LigneEcritureRepository#findResultatAnterieurAgence` ; clés `classesBilan`, `classesGestion`, `classesProduits`, `compteSoldeGestion` du `metadata.yml` de la norme ; tests `ClotureServiceTest#edip292_customDefautExplicite`, `ClassesComptablesNormeTest#defauts` | 2026-12-26 | Silence du texte (voir Lacunes) ; défaut modifiable dans le `metadata.yml` de la norme. |
+
 ## Lacunes / à confirmer
 
 - NON TROUVÉ : schéma de clôture des comptes de gestion (classes 6/7) vers 87 puis 130 / 131 ; règles de reports à nouveau.

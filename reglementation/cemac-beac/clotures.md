@@ -25,6 +25,24 @@
 - Fréquence des clôtures journalière, mensuelle, annuelle du produit, verrous de période et calendrier des périodes comptables : le PCEMF n'impose pas de calendrier précis. Exercice civil = 1er janv. – 31 déc. : NON TROUVÉ dans les textes lus (le PCEMF parle de « comparaison de deux exercices » sans définir sa durée).
 - Réalisation automatique des écritures de régularisation (extourne au 1er jour) : conforme à CLO-006 mais choix d'implémentation.
 
+## Décisions produit (instructions EDIP)
+
+| id | décision | règles liées | ticket | date | statut |
+|----|----|----|----|----|----|
+| DEC-CEMAC-CLO-001 | Norme COBAC (CEMAC) : la pièce de détermination du résultat solde les classes 6 et 7 vers un compte de classe 8, le 87 « Résultat net avant certification » (clé `compteSoldeGestion`), puis reprend la classe 8 pour le transfert au compte de résultat 13 ; les classes 1 à 5 sont reprises en à-nouveaux. Le choix du compte 87 comme compte intermédiaire est marqué A_CONFIRMER dans le `metadata.yml` de la norme. | CEMAC-CLO-009 | EDIP-292 | 2026-12-26 | en vigueur |
+
+## Questions ouvertes (suivi)
+
+| id | question | règles liées | qui tranche | statut | date |
+|----|----|----|----|----|----|
+| Q-CEMAC-CLO-001 | Le compte 87 est-il bien le compte de classe 8 à traverser avant le transfert au résultat 131/132 à la clôture d'un établissement COBAC, et la lecture de CEMAC-CLO-009 (classes 6 et 7 soldées vers la classe 8 puis le résultat en 13) est-elle celle attendue par un comptable ? | CEMAC-CLO-009 | utilisateur | ouverte | 2026-12-26 |
+
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| CEMAC-CLO-009, DEC-CEMAC-CLO-001 | EDIP-292 | sfd-comptabilite-service `ClassesComptablesNorme#partage`, `ClotureServiceImpl#calculerResultatExercice`, `#calculerANouveaux`, pièce RES (détermination du résultat), `LigneEcritureRepository#findResultatAnterieurAgence` ; clés `classesBilan`, `classesGestion`, `classesProduits`, `compteSoldeGestion` du `metadata.yml` de la norme ; tests `ClotureServiceTest#edip292_cobacPasseParLaClasse8`, `ClassesComptablesNormeTest#cobac` | 2026-12-26 | Tant que Q-CEMAC-CLO-001 est ouverte, le compte intermédiaire reste le 87. |
+
 ## Lacunes / à confirmer
 
 - Instruction COBAC sur la publication des comptes et sur les délais de transmission des états (mensuel, trimestriel, annuel) : NON TROUVÉE.

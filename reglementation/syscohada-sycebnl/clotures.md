@@ -24,6 +24,18 @@ Zone : OHADA | Thème : clôtures | Rédigé le 2026-10-13 | Rédacteur : agent 
 - Écran/assistant de clôture mensuelle ou journalière : non imposé par l'AUDCIF (qui impose seulement une récapitulation au plus mensuelle, validation ≤ 1 mois et clôture informatique ≥ trimestrielle).
 - Modèle d'états financiers (tracés) : fixé par le SYSCOHADA (art. 25) ; non reproduit ici.
 
+## Décisions produit (instructions EDIP)
+
+| id | décision | règles liées | ticket | date | statut |
+|----|----|----|----|----|----|
+| DEC-OHADA-CLO-001 | SYSCOHADA et SYCEBNL (UEMOA, CEMAC, RDC) : à la clôture de l'exercice, les comptes de gestion soldés au résultat sont ceux des classes 6 à 8 (la classe 8, autres charges et produits HAO, est soldée avec les classes 6 et 7) ; les classes 1 à 5 sont reprises en à-nouveaux ; les classes 0 et 9 ne le sont pas. Le résultat net reste produits moins charges. | OHADA-CPT-023, OHADA-CPT-050 | EDIP-292 | 2026-12-26 | en vigueur |
+
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| OHADA-CPT-023, OHADA-CPT-050, DEC-OHADA-CLO-001 | EDIP-292 | sfd-comptabilite-service `ClassesComptablesNorme#partage`, `ClotureServiceImpl#calculerResultatExercice`, `#calculerANouveaux`, pièce RES (détermination du résultat), `LigneEcritureRepository#findResultatAnterieurAgence` ; clés `classesBilan`, `classesGestion`, `classesProduits`, `compteSoldeGestion` du `metadata.yml` de la norme ; tests `ClotureServiceTest#edip292_syscohadaClasse8DansLeResultat`, `#edip292_syscohadaResultatEtANouveaux`, `ClassesComptablesNormeTest#syscohadaEtSycebnl` | 2026-12-26 | Le texte lu décrit les classes ; le choix de les solder toutes au résultat est celui d'EDIP. |
+
 ## Lacunes / à confirmer
 
 - Tracés (modèles) du Bilan, Compte de résultat, TAFIRE/flux, Notes annexes : dans l'annexe PCG, non lus.
