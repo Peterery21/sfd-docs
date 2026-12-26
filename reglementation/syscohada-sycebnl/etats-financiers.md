@@ -597,6 +597,12 @@ Classes : 1 ressources durables (10 dotation, 11 réserves, 12 report à nouveau
 
 Conséquence produit : SFD → paquets UEMOA/CEMAC/RDC existants ; entreprises → `SYSN-*` ; associations/ONG/projets → `EBNL-*` selon l'option système normal / SMT. L'existant `uemoa-bceao-sycebnl.yml` applique le SYCEBNL à des « IMF à but non lucratif » : voir d).
 
+## Implémentation dans EDIP
+
+| règles | ticket | code | date | note |
+|----|----|----|----|----|
+| OHADA-ETF-116 (voir note) | EDIP-1201 | sfd-reporting-service EBNL-P-TER.yml, OhadaFluxEtReconciliationTest | 2026-12-26 | Tableau emplois-ressources lu en mouvements de la période, dettes 401, 42, 43, 44, 481 et 4813 retraitées ; fonds des bailleurs comptés une seule fois ; compte 24 sauf 245 et 2495 |
+
 ## Questions ouvertes (suivi)
 
 | id | question | règles liées | qui tranche | statut | date |

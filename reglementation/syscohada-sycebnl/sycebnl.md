@@ -24,6 +24,15 @@ Sources lues : communiqué OHADA 28/12/2022 ; Guide d'application SYCEBNL (ohada
 | règles | ticket | code | date | note |
 |----|----|----|----|----|
 | OHADA-EBN-001 (voir note) | EDIP-1198 | sfd-commun-service AccountingNormMatrix#resolveNorme ; sfd-comptabilite-service InitialisationSycebnlTest | 2026-12-25 | Installation d'une association en zones UEMOA et CEMAC : norme SYCEBNL, sans l'extension de microfinance ; zone RDC refusée |
+| OHADA-EBN-001, OHADA-EBN-005, OHADA-EBN-006, OHADA-EBN-007, OHADA-EBN-008, OHADA-EBN-009, OHADA-EBN-010, OHADA-EBN-011 | EDIP-1201 | sfd-demo-data DemoEcrituresAssociation (demo-association.yml) et DemoEcrituresAssociationTest ; sfd-comptabilite-service ComptabiliteDemoAssociationTest ; sfd-angular etats-ebnl.spec.ts | 2026-12-26 | Démonstration d'une association : écritures équilibrées aux comptes du plan SYCEBNL seulement, 15 états EBNL recoupés avec la balance. 1041, 1417, 4731 et 7925 du guide tenus au compte à 3 chiffres du plan EDIP ; 1049 absent du plan : reprise de la dotation consomptible non semée |
+
+## Questions ouvertes (suivi)
+
+| id | question | règles liées | qui tranche | statut | date |
+|----|----|----|----|----|----|
+| Q-OHADA-EBN-001 | Tableau des flux de trésorerie des associations (EBNL-A-TFT) : sur quelle ligne porter les fonds affectés reçus (compte 16) et la variation des fournisseurs d'investissement (compte 481) ? Le modèle ne les cite pas ; la trésorerie calculée (ZG) diffère alors du bilan (5 000 000 sur la démonstration : 4 000 000 de fonds affectés, 1 000 000 de dette sur immobilisation). | OHADA-EBN-008 | texte à lire (annexe du SYCEBNL, p. 343 à 348) | ouverte | 2026-12-26 |
+| Q-OHADA-EBN-002 | Association qui administre aussi un projet de développement : la quote-part de fonds d'administration (702) n'a pas de ligne au compte de résultat des associations (EBNL-A-RESULTAT). Les états consolidés doivent-ils la reprendre ? EDIP tient le projet dans sa propre agence, avec ses états EBNL-P. | OHADA-EBN-009 | texte à lire (annexe du SYCEBNL) | ouverte | 2026-12-26 |
+| Q-OHADA-EBN-003 | Bilan actif des projets (EBNL-P-BILAN-ACTIF) : les amortissements 281 à 283 sont déduits, pas ceux du matériel (284). Un projet amortit-il ses immobilisations ? Au bilan des associations, les dépréciations 2919, 2939 et 2949 sont déduites sur deux lignes à la fois. | OHADA-EBN-011 | texte à lire (annexe du SYCEBNL, p. 397 à 432) | ouverte | 2026-12-26 |
 
 ## Choix de produit (hors réglementation)
 
