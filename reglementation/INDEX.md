@@ -10,8 +10,8 @@
 | UEMOA-BCEAO — `RCS_SFD` | [uemoa-bceao/](uemoa-bceao/README.md) | 166 | 138 / 25 / 3 | 94 / 52 / 0 / 20 | 41 | 7 | 40 | traité, vérifié |
 | CEMAC-BEAC — `COBAC (PCEMF)` | [cemac-beac/](cemac-beac/README.md) | 199 | 171 / 23 / 5 | 25 / 117 / 1 / 56 | 1 | 1 | 5 | traité, vérifié |
 | RDC-BCC — `PCCI (GCEC non utilisé SFD)` | [rdc-bcc/](rdc-bcc/README.md) | 173 | 84 / 83 / 6 | 70 / 51 / 7 / 45 | 1 | 2 | 3 | traité, vérifié |
-| OHADA — `SYSCOHADA / SYCEBNL (entités non SFD)` | [syscohada-sycebnl/](syscohada-sycebnl/README.md) | 146 | 88 / 53 / 5 | 45 / 63 / 1 / 37 | 1 | 1 | 2 | traité, vérifié (SYCEBNL : plan complet non lu) |
-| **Total** | | **684** | 481 / 184 / 19 | **234 / 283 / 9 / 158** | 44 | 11 | 50 | |
+| OHADA — `SYSCOHADA / SYCEBNL (entités non SFD)` | [syscohada-sycebnl/](syscohada-sycebnl/README.md) | 147 | 89 / 53 / 5 | 45 / 63 / 1 / 38 | 1 | 1 | 2 | traité, vérifié (SYCEBNL : plan complet non lu) |
+| **Total** | | **685** | 482 / 184 / 19 | **234 / 283 / 9 / 159** | 44 | 11 | 50 | |
 <!-- stats:fin -->
 
 CUSTOM (wizard) : sans réglementation propre, voir lacunes. Chiffres de vérification : `?` = pas encore passé par une vérification indépendante (dont les règles de reporting et d'états financiers indexées le 2026-12-10, absentes de l'index jusque-là).
