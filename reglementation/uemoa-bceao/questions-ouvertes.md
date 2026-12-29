@@ -52,6 +52,8 @@ Conclusion Q5 : le RCSFD n'impose aucune sous-classe pour la tontine ni l'éparg
 
 Suivi : Q-UEMOA-EPA-001 (epargne.md). Aucun texte relu ne désigne le compte de la caution déposée par un agent collecteur. EDIP n'en propose aucun : le compte est paramétré sur l'agent ou le produit tontine, sinon le dépôt est refusé (DEC-UEMOA-EPA-001, décisions de Pierre du 29/12/2026).
 
+Suivi : Q-UEMOA-EPA-002 (epargne.md, D7). Un manquant de remise réduit le plafond de caution sans fin : il reste compté tant qu'aucune régularisation n'est définie. Définir la régularisation (D7) ; aucune retenue automatique de caution ni effet comptable à ce jour. À trancher par Pierre.
+
 ## Questions annexes du référentiel interne (réponses sourcées)
 
 - **Q2 — compte de caisse de la session** : le RCSFD ne connaît qu'un compte 101/1011 « Billets et monnaies ». Les SFD peuvent subdiviser les comptes généraux (Instr. 026-02-2009 art. 3), et la codification des comptes auxiliaires est libre à condition que leur solde corresponde au compte du plan (art. 6) : un compte de caisse par session/caisse est donc un sous-compte ou un auxiliaire de 101. (UEMOA-CPT-002, -004, -011)
