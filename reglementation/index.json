@@ -13828,13 +13828,22 @@
   "remplace": [],
   "abrogee_par": "",
   "decisions": [
-   "DEC-UEMOA-EPA-001"
+   "DEC-UEMOA-EPA-001",
+   "DEC-UEMOA-EPA-002"
+  ],
+  "questions": [
+   "Q-UEMOA-EPA-002"
   ],
   "implemente_par": [
    {
     "ticket": "EDIP-365",
     "code": "sfd-epargne-service `SchemasComptablesSysteme#completerInteretsProduit`, `SchemaRolesMigrateur#migrer` ; tests `SchemasComptablesSystemeRoleSeedTest#nouveauProduitPrendLaChargeDeSonType_UEMOA_EPA_004`, `SchemaRolesMigrateurJpaTest#conversionSelonLeProduit_UEMOA_EPA_004`",
     "date": "2026-12-25"
+   },
+   {
+    "ticket": "EDIP-1278",
+    "code": "sfd-epargne-service SchemaComptableSysteme (FONDS_CONFIES_COLLECTEUR, CAUTION_COLLECTEUR_DEPOT, CAUTION_COLLECTEUR_RESTITUTION, 7 référentiels) ; YamlSchemaComptableLoaderTest",
+    "date": "2026-12-29"
    }
   ]
  },
@@ -13854,7 +13863,13 @@
   "note_verif": "Instr. 026-02-2009 art. 4 exact [REC p.70] (« autorisation préalable de la BCEAO »).",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "decisions": [
+   "DEC-UEMOA-EPA-002"
+  ],
+  "questions": [
+   "Q-UEMOA-EPA-002"
+  ]
  },
  {
   "id": "UEMOA-CPT-004",
@@ -13872,7 +13887,10 @@
   "note_verif": "Instr. 026-02-2009 art. 5-6 exacts [REC p.70].",
   "corrige_apres_verif": false,
   "remplace": [],
-  "abrogee_par": ""
+  "abrogee_par": "",
+  "decisions": [
+   "DEC-UEMOA-EPA-002"
+  ]
  },
  {
   "id": "UEMOA-CPT-005",
@@ -16537,7 +16555,7 @@
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/epargne.md",
   "ligne": 52,
-  "date": "2026-12-29",
+  "date": "2026-12-25",
   "type": "decision",
   "theme": "epargne",
   "texte": "Décision de Pierre du 08/12/2026 : DAT et dépôt de garantie sur le sous-compte de la durée du dépôt (25211 à 25216, 25451 à 25456) ; charge d'intérêts selon le produit : 602511 compte ordinaire, 602512 livret ordinaire, 60252 DAT, 60253 épargne à régime spécial (dont épargne planifiée), 60254 dépôt de garantie. Le paramétrage déjà saisi et les écritures passées ne changent pas.",
@@ -16564,11 +16582,64 @@
   ]
  },
  {
+  "id": "DEC-UEMOA-EPA-002",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 53,
+  "date": "2026-12-30",
+  "type": "decision",
+  "theme": "epargne",
+  "texte": "Agent collecteur, caution et fonds confiés (EDIP-1278 L4), décisions de Pierre du 29/12/2026 : D1 la caution est encaissée en caisse ; D2 son compte est paramétré (agent, sinon produit tontine des collectes de l'agent, sinon refus), sans aucun compte de repli ; D3 la caution relève la limite de retrait terrain, diminuée des manquants non régularisés ; D4 si les retraits dépassent collecte et fonds, le solde est « À recevoir » et le caissier rembourse l'agent à la remise ; D5 le retrait terrain porte les mêmes frais que le retrait au guichet ; D6 les fonds confiés sont remis par le caissier, cumulables, rendus en totalité à la remise ; D7 la caution est rendue seulement à la clôture de l'agent après remise soldée, une retenue sur manquant restant une décision. Le RCSFD ne dit rien de la caution d'un agent collecteur : choix du compte en Q-UEMOA-EPA-002.",
+  "regles": [
+   "UEMOA-CPT-002",
+   "UEMOA-CPT-003",
+   "UEMOA-CPT-004"
+  ],
+  "ticket": "EDIP-1278",
+  "date_decision": "2026-12-29",
+  "statut_decision": "en vigueur",
+  "questions": [
+   "Q-UEMOA-EPA-002"
+  ],
+  "implemente_par": [
+   {
+    "ticket": "EDIP-1278",
+    "code": "sfd-epargne-service FondsCautionAgentService#confierFonds, #deposerCaution, #restituerCaution, #resoudreCompteCaution, #rembourserAgent ; FondsCautionAgentServiceTest, FondsCautionAgentSecurityTest",
+    "date": "2026-12-29"
+   },
+   {
+    "ticket": "EDIP-1278",
+    "code": "sfd-epargne-service AgentCollecteur#especesDisponibles, #cautionPrise, #aRemettre, #cloturer ; RetraitTerrainAgentService#retirer ; AgentCollecteurEspecesTest, RetraitTerrainAgentServiceTest, RetraitTerrainConcurrenceJpaTest",
+    "date": "2026-12-29"
+   },
+   {
+    "ticket": "EDIP-1278",
+    "code": "sfd-epargne-service RemiseEspecesAgentService#remettre, #soldeDu ; RemiseEspecesAgentServiceTest",
+    "date": "2026-12-29"
+   },
+   {
+    "ticket": "EDIP-1278",
+    "code": "sfd-epargne-service OperationEpargneService#debiterRetraitTerrainMobile ; OperationEpargneRetraitTerrainTest#fraisRetraitGuichet_appliques",
+    "date": "2026-12-29"
+   },
+   {
+    "ticket": "EDIP-1278",
+    "code": "sfd-epargne-service SchemaComptableSysteme (FONDS_CONFIES_COLLECTEUR, CAUTION_COLLECTEUR_DEPOT, CAUTION_COLLECTEUR_RESTITUTION, 7 référentiels) ; YamlSchemaComptableLoaderTest",
+    "date": "2026-12-29"
+   },
+   {
+    "ticket": "EDIP-1278",
+    "code": "sfd-epargne-service AgentCollecteurServiceImpl#resilier, #syncFromMobile ; AgentCollecteurServiceImplTest",
+    "date": "2026-12-29"
+   }
+  ]
+ },
+ {
   "id": "Q-UEMOA-EPA-001",
   "zone": "UEMOA-BCEAO",
   "fichier": "uemoa-bceao/epargne.md",
-  "ligne": 58,
-  "date": "2026-12-29",
+  "ligne": 59,
+  "date": "2026-12-25",
   "type": "question",
   "theme": "epargne",
   "texte": "Intérêts versés sur une tontine (dépôts en 2551) : charge 60255 « autres dépôts », ou compte ordinaire 602511 utilisé aujourd'hui faute de sous-compte prévu par la décision du 08/12/2026 ?",
@@ -16581,12 +16652,37 @@
   "date_question": "2026-12-25"
  },
  {
-  "id": "IMP-UEMOA-1008",
+  "id": "Q-UEMOA-EPA-002",
+  "zone": "UEMOA-BCEAO",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 60,
+  "date": "2026-12-30",
+  "type": "question",
+  "theme": "epargne",
+  "texte": "Caution déposée par un agent collecteur : dans quel compte RCSFD la porter (dépôt de garantie reçu, compte de tiers ou sous-compte des dépôts) ? Aucun texte relu ne la traite ; EDIP ne propose aucun compte par défaut et refuse le dépôt tant que le compte n'est pas paramétré sur l'agent ou le produit tontine (DEC-UEMOA-EPA-002, D2). Si l'opération ne correspond à aucun compte du plan, l'autorisation de la BCEAO est requise (UEMOA-CPT-003).",
+  "regles": [
+   "UEMOA-CPT-002",
+   "UEMOA-CPT-003",
+   "DEC-UEMOA-EPA-002"
+  ],
+  "qui_tranche": "client (paramétrage de l'institution)",
+  "statut_question": "ouverte",
+  "date_question": "2026-12-29",
+  "implemente_par": [
+   {
+    "ticket": "EDIP-1278",
+    "code": "sfd-epargne-service SchemaComptableSysteme (FONDS_CONFIES_COLLECTEUR, CAUTION_COLLECTEUR_DEPOT, CAUTION_COLLECTEUR_RESTITUTION, 7 référentiels) ; YamlSchemaComptableLoaderTest",
+    "date": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "IMP-UEMOA-1010",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "epargne",
   "fichier": "uemoa-bceao/epargne.md",
-  "ligne": 64,
+  "ligne": 66,
   "regles": [
    "UEMOA-EPA-004",
    "UEMOA-CPT-002",
@@ -16599,12 +16695,12 @@
   "note": "Nouveau produit : charge d'intérêts de son type ; compte donné par la norme, aucun repli"
  },
  {
-  "id": "IMP-UEMOA-1009",
+  "id": "IMP-UEMOA-1011",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "epargne",
   "fichier": "uemoa-bceao/epargne.md",
-  "ligne": 65,
+  "ligne": 67,
   "regles": [
    "UEMOA-EPA-007",
    "UEMOA-CPT-024",
@@ -16614,6 +16710,98 @@
   "code": "sfd-epargne-service `SchemasComptablesSysteme#resoudreCompte` ; tests `SchemasComptablesSystemeRoleSeedTest#seedInteretsDat_UEMOA_EPA_007`, `EpargneDemoDataLoaderPaysTest#comptesDatDemoSelonLaDuree_UEMOA_EPA_007`",
   "date": "2026-12-25",
   "note": "Intérêts de DAT en charge des dépôts à terme ; DAT de démo sur le sous-compte de leur durée"
+ },
+ {
+  "id": "IMP-UEMOA-1012",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "epargne",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 68,
+  "regles": [
+   "DEC-UEMOA-EPA-002"
+  ],
+  "ticket": "EDIP-1278",
+  "code": "sfd-epargne-service FondsCautionAgentService#confierFonds, #deposerCaution, #restituerCaution, #resoudreCompteCaution, #rembourserAgent ; FondsCautionAgentServiceTest, FondsCautionAgentSecurityTest",
+  "date": "2026-12-29",
+  "note": "D1, D2, D6, D7 : journal mouvement_especes_agent, idempotent par référence sous verrou de l'agent ; manche épargne seule, la caisse publie la sienne (même correlationId)"
+ },
+ {
+  "id": "IMP-UEMOA-1013",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "epargne",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 69,
+  "regles": [
+   "DEC-UEMOA-EPA-002"
+  ],
+  "ticket": "EDIP-1278",
+  "code": "sfd-epargne-service AgentCollecteur#especesDisponibles, #cautionPrise, #aRemettre, #cloturer ; RetraitTerrainAgentService#retirer ; AgentCollecteurEspecesTest, RetraitTerrainAgentServiceTest, RetraitTerrainConcurrenceJpaTest",
+  "date": "2026-12-29",
+  "note": "D3 : limite = collecte nette + fonds + caution moins manquants non régularisés ; caution hors « À remettre »"
+ },
+ {
+  "id": "IMP-UEMOA-1014",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "epargne",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 70,
+  "regles": [
+   "DEC-UEMOA-EPA-002"
+  ],
+  "ticket": "EDIP-1278",
+  "code": "sfd-epargne-service RemiseEspecesAgentService#remettre, #soldeDu ; RemiseEspecesAgentServiceTest",
+  "date": "2026-12-29",
+  "note": "D4, D6 : remise solde collecte nette et fonds ; « À recevoir » remboursé à l'agent"
+ },
+ {
+  "id": "IMP-UEMOA-1015",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "epargne",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 71,
+  "regles": [
+   "DEC-UEMOA-EPA-002"
+  ],
+  "ticket": "EDIP-1278",
+  "code": "sfd-epargne-service OperationEpargneService#debiterRetraitTerrainMobile ; OperationEpargneRetraitTerrainTest#fraisRetraitGuichet_appliques",
+  "date": "2026-12-29",
+  "note": "D5 : frais du retrait au guichet appliqués au retrait terrain"
+ },
+ {
+  "id": "IMP-UEMOA-1016",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "epargne",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 72,
+  "regles": [
+   "DEC-UEMOA-EPA-002",
+   "UEMOA-CPT-002",
+   "Q-UEMOA-EPA-002"
+  ],
+  "ticket": "EDIP-1278",
+  "code": "sfd-epargne-service SchemaComptableSysteme (FONDS_CONFIES_COLLECTEUR, CAUTION_COLLECTEUR_DEPOT, CAUTION_COLLECTEUR_RESTITUTION, 7 référentiels) ; YamlSchemaComptableLoaderTest",
+  "date": "2026-12-29",
+  "note": "aucun compte fixe : compte collecteur ou compte de caution paramétré, sinon refus"
+ },
+ {
+  "id": "IMP-UEMOA-1017",
+  "type": "implementation",
+  "zone": "UEMOA-BCEAO",
+  "theme": "epargne",
+  "fichier": "uemoa-bceao/epargne.md",
+  "ligne": 73,
+  "regles": [
+   "DEC-UEMOA-EPA-002"
+  ],
+  "ticket": "EDIP-1278",
+  "code": "sfd-epargne-service AgentCollecteurServiceImpl#resilier, #syncFromMobile ; AgentCollecteurServiceImplTest",
+  "date": "2026-12-29",
+  "note": "clôture refusée tant que caution, fonds ou collecte nette ≠ 0"
  },
  {
   "id": "UEMOA-LBC-001",
@@ -17691,7 +17879,7 @@
   "date_question": "2026-12-12"
  },
  {
-  "id": "IMP-UEMOA-1054",
+  "id": "IMP-UEMOA-1062",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17709,7 +17897,7 @@
   "note": "Rapport annuel (JSON, PDF, CSV) ; l'échéance et les rubriques « à compléter hors EDIP » sont testées"
  },
  {
-  "id": "IMP-UEMOA-1055",
+  "id": "IMP-UEMOA-1063",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17725,7 +17913,7 @@
   "note": "Les listes du lot sanctions se brancheront sur le port"
  },
  {
-  "id": "IMP-UEMOA-1056",
+  "id": "IMP-UEMOA-1064",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17741,7 +17929,7 @@
   "note": "Lignes CI-C01 à CI-C06 ; échec du module = ligne non renseignée"
  },
  {
-  "id": "IMP-UEMOA-1057",
+  "id": "IMP-UEMOA-1065",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17757,7 +17945,7 @@
   "note": "Aucun écran ni champ de conformité dans le module Client"
  },
  {
-  "id": "IMP-UEMOA-1058",
+  "id": "IMP-UEMOA-1066",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17773,7 +17961,7 @@
   "note": "Écrans /conformite/rapports et /conformite/indicateurs ; bloc « Points à confirmer » reprenant Q-UEMOA-LBC-001 à 005"
  },
  {
-  "id": "IMP-UEMOA-1059",
+  "id": "IMP-UEMOA-1067",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17789,7 +17977,7 @@
   "note": "Périmètre : agence de l'employé auteur ou assigné ; inerte tant que les habilitations de rapport du module ne sont pas créées"
  },
  {
-  "id": "IMP-UEMOA-1060",
+  "id": "IMP-UEMOA-1068",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17881,7 +18069,7 @@
   ]
  },
  {
-  "id": "IMP-UEMOA-1064",
+  "id": "IMP-UEMOA-1072",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17897,7 +18085,7 @@
   "note": "Une permission pour rédiger et transmettre ; circuit ConformiteDeclarationValidationProcess optionnel"
  },
  {
-  "id": "IMP-UEMOA-1065",
+  "id": "IMP-UEMOA-1073",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17913,7 +18101,7 @@
   "note": "INTERNE filtrée des listes et 403 pour l'administrateur sans rôle de liste"
  },
  {
-  "id": "IMP-UEMOA-1066",
+  "id": "IMP-UEMOA-1074",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17929,7 +18117,7 @@
   "note": "Le proposeur ne valide pas sa proposition"
  },
  {
-  "id": "IMP-UEMOA-1067",
+  "id": "IMP-UEMOA-1075",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17945,7 +18133,7 @@
   "note": "CONFORMITE_DECLARATION_VALIDATION et CONFORMITE_DOSSIER_INSTRUCTION créés inactifs"
  },
  {
-  "id": "IMP-UEMOA-1068",
+  "id": "IMP-UEMOA-1076",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17961,7 +18149,7 @@
   "note": "Transfert : alertes et seuils de conformité, rapport REP_TRF_005 et compteur du tableau de bord retirés (EDIP-875) ; écrans Angular retirés (EDIP-876)"
  },
  {
-  "id": "IMP-UEMOA-1069",
+  "id": "IMP-UEMOA-1077",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17978,7 +18166,7 @@
   "note": "Aucun seuil en pourcentage ; la vérification au registre officiel (UEMOA-LBC-018) reste à la charge de l'agent : EDIP en garde le statut et la date"
  },
  {
-  "id": "IMP-UEMOA-1070",
+  "id": "IMP-UEMOA-1078",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -17995,7 +18183,7 @@
   "note": "Circuit Workflow d'acceptation non créé (chemin direct seul)"
  },
  {
-  "id": "IMP-UEMOA-1071",
+  "id": "IMP-UEMOA-1079",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -18011,7 +18199,7 @@
   "note": "Valeurs de la grille et liste des pays à haut risque (KP, IR, MM) proposées, à valider par la Conformité. Le niveau calculé n'alimente pas encore la date de revue KYC (EDIP-881) ni le recalcul sur événement (EDIP-882)"
  },
  {
-  "id": "IMP-UEMOA-1072",
+  "id": "IMP-UEMOA-1080",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -18027,7 +18215,7 @@
   "note": "Les appelants du signal « nouveau produit » (Épargne, Crédit) sont branchés par EDIP-947 (ligne ci-dessous) ; point d'entrée POST /integration/clients/revue-kyc/evenement"
  },
  {
-  "id": "IMP-UEMOA-1073",
+  "id": "IMP-UEMOA-1081",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -18043,7 +18231,7 @@
   "note": "Aucun blocage automatique des opérations d'un client « en cours de clôture » : décision à confirmer par métier"
  },
  {
-  "id": "IMP-UEMOA-1074",
+  "id": "IMP-UEMOA-1082",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -18059,7 +18247,7 @@
   "note": "Le signal ne bloque jamais l'ouverture du compte ou l'octroi du crédit (module Client absent, sans licence ou lent : opération réussie, avertissement au journal) ; le crédit signale au premier décaissement seulement (décision à ne pas changer sans Pierre)"
  },
  {
-  "id": "IMP-UEMOA-1075",
+  "id": "IMP-UEMOA-1083",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "lbc-ft",
@@ -18496,7 +18684,7 @@
   ]
  },
  {
-  "id": "IMP-UEMOA-1104",
+  "id": "IMP-UEMOA-1112",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "parts-sociales",
@@ -19076,7 +19264,7 @@
   "date_question": "2026-12-15"
  },
  {
-  "id": "IMP-UEMOA-1138",
+  "id": "IMP-UEMOA-1146",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -19092,7 +19280,7 @@
   "note": "lignes I11_GRP_BENEF, I11_RECOUV_REALISES, I11_RECOUV_ATTENDUS = REPLI(calcul Crédit, saisie)"
  },
  {
-  "id": "IMP-UEMOA-1139",
+  "id": "IMP-UEMOA-1147",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -19108,7 +19296,7 @@
   "note": "garanties données en saisie complémentaire"
  },
  {
-  "id": "IMP-UEMOA-1140",
+  "id": "IMP-UEMOA-1148",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -19124,7 +19312,7 @@
   "note": "I11_AUTRES_OPS = transferts/change calculés + REPLI(mobile money, saisie) + assurance saisie"
  },
  {
-  "id": "IMP-UEMOA-1141",
+  "id": "IMP-UEMOA-1149",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "reporting",
@@ -19453,7 +19641,7 @@
   "date_question": "2026-12-14"
  },
  {
-  "id": "IMP-UEMOA-1157",
+  "id": "IMP-UEMOA-1165",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -19469,7 +19657,7 @@
   "note": "Seuil 24 % IMF/EFC, 14 % banques ; blocage à l'approbation (message i18n TEG_USURAIRE citant seuil, date et texte), avertissement en simulation"
  },
  {
-  "id": "IMP-UEMOA-1158",
+  "id": "IMP-UEMOA-1166",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -19485,7 +19673,7 @@
   "note": "Référentiel daté : seuil en vigueur à la date de demande du dossier"
  },
  {
-  "id": "IMP-UEMOA-1159",
+  "id": "IMP-UEMOA-1167",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -19500,7 +19688,7 @@
   "note": "Méthodologie du TEG unique et documentée dans le code ; assiette selon UEMOA-USU-009 à confirmer"
  },
  {
-  "id": "IMP-UEMOA-1160",
+  "id": "IMP-UEMOA-1168",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
@@ -19515,7 +19703,7 @@
   "note": "Écran de saisie des seuils et bandeau d'alerte (simulateur, demande, produit, restructuration, consolidation)"
  },
  {
-  "id": "IMP-UEMOA-1161",
+  "id": "IMP-UEMOA-1169",
   "type": "implementation",
   "zone": "UEMOA-BCEAO",
   "theme": "taux-usure",
