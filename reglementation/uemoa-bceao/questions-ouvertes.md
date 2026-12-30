@@ -50,9 +50,9 @@ Conclusion Q5 : le RCSFD n'impose aucune sous-classe pour la tontine ni l'éparg
 
 ## Q7 — Compte de la caution de l'agent collecteur (EDIP-1278)
 
-Suivi : Q-UEMOA-EPA-001 (epargne.md). Aucun texte relu ne désigne le compte de la caution déposée par un agent collecteur. EDIP n'en propose aucun : le compte est paramétré sur l'agent ou le produit tontine, sinon le dépôt est refusé (DEC-UEMOA-EPA-001, décisions de Pierre du 29/12/2026).
+Suivi : Q-UEMOA-EPA-002 (epargne.md), tranchée par DEC-UEMOA-EPA-003 (décision de Pierre du 29/12/2026, EDIP-1278). Aucun texte relu ne désigne le compte de la caution déposée par un agent collecteur. EDIP n'en propose aucun : chaque institution choisit le compte avec son comptable (sur l'agent, sinon sur le produit tontine) et EDIP refuse la caution tant qu'il n'est pas choisi. Si l'opération ne correspond à aucun compte du plan, l'autorisation de la BCEAO reste requise (UEMOA-CPT-003).
 
-Suivi : Q-UEMOA-EPA-002 (epargne.md, D7). Un manquant de remise réduit le plafond de caution sans fin : il reste compté tant qu'aucune régularisation n'est définie. Définir la régularisation (D7) ; aucune retenue automatique de caution ni effet comptable à ce jour. À trancher par Pierre.
+Suivi : Q-UEMOA-EPA-003 (epargne.md), tranchée par DEC-UEMOA-EPA-003 (décision de Pierre du 29/12/2026, EDIP-1278 et EDIP-1297). Un manquant de remise est effacé par un remboursement à la caisse ou par une retenue sur la caution, décidée par une personne (un responsable), jamais automatique. Tant qu'il n'est pas régularisé, il réduit le plafond de caution.
 
 ## Questions annexes du référentiel interne (réponses sourcées)
 
