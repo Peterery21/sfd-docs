@@ -29,19 +29,22 @@
 
 | id | décision | règles liées | ticket | date | statut |
 |----|----|----|----|----|----|
-| DEC-CEMAC-CLO-001 | Norme COBAC (CEMAC) : la pièce de détermination du résultat solde les classes 6 et 7 vers un compte de classe 8, le 87 « Résultat net avant certification » (clé `compteSoldeGestion`), puis reprend la classe 8 pour le transfert au compte de résultat 13 ; les classes 1 à 5 sont reprises en à-nouveaux. Le choix du compte 87 comme compte intermédiaire est marqué A_CONFIRMER dans le `metadata.yml` de la norme. | CEMAC-CLO-009 | EDIP-292 | 2026-12-26 | en vigueur |
+| DEC-CEMAC-CLO-001 | Norme COBAC (CEMAC) : la pièce de détermination du résultat solde les classes 6 et 7 vers un compte de classe 8, le 87 « Résultat net avant certification » (clé `compteSoldeGestion`), puis reprend la classe 8 pour le transfert au compte de résultat 13 ; les classes 1 à 5 sont reprises en à-nouveaux. Le choix du compte 87 comme compte intermédiaire est marqué A_CONFIRMER dans le `metadata.yml` de la norme. | CEMAC-CLO-009 | EDIP-292 | 2026-12-26 | remplacée par DEC-CEMAC-CLO-002 |
+| DEC-CEMAC-CLO-002 | Norme COBAC (CEMAC) : à la clôture, la pièce de détermination du résultat solde les classes 6 à 8 directement au compte de résultat 13 (rôle RESULTAT_EXERCICE, 131000 ; le sort de la perte au regard du 132000 est ouvert, Q-CEMAC-CLO-002), sans compte intermédiaire de classe 8 (le compte 87 n'est pas utilisé). Décision de Pierre (utilisateur EDIP) du 27/12/2026, qui tranche Q-CEMAC-CLO-001 ; la clé `compteSoldeGestion` est retirée du `metadata.yml` de la norme. | CEMAC-CLO-009 | EDIP-1244 | 2026-12-27 | en vigueur |
 
 ## Questions ouvertes (suivi)
 
 | id | question | règles liées | qui tranche | statut | date |
 |----|----|----|----|----|----|
-| Q-CEMAC-CLO-001 | Le compte 87 est-il bien le compte de classe 8 à traverser avant le transfert au résultat 131/132 à la clôture d'un établissement COBAC, et la lecture de CEMAC-CLO-009 (classes 6 et 7 soldées vers la classe 8 puis le résultat en 13) est-elle celle attendue par un comptable ? | CEMAC-CLO-009 | utilisateur | ouverte | 2026-12-26 |
+| Q-CEMAC-CLO-001 | Le compte 87 est-il bien le compte de classe 8 à traverser avant le transfert au résultat 131/132 à la clôture d'un établissement COBAC, et la lecture de CEMAC-CLO-009 (classes 6 et 7 soldées vers la classe 8 puis le résultat en 13) est-elle celle attendue par un comptable ? | CEMAC-CLO-009 | utilisateur | tranchée → DEC-CEMAC-CLO-002 | 2026-12-26 |
+| Q-CEMAC-CLO-002 | À la clôture d'un établissement COBAC en perte, le résultat doit-il être inscrit au 132000 « Perte de l'exercice » ? Constaté le 01/01/2027 : le produit n'a qu'un rôle RESULTAT_EXERCICE (131000) et y inscrit aussi la perte, au débit (comportement antérieur à EDIP-1244). | CEMAC-CLO-009 | utilisateur | ouverte | 2027-01-01 |
 
 ## Implémentation dans EDIP
 
 | règles | ticket | code | date | note |
 |----|----|----|----|----|
 | CEMAC-CLO-009, DEC-CEMAC-CLO-001 | EDIP-292 | sfd-comptabilite-service `ClassesComptablesNorme#partage`, `ClotureServiceImpl#calculerResultatExercice`, `#calculerANouveaux`, pièce RES (détermination du résultat), `LigneEcritureRepository#findResultatAnterieurAgence` ; clés `classesBilan`, `classesGestion`, `classesProduits`, `compteSoldeGestion` du `metadata.yml` de la norme ; tests `ClotureServiceTest#edip292_cobacPasseParLaClasse8`, `ClassesComptablesNormeTest#cobac` | 2026-12-26 | Tant que Q-CEMAC-CLO-001 est ouverte, le compte intermédiaire reste le 87. |
+| CEMAC-CLO-009, DEC-CEMAC-CLO-002 | EDIP-1244 | sfd-comptabilite-service `ClotureServiceImpl#calculerResultatExercice` (pièce RES soldée directement au compte de résultat 13, `compteSoldeGestion` absent) ; `metadata.yml` COBAC ; tests `ClotureServiceTest#edip1244_cobacSoldeDirectementAu13`, `#edip1244_cobacPerteAu13`, `ClassesComptablesNormeTest#cobac` | 2026-12-28 | Q-CEMAC-CLO-001 tranchée : compte 13, pas 87. Remplace la ligne EDIP-292 (test `edip292_cobacPasseParLaClasse8` supprimé). |
 
 ## Lacunes / à confirmer
 
